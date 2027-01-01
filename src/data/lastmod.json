@@ -132,7 +132,11 @@
   "date": "2027-01-01"
  },
  "/europe/": {
-  "hash": "9956424087ed",
+  "hash": "416f5c7cfff1",
+  "date": "2027-01-01"
+ },
+ "/guides/global-entry-or-tsa-precheck/": {
+  "hash": "702ac94f283e",
   "date": "2027-01-01"
  },
  "/guides/how-to-read-a-climate-table/": {
@@ -140,7 +144,7 @@
   "date": "2027-01-01"
  },
  "/guides/": {
-  "hash": "4517e7d9f531",
+  "hash": "60d35262f866",
   "date": "2027-01-01"
  },
  "/guides/japan-departure-tax-and-kyoto-hotel-tax/": {
@@ -152,7 +156,7 @@
   "date": "2027-01-01"
  },
  "/": {
-  "hash": "672e90941620",
+  "hash": "63861d08d5bc",
   "date": "2027-01-01"
  },
  "/latin-america/": {
@@ -164,7 +168,7 @@
   "date": "2027-01-01"
  },
  "/middle-east-and-africa/": {
-  "hash": "fc6bd0e0f621",
+  "hash": "7ead1ca21d75",
   "date": "2027-01-01"
  },
  "/news/etias-planned-second-quarter-2027/": {

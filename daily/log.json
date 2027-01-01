@@ -57,5 +57,23 @@
    "https://www.nps.gov/grca/planyourvisit/fees.htm",
    "https://www.wyomingpublicmedia.org/2026-12-30/national-park-service-reverses-course-on-foreign-visitor-price-hike"
   ]
+ },
+ {
+  "t": "2027-01-01T14:12:21.551Z",
+  "date": "2027-01-01",
+  "kind": "guide",
+  "path": "/guides/global-entry-or-tsa-precheck/",
+  "title": "Global Entry or TSA PreCheck: What Each One Does",
+  "new": true,
+  "changed": true,
+  "facts": 33,
+  "what": [],
+  "sources": [
+   "https://www.cbp.gov/travel/trusted-traveler-programs/global-entry",
+   "https://www.cbp.gov/travel/trusted-traveler-programs/global-entry/eligibility",
+   "https://www.cbp.gov/travel/us-citizens/mobile-passport-control",
+   "https://www.tsa.gov/precheck/faq",
+   "https://www.cbp.gov/border-security/ports-entry/operations/preclearance"
+  ]
  }
 ]
