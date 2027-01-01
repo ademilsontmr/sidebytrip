@@ -16,5 +16,28 @@
    "https://www.turismoroma.it/en/places/roman-forum-and-palatine",
    "https://www.visitparisregion.com/en/inspiration/themed-guides/a-journey-through-history-via-five-unesco-world-heritage-sites"
   ]
+ },
+ {
+  "t": "2027-01-01T13:04:04.641Z",
+  "date": "2027-01-01",
+  "kind": "place",
+  "path": "/places/san-francisco/",
+  "title": "San Francisco",
+  "new": true,
+  "changed": true,
+  "facts": 25,
+  "what": [
+   "Lugar novo, comparado com Los Angeles"
+  ],
+  "sources": [
+   "https://www.goldengate.org/bridge/history-research/statistics-data/design-construction-stats/",
+   "https://www.nps.gov/alca/index.htm",
+   "https://www.sfmta.com/getting-around/muni/cable-cars",
+   "https://palaceoffinearts.com/",
+   "https://www.nps.gov/goga/learn/historyculture/fort-point.htm",
+   "https://www.nps.gov/goga/planyourvisit/landsend.htm",
+   "https://www.nps.gov/goga/learn/nature/weather.htm",
+   "https://www.amtrak.com/coast-starlight-train"
+  ]
  }
 ]

@@ -498,5 +498,15 @@
    "A city of neighborhoods",
    "San Telmo, La Boca, Recoleta and Palermo each have a character of their own. Dinner starts late, and the center has many theaters and bookshops. Argentina had years of fast inflation, so prices in pesos go out of date quickly. Ezeiza is {buenos-aires.airkm} from the center, and a smaller airport for domestic flights is in the city."
   ]
+ ],
+ "san-francisco": [
+  [
+   "Cool summers, late warmth",
+   "Cold ocean water and summer fog hold the temperature down when the rest of California heats up. {san-francisco.hotMonth} is the warmest month, at {san-francisco.hot}, and nights in {san-francisco.coldMonth} average {san-francisco.cold}. Rain comes with winter: {san-francisco.wetMonth} is the wettest month, and the summer is almost dry."
+  ],
+  [
+   "Water on three sides",
+   "The city fills the tip of a peninsula, with the Pacific to the west and the bay to the north and east. Steep hills cut across its street grid. The Golden Gate Bridge leaves from the northern shore, and the airport is {san-francisco.airkm} south of the center."
+  ]
  ]
 }

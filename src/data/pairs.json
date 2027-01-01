@@ -370,5 +370,23 @@
     "The straight line between them is {paris+rome.km}. By train, the Frecciarossa goes from Paris through Lyon to Turin and Milan, where you change for Rome. Track work can suspend it for weeks, so check your dates with Trenitalia."
    ]
   ]
+ },
+ {
+  "a": "san-francisco",
+  "b": "los-angeles",
+  "text": [
+   [
+    "Two coasts of one state",
+    "Both cities have mild, wet winters and dry summers, and the ocean shapes the two. The difference is how far its air reaches. San Francisco is narrow enough for sea air to cross it, and the warmest month averages {san-francisco.hot}. Los Angeles reaches {los-angeles.hot} at its coastal airport, with more heat inland. In the north, winter brings more rain: {san-francisco.rain} a year against {los-angeles.rain}."
+   ],
+   [
+    "Compact and spread out",
+    "The northern city ends at the water, so its center, its piers and its parks are a short ride apart by bus, streetcar or cable car. The southern one covers a wide basin and several valleys, where a day often means a car and a plan around traffic."
+   ],
+   [
+    "From one to the other",
+    "They are {san-francisco+los-angeles.km} apart in a straight line. Amtrak's Coast Starlight links Los Angeles with the San Francisco Bay Area once a day and goes on to Seattle. Its trains stop across the bay, in Oakland and Emeryville, rather than in San Francisco itself."
+   ]
+  ]
  }
 ]

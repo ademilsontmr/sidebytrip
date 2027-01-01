@@ -1898,5 +1898,43 @@
    "url": "https://turismo.buenosaires.gob.ar/en/otros-establecimientos/puente-de-la-mujer",
    "publisher": "Buenos Aires City Tourism"
   }
+ ],
+ "san-francisco": [
+  {
+   "name": "Golden Gate Bridge",
+   "text": "A suspension bridge completed in 1937 at the mouth of the bay. Its two towers rise 227 m above the water, and the span between them is 1,280 m long. It has sidewalks beside the roadway.",
+   "url": "https://www.goldengate.org/bridge/history-research/statistics-data/design-construction-stats/",
+   "publisher": "Golden Gate Bridge District"
+  },
+  {
+   "name": "Alcatraz Island",
+   "text": "A small island in the bay that was a fort, a military prison and then a federal penitentiary. Native American activists occupied it for 19 months from 1969. The National Park Service looks after it today.",
+   "url": "https://www.nps.gov/alca/index.htm",
+   "publisher": "National Park Service"
+  },
+  {
+   "name": "Cable cars",
+   "text": "Three lines still climb the hills as they did in the 1870s. Two start at Powell and Market streets and go toward Fisherman's Wharf. The third follows California Street to Van Ness Avenue.",
+   "url": "https://www.sfmta.com/getting-around/muni/cable-cars",
+   "publisher": "SFMTA"
+  },
+  {
+   "name": "Palace of Fine Arts",
+   "text": "A domed building in Greek and Roman style in the Marina District, put up for the Panama-Pacific Exposition of 1915. Today its halls are rented for events.",
+   "url": "https://palaceoffinearts.com/",
+   "publisher": "Palace of Fine Arts"
+  },
+  {
+   "name": "Fort Point",
+   "text": "A brick fort under the south end of the Golden Gate Bridge. Army engineers began it in 1853 to guard the entrance to the bay, with cannon on several levels. It never held all the guns that were planned.",
+   "url": "https://www.nps.gov/goga/learn/historyculture/fort-point.htm",
+   "publisher": "National Park Service"
+  },
+  {
+   "name": "Lands End",
+   "text": "A trail along the cliffs at the northwestern corner of the city, through cypress and eucalyptus trees. It passes the ruins of Sutro Baths and looks out to the ocean and the Golden Gate.",
+   "url": "https://www.nps.gov/goga/planyourvisit/landsend.htm",
+   "publisher": "National Park Service"
+  }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "/about/": {
-  "hash": "67e1d2c14eef",
+  "hash": "29d9accd4001",
   "date": "2027-01-01"
  },
  "/advertising-disclosure/": {
@@ -48,7 +48,7 @@
   "date": "2027-01-01"
  },
  "/compare/": {
-  "hash": "f5d9e5d13e83",
+  "hash": "0e4cdd5f4180",
   "date": "2027-01-01"
  },
  "/compare/istanbul-vs-athens/": {
@@ -97,6 +97,10 @@
  },
  "/compare/rome-vs-florence/": {
   "hash": "b35069d4e0e0",
+  "date": "2027-01-01"
+ },
+ "/compare/san-francisco-vs-los-angeles/": {
+  "hash": "81cc2f13bfd9",
   "date": "2027-01-01"
  },
  "/compare/santorini-vs-mykonos/": {
@@ -148,7 +152,7 @@
   "date": "2027-01-01"
  },
  "/": {
-  "hash": "77b1ff994375",
+  "hash": "3f5174afe328",
   "date": "2027-01-01"
  },
  "/latin-america/": {
@@ -256,7 +260,7 @@
   "date": "2027-01-01"
  },
  "/places/": {
-  "hash": "e5df22531dae",
+  "hash": "fee7dbbfcecb",
   "date": "2027-01-01"
  },
  "/places/istanbul/": {
@@ -359,6 +363,10 @@
   "hash": "2eb4344f3bfd",
   "date": "2027-01-01"
  },
+ "/places/san-francisco/": {
+  "hash": "84d216b6c9be",
+  "date": "2027-01-01"
+ },
  "/places/santorini/": {
   "hash": "ae01536095cf",
   "date": "2027-01-01"
@@ -392,11 +400,11 @@
   "date": "2027-01-01"
  },
  "/united-states/": {
-  "hash": "6dc0a7d6fbef",
+  "hash": "ff5e0f7758ad",
   "date": "2027-01-01"
  },
  "/vacations/": {
-  "hash": "fe116a1c8c78",
+  "hash": "826ea8ef3d12",
   "date": "2027-01-01"
  }
 }
