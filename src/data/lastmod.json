@@ -1,6 +1,6 @@
 {
  "/about/": {
-  "hash": "d47e5423ef0c",
+  "hash": "67e1d2c14eef",
   "date": "2027-01-01"
  },
  "/advertising-disclosure/": {
@@ -48,7 +48,7 @@
   "date": "2027-01-01"
  },
  "/compare/": {
-  "hash": "ae4371f70c75",
+  "hash": "f5d9e5d13e83",
   "date": "2027-01-01"
  },
  "/compare/istanbul-vs-athens/": {
@@ -80,7 +80,11 @@
   "date": "2027-01-01"
  },
  "/compare/paris-vs-london/": {
-  "hash": "6972a88c24e1",
+  "hash": "f588cfd7a9d6",
+  "date": "2027-01-01"
+ },
+ "/compare/paris-vs-rome/": {
+  "hash": "48fb255b2e1d",
   "date": "2027-01-01"
  },
  "/compare/prague-vs-budapest/": {
@@ -92,7 +96,7 @@
   "date": "2027-01-01"
  },
  "/compare/rome-vs-florence/": {
-  "hash": "5d1c972e613f",
+  "hash": "b2577bbb0e52",
   "date": "2027-01-01"
  },
  "/compare/santorini-vs-mykonos/": {
@@ -112,7 +116,7 @@
   "date": "2027-01-01"
  },
  "/compare/venice-vs-milan/": {
-  "hash": "4a207fefadb7",
+  "hash": "406944f9c166",
   "date": "2027-01-01"
  },
  "/contact/": {
@@ -124,7 +128,7 @@
   "date": "2027-01-01"
  },
  "/europe/": {
-  "hash": "376ff4a5d051",
+  "hash": "9956424087ed",
   "date": "2027-01-01"
  },
  "/guides/how-to-read-a-climate-table/": {
@@ -328,7 +332,7 @@
   "date": "2027-01-01"
  },
  "/places/paris/": {
-  "hash": "025bad739486",
+  "hash": "f48eee4e645c",
   "date": "2027-01-01"
  },
  "/places/phuket/": {
@@ -352,7 +356,7 @@
   "date": "2027-01-01"
  },
  "/places/rome/": {
-  "hash": "4530bad60e49",
+  "hash": "71238a716480",
   "date": "2027-01-01"
  },
  "/places/santorini/": {

@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "t": "2027-01-01T12:47:27.987Z",
+  "date": "2027-01-01",
+  "kind": "pair",
+  "path": "/compare/paris-vs-rome/",
+  "title": "Paris vs Rome",
+  "new": true,
+  "changed": true,
+  "facts": 20,
+  "what": [],
+  "sources": [
+   "https://www.trenitalia.com/en/connections/frecciarossa-arrives-in-paris.html",
+   "https://www.italia.it/en/lazio/things-to-do/ostia",
+   "https://www.italia.it/en/lazio/rome/ostia",
+   "https://www.turismoroma.it/en/places/roman-forum-and-palatine",
+   "https://www.visitparisregion.com/en/inspiration/themed-guides/a-journey-through-history-via-five-unesco-world-heritage-sites"
+  ]
+ }
+]

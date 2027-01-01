@@ -352,5 +352,23 @@
     "UNESCO lists Rio's landscape itself, from the peaks of Tijuca to Sugarloaf and the bay. Buenos Aires is flat and wide, on the Río de la Plata, with avenues, cafés and tango halls. Brazil speaks Portuguese and Argentina Spanish. The two cities have the same clock."
    ]
   ]
+ },
+ {
+  "a": "paris",
+  "b": "rome",
+  "text": [
+   [
+    "Same yearly rain, different calendar",
+    "Paris gets {paris.rain} of rain and snow a year, and Rome {rome.rain}. In Paris it comes in small doses, over {paris.wet} wet days, and no month stays dry. Rome has {rome.wet}, because its summers are Mediterranean: {rome.dryMonth} brings just {rome.driest}, and {rome.wetMonth} {rome.wettest}. January nights average about {rome.cold} in both. The afternoons differ, with highs of {paris.coolHigh} in Paris and {rome.coolHigh} in Rome."
+   ],
+   [
+    "A river walk and a city beach",
+    "In Paris, the World Heritage riverbanks run past Notre-Dame, the Louvre and the Eiffel Tower. Ancient Rome centered on the Forum, a valley that was a swamp until it was drained. Rome also has something Paris lacks, a coast. Lido di Ostia is one of its own districts, and the train from Porta San Paolo gets there in an hour."
+   ],
+   [
+    "Over the Alps by rail",
+    "The straight line between them is {paris+rome.km}. By train, the Frecciarossa goes from Paris through Lyon to Turin and Milan, where you change for Rome. Track work can suspend it for weeks, so check your dates with Trenitalia."
+   ]
+  ]
  }
 ]
