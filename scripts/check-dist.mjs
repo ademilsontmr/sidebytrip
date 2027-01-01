@@ -18,6 +18,7 @@ for (const f of pages) {
   for (const [, id] of JSON.stringify(ld).matchAll(/\{"@id":"([^"]+)"\}/g)) if (!ids.has(id)) bad.push(`${f}: structured data points to missing ${id}`);
   if (f.startsWith('places/') && f !== 'places/index.html' && !ld.some((x) => x['@type'] === 'TouristDestination' && x.geo?.latitude)) bad.push(`${f}: no destination in structured data`);
   if (/href="[^"]+#/.test(h)) bad.push(`${f}: an address with #`);
+  const own = [...h.replace(/<(script|svg).*?<\/\1>/gs, '').matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]), twice = own.find((x, i) => own.indexOf(x) !== i); if (twice) bad.push(`${f}: id "${twice}" is used twice`);
   const seen = h.match(/<body.*<\/body>/s)[0].replace(/<(script|style).*?<\/\1>/gs, '').replace(/<[^>]+>/g, ' ');
   if (/undefined|NaN\b|\bnull\b|\{[a-z-]+\.\w+\}|USDA|calorie/.test(seen)) bad.push(`${f}: strange word "${seen.match(/.{20}(?:undefined|NaN|\bnull\b|\{[a-z-]+\.\w+\}|USDA|calorie).{20}/)?.[0]}"`);
   if (/^(news|guides)\/(?!page\/).+\/index/.test(f)) { const a = ld.find((x) => x['@id']?.endsWith('#article')); if (!a?.datePublished || !a.citation?.length || !h.includes(`datetime="${a.datePublished.slice(0, 10)}"`)) bad.push(`${f}: article without date or sources`); }
