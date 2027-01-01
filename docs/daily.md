@@ -6,6 +6,7 @@ Five publications a day, one per hour in New York time: a new comparison at 6, a
 - The numbers of the places come from `src/data/places.json`, and the routine never changes them. `docs/data.md` says how they are made and when to review them.
 - To stop: pause the task at claude.ai/code/routines. To undo a publication: `git revert` its commit.
 - IndexNow gets every new and changed page by itself.
+- The general panel (painel-geral) reads `/status.json`, which the build writes. The hours are also in its `src/schedule.js`.
 
 # Instructions of the daily writer
 
