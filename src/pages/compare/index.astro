@@ -19,7 +19,7 @@ const two = [byId(pairs[0].a), byId(pairs[0].b)], both = pairs.find((p) => two.e
   <div class="found" hidden><div class="tools"><p role="status"></p><div><label for="f-sort">Sort by</label><select id="f-sort">{SORTS.map(([v, l]) => <option value={v}>{l}</option>)}</select><button type="button" class="clear">Clear filters</button></div></div><ul></ul><p class="credit">Hotel amounts are the most the US government pays its travelers for a night.</p></div></section>
   <p id="full"><a href={`/compare/${slug(both)}/`}>Read the full {name(byId(both.a))} vs {name(byId(both.b))} comparison</a></p>
   <div id="send"><Share title="Compare places side by side" /></div>
-  <div class="cmpbox" id="result"><div class="tools"><Units /><label><input type="checkbox" role="switch" class="only"> Hide similarities</label><span class="legend">Highest number</span></div><div class="names" aria-hidden="true" set:html={namesHtml(two)} /><div class="scroll" tabindex="0" role="region" aria-label="Table of facts" set:html={tableHtml(two)} /><ul class="notes">{notes(two).map((n) => <li>{n}</li>)}</ul></div>
+  <div class="cmpbox" id="result"><div class="tools"><Units /><label><input type="checkbox" role="switch" class="only"> Hide similarities</label><span class="legend">Highest number</span></div><div class="names" aria-hidden="true" set:html={namesHtml(two)} /><p class="hint" id="hint" hidden></p><div class="scroll" tabindex="0" role="region" aria-label="Table of facts" set:html={tableHtml(two)} /><ul class="notes">{notes(two).map((n) => <li>{n}</li>)}</ul></div>
   <script is:inline>
   // With places in the address, the places take their final size before the page is drawn. The table comes right after them, and the filters go below it.
   {
@@ -48,7 +48,7 @@ import { counts, FILTERS, matches, SORTS, type Chosen } from '../../lib/find.ts'
 import { esc, hotel, html, name, namesHtml, notes, photoHtml, rowOf, tableHtml, type Place } from '../../lib/specs.ts';
 const places = raw as unknown as Place[], written = JSON.parse(document.getElementById('tool')!.dataset.pairs!) as string[];
 const slots = [...document.querySelectorAll<HTMLElement>('.slot')], sel = slots.map((s) => s.querySelector('select')!), plus = slots[3].querySelector('.face')!.innerHTML;
-const box = document.getElementById('result')!, full = document.getElementById('full')!;
+const box = document.getElementById('result')!, full = document.getElementById('full')!, hint = document.getElementById('hint')!;
 const q = new URLSearchParams(location.search);
 const start = [...new Set((q.get('places')?.split(',') ?? [q.get('a'), q.get('b')]).filter((x) => places.some((c) => c.id === x)))].slice(0, 4) as string[];
 let sample = !start.length; // the two places shown before the visitor chooses any
@@ -93,10 +93,12 @@ function render(save: boolean) {
   full.hidden = !p && list.length !== 1;
   if (list.length === 1) full.textContent = 'Choose a second place to see them side by side.';
   if (p) { const a = document.createElement('a'); a.href = `/compare/${p[0].id}-vs-${p[1].id}/`; a.textContent = `Read the full ${name(p[0])} vs ${name(p[1])} comparison`; full.replaceChildren(a); }
+  hint.textContent = list.length > 2 ? `Slide the table to see ${list.slice(2).map(name).join(' and ')}.` : ''; hint.hidden = list.length < 3;
   mark(list); document.dispatchEvent(new Event('picked'));
   if (save) history.replaceState(null, '', list.length ? `?places=${list.map((c) => c.id).join(',')}` : location.pathname);
 }
-sel.forEach((s) => s.addEventListener('change', () => { sample = false; render(true); }));
+// After a choice in the four places the table comes right below them, as it does when a comparison is opened by its address.
+sel.forEach((s) => s.addEventListener('change', () => { sample = false; render(true); if (sel.filter((x) => x.value).length > 1) box.after(finder); }));
 slots.forEach((s, i) => s.querySelector('.x')!.addEventListener('click', () => { sel[i].value = ''; sample = false; render(true); (document.getElementById(`s${i}-b`) ?? sel[i]).focus(); }));
 document.getElementById('tool')!.addEventListener('submit', (e) => e.preventDefault());
 document.addEventListener('change', (e) => { const t = e.target as HTMLInputElement; if (t.matches('.only')) t.closest('.cmpbox')!.classList.toggle('diff', t.checked); });

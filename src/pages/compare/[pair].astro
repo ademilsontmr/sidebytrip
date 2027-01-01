@@ -13,7 +13,7 @@ import Swap from '../../components/Swap.astro';
 import { byId, pairs, slug, title, unbroken } from '../../lib/data.ts';
 import { placeRef } from '../../lib/schema.ts';
 import { faq } from '../../lib/faq.ts';
-import { fill, highest, hotel, html, more, name, notes, rowOf, versus, type Place } from '../../lib/specs.ts';
+import { fill, highest, hotel, html, more, name, notes, rowOf, tight, versus, type Place } from '../../lib/specs.ts';
 export const getStaticPaths = () => pairs.map((p) => ({ params: { pair: slug(p) }, props: { p } }));
 const { p } = Astro.props;
 const a = byId(p.a), b = byId(p.b), two = [a, b], t = title(p);
@@ -32,7 +32,7 @@ const sources = every.map(([k, l]): typeof every[number] => { if (k === 'World H
 ---
 <Base title={head} description={summary} image={a.photo} share={slug(p)} schema={[faqSchema]} page={{ about: two.map(placeRef) }} crumbs={[['Compare', '/compare/'], [t, `/compare/${slug(p)}/`]]}>
   <div class="wrap">
-  <h1 style="margin-top:1rem" set:html={unbroken(t)} /><p class="lead">{summary}</p>
+  <h1 style="margin-top:1rem" set:html={unbroken(t)} /><p class="lead">{tight(summary)}</p>
   <Share title={t} />
   <div class="board"><div class="versus">{two.map((c) => <div class="card"><Photo place={c} eager /><h2><a href={`/places/${c.id}/`}>{name(c)}</a></h2><small set:html={landHtml(c.country)} /><p class="price">{hotel(c) ?? 'No hotel rate'}</p><small>{c.cost ? 'US government hotel allowance a night' : 'The US government lists none for it'}</small><Swap place={c} keep={[c === a ? b : a]} first={a.id} label={`Change ${name(c)} for another place`} /></div>)}<span class="vs" aria-hidden="true">VS</span></div><div class="third"><span aria-hidden="true">+</span><Swap keep={two} label="Add a third place to this comparison" /></div></div>
   <nav class="chips" aria-label="On this page"><a class="chip" href="#differences">Differences</a><a class="chip" href="#months">Weather</a><a class="chip" href="#numbers">Key numbers</a><a class="chip" href="#facts">All facts</a><a class="chip" href="#faq">Questions</a></nav>

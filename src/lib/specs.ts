@@ -91,7 +91,7 @@ export function show(r: Pick<Row, 'kind'>, v: number | string, metric = true): s
 const sized = (r: Row, c: Place, v: number | string) => (r.key === 'people' && /United Nations/.test(c.people!.src) ? Math.round(+v / 100) * 100 : v);
 export const text = (r: Row, c: Place, metric = true) => { const v = r.get(c); return v == null ? null : `${r.key === 'pax' && c.id === 'punta-cana' ? 'Over ' : ''}${show(r, sized(r, c, v), metric)}`.replace('Over 11.0', 'Over 11'); };
 /** The same amount in both units. The switch on the page shows one of them. */
-export const dual = (us: string, mt: string) => (us === mt ? esc(us) : `<span class="mt">${esc(mt)}</span><span class="us">${esc(us)}</span>`);
+export const dual = (us: string, mt: string) => (us === mt ? esc(tight(us)) : `<span class="mt">${esc(tight(mt))}</span><span class="us">${esc(tight(us))}</span>`);
 export const html = (r: Row, c: Place) => { if (r.key === 'country') return landHtml(c.country); const t = text(r, c); return t == null ? null : dual(text(r, c, false)!, t); };
 /** "$189 to $358" */
 export const hotel = (c: Place) => { if (!c.cost) return null; const a = val(c, 'hotelLow') as number, b = val(c, 'hotelHigh') as number; return a === b ? `$${a}` : `$${a} to $${b}`; };
@@ -104,6 +104,9 @@ export function highest(r: Row, places: Place[]): number[] {
   return won.length === places.length ? [] : won;
 }
 export const esc = (s: string) => s.replace(/[&<>"]/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[m]!);
+
+/** A number and its unit stay on the same line. */
+export const tight = (s: string) => s.replace(/(\d) (°[CF]|mm|in|km|mi|million|h|min)(?![a-z])/g, '$1\u00a0$2');
 
 /** The full address of a drawing, for structured data. */
 export const imageUrl = (c: Pick<Place, 'photo'>) => `https://sidebytrip.com${c.photo}`;

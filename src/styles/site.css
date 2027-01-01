@@ -303,3 +303,10 @@ main:has(>.sec.tint:last-child)+footer{margin-top:0;border-top:0}@media(min-widt
 @media(max-width:47.99rem){.months thead th{font-size:.74rem;letter-spacing:-.02em}}
 .sights{display:grid;gap:1rem;margin-top:1rem}.sights .card{display:flex;flex-direction:column;gap:.4rem;padding:1.1rem 1.2rem}.sights .card p{margin:0}.sights .card small{margin-top:auto;font-size:.88rem;color:var(--text)}@media(min-width:40rem){.sights{grid-template-columns:1fr 1fr}}@media(min-width:64rem){.sights{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:64rem){.hero .lead{max-width:none;white-space:nowrap}}
+/* touch: links with room for a finger, without moving what is around them */
+.sec-h a:not(.arrows a){display:inline-flex;align-items:center;min-height:2.75rem;margin-block:-.6rem}.brand{min-height:2.75rem}.crumbs a{padding:.6rem 0;margin-block:-.25rem}.cmp thead th a{display:block;padding:.45rem 0;margin:-.45rem 0}.rules th a{display:block;padding:.6rem 0;margin:-.6rem 0}
+.by-word{align-self:center;font-size:.92rem;font-weight:600;color:var(--ink);white-space:nowrap}.hint{display:none}
+.pair .vs{font-size:.75rem}
+@media(max-width:47.99rem){.hint:not([hidden]){display:block;margin:0 0 .6rem;font-size:.9rem}.slot:not(.empty)+.slot.empty:nth-child(even) .face{display:block}.months thead th{font-size:.75rem}
+ .n3{min-width:28rem}.n4{min-width:35rem}.c3{min-width:28rem;grid-template-columns:6.4rem repeat(3,minmax(0,1fr))}.c4{min-width:35rem;grid-template-columns:6.4rem repeat(4,minmax(0,1fr))}.n3 tbody th[scope=row],.n4 tbody th[scope=row],.n3 thead th:first-child,.n4 thead th:first-child{width:6.4rem}.n3 td>div,.n4 td>div,.n3 th,.n4 th{padding-inline:.6rem}.n3 .sec th :is(span,small),.n4 .sec th :is(span,small){display:block;position:sticky;left:.6rem;width:fit-content;max-width:calc(100vw - 3.4rem);white-space:normal}.versus h2 a{display:inline-block;padding:.5rem 0;margin:-.5rem 0}}
+@media(max-width:22.5rem){.legal{flex-wrap:wrap;justify-content:start;gap:0 1.25rem}.legal a{font-size:.86rem}}
