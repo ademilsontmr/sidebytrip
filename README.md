@@ -9,3 +9,5 @@ Travel destinations side by side, with public data. Astro, static.
 - `npm run art`: draws `public/place`. `npm run share-images`: draws `public/share`
 
 Sources and gaps: `docs/data.md`. Flags: flag-icons, MIT License.
+
+Daily routine: `docs/daily.md`.

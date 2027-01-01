@@ -1,0 +1,29 @@
+name: IndexNow
+# After each push to main, waits for the site to go live and sends the new and changed pages to Bing.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      since:
+        description: Send pages changed since this commit
+        default: HEAD~1
+permissions:
+  contents: read
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: node scripts/indexnow.mjs --since "$SINCE"
+        env:
+          SINCE: ${{ inputs.since || github.event.before }}

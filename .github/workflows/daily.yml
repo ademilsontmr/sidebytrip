@@ -1,0 +1,59 @@
+# Receives one job of the daily routine (docs/daily.md) from a branch claude/daily-<date>-<hour>, opens every source again to check it,
+# builds the whole site with it and puts it in main, in one push. The push starts the Cloudflare Pages build.
+# If anything fails, main does not change and the site stays as it is.
+name: Daily routine
+on:
+  push:
+    branches: ["claude/daily-**"]
+permissions:
+  contents: write
+concurrency: daily-routine
+env:
+  TZ: America/New_York
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Take only the files of the job from the branch
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          git fetch -q --depth=1 origin "$SHA"
+          for f in daily/{pair,news,guide,fix}.json daily/{news,guide,fix}.md; do
+            if git cat-file -e "$SHA:$f" 2>/dev/null; then git show "$SHA:$f" > "$f"; fi
+          done
+          ls -l daily
+          git rev-parse HEAD > "$RUNNER_TEMP/before"
+      - name: Open the sources again and check every fact
+        run: node scripts/daily.mjs check
+      - name: Put it into the site, build and test it
+        env:
+          CHROME: google-chrome
+        run: |
+          node scripts/daily.mjs register | tee "$RUNNER_TEMP/path"
+          if [ -s daily/images.txt ]; then xargs npm run -s share-images -- < daily/images.txt; fi
+          npm run -s stamp
+          npm test
+      - name: Publish
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data src/content public/share daily/log.json
+          git commit -qm "Daily routine: $(cat "$RUNNER_TEMP/path")"
+          git pull -q --rebase --autostash origin main && git push origin HEAD:main
+          git push -q origin --delete "$BRANCH"
+      - name: Wait until it is live and tell IndexNow
+        # The page is already published here: a red step only means that the search engines were not told.
+        run: node scripts/indexnow.mjs --since "$(cat "$RUNNER_TEMP/before")"
