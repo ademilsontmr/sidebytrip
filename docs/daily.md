@@ -1,9 +1,10 @@
 Daily routine of sidebytrip.com
 
-Five publications a day, one per hour in New York time: a new comparison at 6, a new comparison at 7, one news story at 8, one guide at 9 and one correction at 10. A last run at 11 makes up for one that failed. The sister sites keep the same hours. A Claude scheduled task writes each one in a branch `claude/daily-<date>-<hour>`; the GitHub Action "Daily routine" opens every source again, checks each number, builds the site and pushes to main. `daily/log.json` is the history.
+Five publications a day, one per hour in New York time: a new comparison at 6, a new place at 7, one news story at 8, one guide at 9 and one correction at 10. A last run at 11 makes up for one that failed. The sister sites keep the same hours. A Claude scheduled task writes each one in a branch `claude/daily-<date>-<hour>`; the GitHub Action "Daily routine" opens every source again, checks each number, builds the site and pushes to main. `daily/log.json` is the history.
 
-- `data/queue.json` is the queue of comparisons between the 50 places. When it is about to end, add more pairs there: `npm test` checks them.
-- The numbers of the places come from `src/data/places.json`, and the routine never changes them. `docs/data.md` says how they are made and when to review them.
+- `data/queue.json` is the queue of comparisons between places of the site. When it is about to end, add more pairs there: `npm test` checks them.
+- `data/places-queue.json` is the queue of new places, with all their numbers ready and the place to compare each one with. `scripts/make-places.py` writes it from the official files. When it ends, the hour of the place goes to one more comparison, and the control panel shows that place as missing: add more places to the table `Q` of that program before.
+- The numbers of the places come from `src/data/places.json`. The routine adds a place with the numbers of the queue and never changes one. `docs/data.md` says how they are made and when to review them.
 - To stop: pause the task at claude.ai/code/routines. To undo a publication: `git revert` its commit.
 - IndexNow gets every new and changed page by itself.
 - The general panel (painel-geral) reads `/status.json`, which the build writes. The hours are also in its `src/schedule.js`.
@@ -16,7 +17,7 @@ You write for sidebytrip.com, an independent site that compares travel destinati
 ## One job per run
 
 1. `git fetch origin main '+refs/heads/claude/*:refs/remotes/origin/claude/*' && git checkout -B work origin/main && npm ci --no-audit --no-fund`
-2. `node scripts/daily.mjs today` says the job of this run: `pair`, `news`, `guide` or `fix`. If it says there is nothing to do, stop. Never do two jobs in one run.
+2. `node scripts/daily.mjs today` says the job of this run: `pair`, `place`, `news`, `guide` or `fix`. If it says there is nothing to do, stop. Never do two jobs in one run.
 3. If a branch `origin/claude/daily-<today>-*` exists, an earlier job is being published or was refused. Read its files and do not choose the same subject.
 
 ## Proof: the rule that holds everything
@@ -55,6 +56,33 @@ One file, `daily/pair.json`: `{ "a": "paris", "b": "rome", "text": [["Heading", 
 - Two or three sections with their own headings, 90 to 190 words in all. The page already shows every number in a table and lists the differences, so say what they do not: why the two differ (sea, height, latitude, season of rain), how people go from one to the other, what each has that the other lacks, what changes from one season to another.
 - At least two quotes in `proof`, for what the text says besides our numbers. The pages of the sights are good sources, and so are the rail operator or the tourism board.
 - Read six in `src/data/pairs.json` and the texts of both places in `src/data/about.json` first. Match their quality, never their sentences, headings or order. Neutral: no winner.
+
+## Job `place`
+
+`node scripts/daily.mjs new` shows the next place of the queue with all its numbers, and the place to compare it with. Never choose another one, and never write its numbers, airport or World Heritage sites anywhere: the robot copies them.
+
+Two files:
+
+1. `daily/place.json`: `{ "id": "vienna", "tint": "sky", "art": "the cathedral with its tiled roof", "about": [["Heading", "Text"], ["Heading", "Text"]], "sights": [{ "name": "Schönbrunn Palace", "text": "...", "url": "https://...", "publisher": "City of Vienna" }, ...six], "compare": [["Heading", "Text"], ["Heading", "Text"]], "proof": [{ "url": "https://...", "quote": "..." }] }`
+2. `daily/drawing.svg`: its drawing. `daily/drawing.png` is only for you to look at.
+
+**`about`, the text of its page:** two sections, 60 to 130 words in all. The first says how the year feels there, and why: sea, height, wind, the season of rain. The second says how the city is laid out and what is near. Numbers as in the job `pair`: `{vienna.hot}`, never digits.
+
+**`sights`:** the six best-known places to see, each from its own page: the sight itself, the city, the national park, the official tourism board. Never a seller, a review site, a blog or an encyclopedia.
+
+- 70 to 235 characters, two or three short sentences that say what it is and one or two facts: when it was built, its size in meters, what is inside. The site shows the feet by itself, so write only meters or kilometers, and only when the quote has them in meters or kilometers.
+- At least one quote in `proof` with the same `url`, and it must hold every number of the text. No ticket prices or opening hours: they change. If it is closed for works, say it.
+- `publisher` is who runs that page, such as "National Park Service".
+
+**`compare`:** the comparison with the place shown, by the rules of the job `pair`: two or three sections, 90 to 190 words, at least four numbers in braces with both places in them. It says other things than `about`.
+
+**The drawing:** the 50 first ones are the model. Open `public/place/` and look at five or six, and at how `scripts/place-art/` draws them, before starting.
+
+- Flat design: solid colors, a darker tone for the shaded right side, a lighter one for the light on the left. It stands on a soft shadow (`ground()`) or on a strip of land or water (`base()`). No gradients, no outlines, no text, no face, no brand, no flag.
+- One landmark that people know, recognized in one second at the size of a thumb, with its true proportions: the number of towers, the shape of the roof, the color. Look for its description first. One or two small things around it, such as a tree, a boat or a tram. It must not look like the drawing of another place.
+- Write a script in /tmp that imports `scripts/place-art/kit.mjs` and writes the file. The canvas is `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">`, with the drawing between x 20 and 580 and y 14 and 386, on no background.
+- `tint` is the pale color behind it: sky, mint, blue, sand, sun, red, green or lilac, far from the colors of the drawing. `art` says what it shows, in up to 60 characters.
+- `node scripts/daily.mjs drawing` checks it and makes `daily/drawing.png`, with yours large and six of the site below. Open it with Read, every time. Is it the landmark, at once? Are the proportions, the colors and the finish of the same family? Correct and look again, at least three times. If after a real effort it still does not look like the others, deliver nothing and say so in the report.
 
 ## Job `news`
 
@@ -98,6 +126,7 @@ Both articles use the same front matter as the ones on the site, without `date` 
 - Mostly running text. A list or a table only when the reader will scan it. No three sentences in a row that start with the same word, no groups of three adjectives, no question right before its own answer as a trick, no "not only... but also".
 - Read it aloud in your head before delivering. If a sentence sounds like an advertisement, a manual or a school essay, write it again.
 - Do not follow a template: the headings and the opening come from the question of that page. No sentence of 9 words or more that exists on another page, and nothing copied from a source: say it in your own words.
+- No rankings against the whole site, such as "the hottest place here": a new place arrives every day.
 - Never say that a person or an expert wrote, tested or reviewed it, and never write about how it was made.
 - Only what you proved. A number in words ("twice", "half") must be as true as one in digits, even though the robot cannot see it.
 

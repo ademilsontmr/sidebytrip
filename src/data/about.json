@@ -32,7 +32,7 @@
  "chicago": [
   [
    "Lake and prairie",
-   "Chicago has hot summers, at {chicago.hot}, and some of the coldest winters among the places on this site, at {chicago.cold}. Lake Michigan cools the shore in June and can add snow in winter. Late spring and early fall are mild."
+   "Chicago has hot summers, at {chicago.hot}, and cold winters, with lows of {chicago.cold}. Lake Michigan cools the shore in June and can add snow in winter. Late spring and early fall are mild."
   ],
   [
    "A city of buildings",
@@ -92,11 +92,11 @@
  "kuala-lumpur": [
   [
    "Warm rain all year",
-   "Average highs stay between {kuala-lumpur.coolHigh} and {kuala-lumpur.hot} in every month. Rain is as steady. It adds up to {kuala-lumpur.rain} a year, the most of any place on this site, on {kuala-lumpur.wet} days. Storms tend to come in the afternoon and pass."
+   "Average highs stay between {kuala-lumpur.coolHigh} and {kuala-lumpur.hot} in every month. Rain is as steady. It adds up to {kuala-lumpur.rain} a year, on {kuala-lumpur.wet} days. Storms tend to come in the afternoon and pass."
   ],
   [
    "Towers and forest",
-   "The twin Petronas Towers mark the center. On the northern edge a planted forest, the Forest Research Institute, joined the World Heritage List in 2025. Malay, Chinese and Indian quarters are close to each other, and so is their food. The hotel allowance, {kuala-lumpur.hotel}, is the lowest in our Asian list."
+   "The twin Petronas Towers mark the center. On the northern edge a planted forest, the Forest Research Institute, joined the World Heritage List in 2025. Malay, Chinese and Indian quarters are close to each other, and so is their food. The US hotel allowance is {kuala-lumpur.hotel}."
   ]
  ],
  "dubai": [
@@ -112,7 +112,7 @@
  "abu-dhabi": [
   [
    "Heat by the Gulf",
-   "Abu Dhabi has the hottest month on this site, with highs of {abu-dhabi.hot} in {abu-dhabi.hotMonth}. Winters are mild and dry. Some months pass with no rain at all."
+   "Summer is extreme, with highs of {abu-dhabi.hot} in {abu-dhabi.hotMonth}. Winters are mild and dry. Some months pass with no rain at all."
   ],
   [
    "Islands and a great mosque",
@@ -166,7 +166,7 @@
   ],
   [
    "Across two continents",
-   "The Bosphorus splits the city between Europe and Asia, and public ferries cross it all day. The historic peninsula, with Hagia Sophia, Topkapi Palace and the city walls, is the World Heritage part. The main airport, opened in 2018, is {istanbul.airkm} from that center and is one of the busiest in this list."
+   "The Bosphorus splits the city between Europe and Asia, and public ferries cross it all day. The historic peninsula, with Hagia Sophia, Topkapi Palace and the city walls, is the World Heritage part. The main airport, opened in 2018, is {istanbul.airkm} from that center and handles {istanbul.pax} passengers a year."
   ]
  ],
  "athens": [
@@ -436,7 +436,7 @@
   ],
   [
    "An island between two volcanoes",
-   "A flat valley joins the West Maui Mountains and Haleakala. Humpback whales come to the channel off the west coast every winter. A fire in August 2023 destroyed most of the historic center of Lahaina. The hotel allowance is the highest of the eight US places on this site in most months, at {maui.hotel}."
+   "A flat valley joins the West Maui Mountains and Haleakala. Humpback whales come to the channel off the west coast every winter. A fire in August 2023 destroyed most of the historic center of Lahaina. The hotel allowance is {maui.hotel}."
   ]
  ],
  "marrakech": [
@@ -452,7 +452,7 @@
  "cairo": [
   [
    "Almost no rain",
-   "Cairo gets {cairo.rain} of rain a year and has the fewest wet days on this site. Highs reach {cairo.hot} in {cairo.hotMonth}. Winter days are mild, and nights average {cairo.cold}. In spring a hot wind, the khamsin, can bring dust."
+   "Cairo gets {cairo.rain} of rain a year on only {cairo.wet} days. Highs reach {cairo.hot} in {cairo.hotMonth}. Winter days are mild, and nights average {cairo.cold}. In spring a hot wind, the khamsin, can bring dust."
   ],
   [
    "Pyramids at the edge of the city",

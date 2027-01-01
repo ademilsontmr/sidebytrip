@@ -9,7 +9,7 @@ import { groups, rate } from '../src/lib/months.ts';
 import { FLAGS } from '../src/lib/flags.ts';
 import { found } from '../src/lib/sizes.ts';
 import { opinions } from '../scripts/opinion.mjs';
-import { nextFix, nextPair, plan, unproven, values } from '../scripts/daily.mjs';
+import { nextFix, nextPair, nextPlace, plan, slots, unproven, values } from '../scripts/daily.mjs';
 import { official } from '../scripts/sources.mjs';
 const read = (f) => JSON.parse(readFileSync(new URL(`../src/data/${f}`, import.meta.url)));
 const places = read('places.json'), pairs = read('pairs.json'), about = read('about.json'), by = (id) => { const c = places.find((x) => x.id === id); assert.ok(c, `no place ${id}`); return c; };
@@ -51,9 +51,15 @@ test('a year is never read as a size', () => { for (const l of Object.values(sig
 // The daily routine.
 const queue = JSON.parse(readFileSync(new URL('../data/queue.json', import.meta.url)));
 test('the queue has real places, and no comparison twice', () => { const seen = new Set(); for (const [a, b] of queue) { by(a); by(b); assert.notEqual(a, b); const k = [a, b].sort().join(); assert.ok(!seen.has(k), k); seen.add(k); } const n = nextPair(queue, pairs); assert.ok(!n || !pairs.some((p) => [p.a, p.b].sort().join() === [n.a, n.b].sort().join())); });
+const ready = JSON.parse(readFileSync(new URL('../data/places-queue.json', import.meta.url)));
+test('each new place of the queue has a flag, its numbers and a place to be compared with', () => {
+  const ids = new Set(places.map((c) => c.id)), next = nextPlace(ready, places); assert.ok(!next || !ids.has(next.place.id));
+  for (const { rival, place: c } of ready) { assert.ok(ids.has(rival), `${c.id}: ${rival} comes later`); ids.add(c.id); assert.ok(existsSync(new URL(`../public/flag/${FLAGS[c.country]}.webp`, import.meta.url)), c.country); assert.ok(c.climate.hi.length === 12 && c.climate.hi.every((v, i) => v > c.climate.lo[i]) && c.climate.url && c.cost.url && c.airport.code, c.id); assert.ok(c.airport.pax == null || c.airport.url, c.id); }
+});
 test('each hour has its job, and the last run makes up for a missing one', () => {
   const on = (...k) => k.map((kind) => ({ date: '2027-01-05', kind, path: '/' })), job = (log, h) => plan(log, '2027-01-05', h).job;
-  assert.equal(job([], '06'), 'pair'); assert.equal(job(on('pair'), '07'), 'pair'); assert.equal(job(on('pair', 'pair'), '07'), null); assert.equal(job(on('pair', 'pair'), '08'), 'news'); assert.equal(job(on('pair', 'pair', 'news', 'guide', 'fix'), '11'), null); assert.equal(job(on('pair', 'pair', 'guide', 'fix'), '11'), 'news');
+  assert.equal(job([], '06'), 'pair'); assert.equal(job(on('pair'), '07'), 'place'); assert.equal(job([], '07'), 'place'); assert.equal(job(on('pair', 'place'), '07'), null); assert.equal(job(on('pair', 'place'), '08'), 'news'); assert.equal(job(on('pair', 'place', 'news', 'guide', 'fix'), '11'), null); assert.equal(job(on('pair', 'news', 'guide', 'fix'), '11'), 'place');
+  const two = slots([], places); assert.deepEqual(two.map(([, k]) => k), ['pair', 'pair', 'news', 'guide', 'fix']); assert.equal(plan(on('pair'), '2027-01-05', '07', two).job, 'pair'); assert.equal(plan(on('pair', 'pair'), '2027-01-05', '07', two).job, null);
 });
 test('corrections go round places, comparisons and articles', () => { const reads = [{ path: '/news/x/', head: { date: '2027-01-01' } }], log = [], got = []; for (let i = 0; i < 4; i++) { const path = nextFix(log, places, pairs, reads); got.push(path.split('/')[1]); log.push({ kind: 'fix', path, date: `2027-01-0${i + 1}` }); } assert.deepEqual(got, ['places', 'compare', 'places', 'news']); assert.equal(new Set(log.map((x) => x.path)).size, 4); });
 test('a number without proof is caught, in its unit and for its place', () => {

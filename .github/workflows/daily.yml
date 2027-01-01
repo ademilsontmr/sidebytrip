@@ -29,7 +29,7 @@ jobs:
           SHA: ${{ github.sha }}
         run: |
           git fetch -q --depth=1 origin "$SHA"
-          for f in daily/{pair,news,guide,fix}.json daily/{news,guide,fix}.md; do
+          for f in daily/{pair,place,news,guide,fix}.json daily/{news,guide,fix}.md daily/drawing.svg; do
             if git cat-file -e "$SHA:$f" 2>/dev/null; then git show "$SHA:$f" > "$f"; fi
           done
           ls -l daily
@@ -50,7 +50,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data src/content public/share daily/log.json
+          git add src/data src/lib/tints.ts src/content public/place public/share daily/log.json
           git commit -qm "Daily routine: $(cat "$RUNNER_TEMP/path")"
           git pull -q --rebase --autostash origin main && git push origin HEAD:main
           git push -q origin --delete "$BRANCH"

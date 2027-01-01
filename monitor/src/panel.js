@@ -27,7 +27,7 @@ const table = (head, rows, empty) =>
     ? `<div class="box scroll"><table><thead><tr>${head.map((h) => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map((cells) => `<tr>${cells.map((c, i) => `<td data-label="${head[i]}">${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
     : `<p class="box empty">${empty}</p>`;
 const button = (text) => `<form method="post" action="/run"><button>${text}</button></form>`;
-const KIND = { pair: 'Comparação', news: 'Notícia', guide: 'Guia', fix: 'Correção' };
+const KIND = { pair: 'Comparação', place: 'Lugar novo', news: 'Notícia', guide: 'Guia', fix: 'Correção' };
 /** What a correction found, and the numbers of the site that look old. */
 const found = (a) => [a.kind === 'fix' && !a.changed && 'Conferida, nada a corrigir.', ...(a.what ?? []), ...(a.open ?? []).map((x) => `Rever: ${x}`)].filter(Boolean).map((x) => e(x)).join('<br>');
 const hosts = (a) => [...new Map((a.sources ?? []).map((u) => [new URL(u).hostname.replace('www.', ''), u]))].map(([h, u]) => link(u, h)).join(', ');
@@ -77,14 +77,14 @@ export function panel({ S, status, error, t: now, msg, site }) {
   const kpi = (label, value, note, bad) => `<div${bad ? ' class="bad"' : ''}><span>${label}</span><b>${value}</b><small>${note}</small></div>`;
   const fold = (title, body) => `<details class="box fold"><summary>${title}</summary>${body}</details>`;
   const next = nextRun(now, diario), k = status?.sections;
-  const content = k && [['Destinos', k.destinos, 'Não muda sozinho'], ['Comparações escritas', k.comparacoes, 'Duas por dia'], ['Notícias', k.news, 'Uma por dia'], ['Guias', k.guias, 'Um por dia']];
+  const content = k && [['Destinos', k.destinos, 'Um por dia'], ['Comparações escritas', k.comparacoes, 'Duas por dia, uma com o lugar novo'], ['Notícias', k.news, 'Uma por dia'], ['Guias', k.guias, 'Um por dia']];
   const facts = week.reduce((s, a) => s + a.facts, 0);
 
   return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Painel do SideByTrip</title><style>${CSS}</style></head>
 <body><header><div class="in"><div><h1>Painel do SideByTrip</h1><p>Horários de Brasília. O dia vira à meia-noite de Nova York.</p></div><nav>${button('Verificar agora')}${link(site, 'Abrir o site')}</nav></div></header><main>
 ${msg ? `<p class="info" role="status">${e(msg)}</p>` : ''}
 <div class="state${alerts.length ? ' bad' : ''}" role="status">${alerts.length ? `Precisa de atenção<ul>${alerts.map((a) => `<li>${a}</li>`).join('')}</ul>` : 'Tudo em dia. Nada precisa da sua revisão.'}</div>
-<div class="box kpis">${kpi('Publicações de hoje', status ? `${done} de ${slots.length}` : '–', status ? '2 comparações, 1 notícia, 1 guia, 1 correção' : 'Sem dados do site', late.length)}${kpi('Próxima publicação', relative(next, now), when(next))}${kpi('Fatos conferidos, 7 dias', status ? n(facts) : '–', 'Na fonte, antes de publicar')}${kpi('Última verificação', last ? relative(last.t, now) : 'Nunca', last ? `${when(last.t)}, ${e(last.action.toLowerCase())}` : 'Ainda não rodou', last?.errors.length)}</div>
+<div class="box kpis">${kpi('Publicações de hoje', status ? `${done} de ${slots.length}` : '–', status ? '1 comparação, 1 lugar, 1 notícia, 1 guia, 1 correção' : 'Sem dados do site', late.length)}${kpi('Próxima publicação', relative(next, now), when(next))}${kpi('Fatos conferidos, 7 dias', status ? n(facts) : '–', 'Na fonte, antes de publicar')}${kpi('Última verificação', last ? relative(last.t, now) : 'Nunca', last ? `${when(last.t)}, ${e(last.action.toLowerCase())}` : 'Ainda não rodou', last?.errors.length)}</div>
 <h2>Publicações de hoje</h2>${table(['Tipo', 'Situação', 'Página', 'Fatos conferidos'], slots.map((s) => { const [kind, text] = STATES[s.state], a = s.article; return [`<b>${s.name}</b><br><small>${clock(s.start)}</small>`, `<span class="tag ${kind}">${text}</span>`, a ? `${link(`${site}${a.path}`, a.title)}<br><small>${[when(Date.parse(a.t)), found(a)].filter(Boolean).join('<br>')}</small>` : '–', a ? `${n(a.facts)}<br><small>${hosts(a)}</small>` : '']; }), 'Aparece quando o site responder.')}
 <p class="sub" style="margin-top:.8rem">${link(ROUTINES, 'Tarefa que escreve')} · ${link(ACTIONS, 'Robô que confere e publica')}</p>
 <h2>Últimas correções</h2>${table(['Quando', 'Página', 'O que mudou', 'Fatos conferidos'], fixes.slice(0, 7).map((a) => [when(Date.parse(a.t)), link(`${site}${a.path}`, a.title), found(a), n(a.facts)]), 'A primeira correção ainda não saiu.')}

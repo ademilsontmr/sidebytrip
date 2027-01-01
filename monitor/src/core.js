@@ -6,7 +6,7 @@ export const LATE = 90 * MIN; // writing, checks and publishing take less than t
 /** The first day of the routine. Before it nothing was expected. */
 export const SINCE = '2027-01-02';
 /** The publications of a day, in the order of their hours (scripts/daily.mjs). */
-export const PLAN = [['pair', 'Comparação nova 1'], ['pair', 'Comparação nova 2'], ['news', 'Notícia'], ['guide', 'Guia'], ['fix', 'Correção']];
+export const PLAN = [['pair', 'Comparação nova'], ['place', 'Lugar novo'], ['news', 'Notícia'], ['guide', 'Guia'], ['fix', 'Correção']];
 
 const NY_DAY = new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/New_York', dateStyle: 'short' });
 /** Day in New York. The five publications of a day stay in one day at any hour. */

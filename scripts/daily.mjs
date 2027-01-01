@@ -1,13 +1,16 @@
-// The daily routine (docs/daily.md): two comparisons, one news story, one guide and one correction. Used by the writer and by .github/workflows/daily.yml.
+// The daily routine (docs/daily.md): one comparison, one new place, one news story, one guide and one correction. Used by the writer and by .github/workflows/daily.yml.
 //   today              the job of this run and what came out today
 //   next               the page to correct
 //   pair               the next comparison of the queue, with all that the site knows of both places
+//   new                the next new place of the queue, with its numbers and those of the place to compare it with
+//   drawing            checks daily/drawing.svg and shows it beside the others in daily/drawing.png
 //   place <id>         all that the site knows of one place, and the names that write each number in a text
 //   read <url> [words] the text of a source exactly as the checker sees it, around the words
 //   check              prints OK or every problem of the files in daily/ (exit 1)
 //   register           puts them into the site and writes daily/log.json
 import { existsSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { parse } from 'yaml';
+import { COLORS, drawing, sheet } from './drawing.mjs';
 import { opinions } from './opinion.mjs';
 import { official, open, plain } from './sources.mjs';
 import { away, fill, hotel, MONTHS, ROWS, show, text } from '../src/lib/specs.ts';
@@ -16,10 +19,15 @@ import { found } from '../src/lib/sizes.ts';
 const root = new URL('..', import.meta.url).pathname, at = (f) => root + f;
 const json = (f) => JSON.parse(readFileSync(at(f), 'utf8')), save = (f, v) => writeFileSync(at(f), JSON.stringify(v, null, 1) + '\n');
 const NY = (o) => new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/New_York', ...o }).format(process.env.NOW ? new Date(process.env.NOW) : new Date());
-export const PLAN = [['06', 'pair'], ['07', 'pair'], ['08', 'news'], ['09', 'guide'], ['10', 'fix']];
+export const PLAN = [['06', 'pair'], ['07', 'place'], ['08', 'news'], ['09', 'guide'], ['10', 'fix']];
 const slugOf = (p) => `${p.a}-vs-${p.b}`, key = (p) => [p.a, p.b].sort().join();
 /** The first comparison of the queue that is not on the site. */
 export const nextPair = (queue, pairs) => { const q = queue.find(([a, b]) => !pairs.some((p) => key(p) === [a, b].sort().join())); return q ? { a: q[0], b: q[1] } : null; };
+
+/** The first place of the queue that is not on the site, and the one to compare it with. Its numbers come from scripts/make-places.py, none from the writer. */
+export const nextPlace = (queue, places) => queue.find((q) => !places.some((c) => c.id === q.place.id)) ?? null;
+/** When no place is left, its hour goes to one more comparison. */
+export const slots = (queue, places) => PLAN.map(([h, k]) => [h, k === 'place' && !nextPlace(queue, places) ? 'pair' : k]);
 
 /** The numbers written in a text, without thousands separators: "$30,920 and 1.5" -> 30920, 1.5 */
 export const numbers = (s) => [...plain(s).replace(/(\d),(?=\d{3}(?!\d))/g, '$1').matchAll(/\d+(?:\.\d+)?/g)].map(([n]) => String(+n));
@@ -50,13 +58,13 @@ const runs = (s, n) => { const w = words(s); return new Set(w.slice(0, Math.max(
 const prose = (md) => md.replace(/^---.*?\n---\n/s, '').replace(/\]\([^)]*\)/g, ']').replace(/[#|*[\]>-]/g, ' ');
 const textOf = (l) => l.flat().join('\n'), bare = (t) => t.replace(/\{[^}]*\}/g, ' ');
 const articles = () => ['news', 'guides'].flatMap((k) => readdirSync(at(`src/content/${k}`)).filter((f) => f.endsWith('.md')).map((f) => { const md = readFileSync(at(`src/content/${k}/${f}`), 'utf8'); return { kind: k, slug: f.slice(0, -3), path: `/${k}/${f.slice(0, -3)}/`, md, head: parse(md.split(/^---$/m)[1]) }; }));
-const FILES = ['pair.json', 'news.json', 'news.md', 'guide.json', 'guide.md', 'fix.json', 'fix.md'];
+const FILES = ['pair.json', 'place.json', 'drawing.svg', 'drawing.png', 'news.json', 'news.md', 'guide.json', 'guide.md', 'fix.json', 'fix.md'];
 
 /** What came out today and the job of this run. */
-export function plan(log, date = NY({ dateStyle: 'short' }), hour = NY({ hour: '2-digit' }).slice(0, 2)) {
-  const done = log.filter((x) => x.date === date), left = PLAN.map(([h, kind]) => ({ h, kind }));
+export function plan(log, date = NY({ dateStyle: 'short' }), hour = NY({ hour: '2-digit' }).slice(0, 2), slots = PLAN) {
+  const done = log.filter((x) => x.date === date), left = slots.map(([h, kind]) => ({ h, kind }));
   for (const x of done) { const i = left.findIndex((s) => s.kind === x.kind); if (i >= 0) left.splice(i, 1); }
-  const mine = PLAN.find(([h]) => h === hour);
+  const mine = slots.find(([h]) => h === hour);
   if (mine) return { done, job: left.some((s) => s.h === hour) || (mine[1] === 'pair' && left.some((s) => s.kind === 'pair')) ? mine[1] : null };
   return { done, job: left[0]?.kind ?? null }; // the last run of the day makes up for one that failed
 }
@@ -128,6 +136,7 @@ function checkText(name, l, S, allowed, bad, known, others, texts, least) {
   for (const o of new Set(opinions(full))) bad.push(`${name}: opinion: "${o}"`);
   const mine = raw.split(/(?<=[.!?])\s+|\n/).filter((x) => x.length > 40); for (const o of others) { const hit = mine.find((x) => o.text.includes(x)); if (hit) bad.push(`${name}: also in ${o.name}: "${hit.slice(0, 80)}"`); }
   for (const s of full.split(/(?<=[.?!])\s+|\n/)) if (words(s).length > 38) bad.push(`${name}: sentence of ${words(s).length} words: "${s.slice(0, 80)}"`);
+  const rank = full.match(/\b(?:(?:on|of|in) (?:this|our) (?:site|list)|(?:places|cities) (?:here|on this site|we (?:have|cover|compare))|our [A-Z]\w+ (?:list|places))\b/); if (rank) bad.push(`${name}: "${rank[0]}": new places arrive every day, so nothing is ranked against the whole site`);
   style(name, raw, bad); original(name, bare(raw), others.map((o) => ({ ...o, text: bare(o.text) })), texts, bad);
 }
 const DATES = (d) => { const x = new Date(`${d}T12:00:00Z`), f = (o) => x.toLocaleDateString('en-US', { timeZone: 'UTC', ...o }), y = d.slice(0, 4), day = +d.slice(8); return [d, `${f({ month: 'long' })} ${day}, ${y}`, `${f({ month: 'short' })} ${day}, ${y}`, `${f({ month: 'short' })}. ${day}, ${y}`, `${day} ${f({ month: 'long' })} ${y}`, `${+d.slice(5, 7)}/${day}/${y}`, `${d.slice(5, 7)}/${d.slice(8)}/${y}`, d.replaceAll('-', '')]; };
@@ -183,13 +192,15 @@ async function checkArticle(kind, d, md, S, bad, old) {
   return { head, facts: new Set(d.proof?.map((p) => plain(p.quote ?? ''))).size };
 }
 
+/** Who sells, reviews or only repeats others. The facts of a sight come from its own page or from the tourism board. */
+const SELLERS = /^https:\/\/(?:[\w-]+\.)*(?:tripadvisor|yelp|booking|expedia|viator|getyourguide|klook|kayak|airbnb|hotels|agoda|wikipedia|wikivoyage|lonelyplanet|timeout|google)\.[a-z.]+(?:\/|$)/i;
 const have = (f) => existsSync(at(`daily/${f}`));
 const only = (d, keys, bad) => { for (const k of Object.keys(d)) if (!keys.includes(k)) bad.push(`unknown "${k}": only ${keys.join(', ')}`); };
 /** Checks what is in daily/. Returns the job, ready to be put into the site. */
 async function check() {
-  const S = { places: json('src/data/places.json'), pairs: json('src/data/pairs.json'), about: json('src/data/about.json'), sights: json('src/data/sights.json'), queue: json('data/queue.json'), reads: articles(), log: json('daily/log.json') }, bad = [], name = (id) => S.places.find((c) => c.id === id)?.name;
+  const S = { places: json('src/data/places.json'), pairs: json('src/data/pairs.json'), about: json('src/data/about.json'), sights: json('src/data/sights.json'), queue: json('data/queue.json'), ready: json('data/places-queue.json'), reads: articles(), log: json('daily/log.json') }, bad = [], name = (id) => S.places.find((c) => c.id === id)?.name;
   S.prior = [...S.pairs.map((p) => ({ name: slugOf(p), text: textOf(p.text) })), ...Object.entries(S.about).map(([id, l]) => ({ name: `the text of ${id}`, text: textOf(l) }))];
-  const kinds = ['pair', 'news', 'guide', 'fix'].filter((k) => have(`${k}.json`)); let job = {};
+  const kinds = ['pair', 'place', 'news', 'guide', 'fix'].filter((k) => have(`${k}.json`)); let job = {};
   if (kinds.length !== 1) return { bad: [`daily/ must hold exactly one job, and it holds: ${kinds.join(', ') || 'nothing'}`] };
   const kind = kinds[0]; let d; try { d = json(`daily/${kind}.json`); } catch (e) { return { bad: [`daily/${kind}.json: ${e.message}`] }; }
   const two = (good) => { if (new Set(good.map((p) => plain(p.quote))).size < 2) bad.push('proof: at least two quotes for what the text says besides the numbers of the site'); };
@@ -201,6 +212,31 @@ async function check() {
     checkText(`pair ${slugOf(q)}`, d.text, S, [q.a, q.b], bad, known, S.prior, texts, 90);
     const raw = JSON.stringify(d.text ?? ''); for (const id of [q.a, q.b]) if (!raw.includes(`{${id}.`)) bad.push(`pair: no number of ${id}`); if ((raw.match(/\{/g) ?? []).length < 4) bad.push('pair: at least four numbers, written as {paris.hot}');
     job = { kind, facts: new Set(raw.match(/\{[^}]+\}/g)).size + good.length, path: `/compare/${slugOf(q)}/`, title: `${name(q.a)} vs ${name(q.b)}`, proof: d.proof, changed: true, new: true, what: [], images: [slugOf(q)], put() { save('src/data/pairs.json', [...S.pairs, { a: q.a, b: q.b, text: d.text }]); } };
+  } else if (kind === 'place') {
+    const q = nextPlace(S.ready, S.places); if (!q) return { bad: ['place: the queue is over'] };
+    if (d.id !== q.place.id) return { bad: [`place: the next one of the queue is ${q.place.id}`] };
+    only(d, ['id', 'tint', 'art', 'about', 'sights', 'compare', 'proof'], bad);
+    const c = q.place, T = { ...S, places: [...S.places, c] }, rival = S.places.find((x) => x.id === q.rival), p = { a: c.id, b: q.rival, text: d.compare }, { known, texts, good } = await prove(d.proof, bad); if (!rival) bad.push(`place: ${q.rival} is not on the site`);
+    checkText(`the text of ${c.id}`, d.about, T, [c.id], bad, known, [...S.prior, { name: 'the comparison', text: textOf(d.compare ?? []) }], texts, 50);
+    checkText(`compare ${slugOf(p)}`, d.compare, T, [c.id, q.rival], bad, known, S.prior, texts, 90);
+    const raw = JSON.stringify(d.compare ?? ''), mine = JSON.stringify(d.about ?? ''); for (const id of [c.id, q.rival]) if (!raw.includes(`{${id}.`)) bad.push(`compare: no number of ${id}`); if ((raw.match(/\{/g) ?? []).length < 4) bad.push('compare: at least four numbers, written as {paris.hot}'); if (!mine.includes('{')) bad.push('about: at least one number of the place, written as {paris.hot}');
+    const l = Array.isArray(d.sights) ? d.sights : []; if (l.length !== 6 || new Set(l.map((x) => x.name)).size !== 6) bad.push('sights: six different ones');
+    for (const x of l) {
+      const n = `sights: ${x.name}`; if (!x.name || x.name.length > 60 || !x.publisher || x.publisher.length > 60 || Object.keys(x).some((k) => !['name', 'text', 'url', 'publisher'].includes(k))) bad.push(`${n}: only name, text, url and publisher, names up to 60 characters`);
+      if (!(x.text?.length >= 70 && x.text.length <= 235)) { bad.push(`${n}: 70 to 235 characters, and it has ${x.text?.length ?? 0}`); continue; }
+      if (/[{}<>]/.test(x.text)) bad.push(`${n}: plain text, without braces or HTML`); if (/\$|\u20ac|\u00a3|\u00a5|\b(?:tickets?|admission) (?:costs?|is|are)\b/i.test(x.text)) bad.push(`${n}: no ticket price, it changes`);
+      const own = good.filter((y) => y.url === x.url), nums = new Set(own.flatMap((y) => numbers(y.quote))); if (!own.length) bad.push(`${n}: needs a quote from its own page, ${x.url}`);
+      for (const v of numbers(x.text)) if (!nums.has(v) && !(Number.isInteger(+v) && +v <= 10)) bad.push(`${n}: ${v} is in no quote of ${x.url}`);
+      if (SELLERS.test(x.url ?? '')) bad.push(`${n}: not a seller, a review site or an encyclopedia. Use the page of the sight, the city or the tourism board`);
+      for (const o of new Set(opinions(x.text))) bad.push(`${n}: opinion: "${o}"`); style(n, `${x.name} ${x.text} ${x.publisher}`, bad); original(n, x.text, [{ name: 'the text of the page', text: bare(textOf(d.about ?? [])) }, { name: 'the comparison', text: bare(textOf(d.compare ?? [])) }, ...S.prior.map((o) => ({ ...o, text: bare(o.text) }))], texts, bad);
+    }
+    if (!(d.art?.length >= 8 && d.art.length <= 60) || /[{}<>.]/.test(d.art) || opinions(d.art).length) bad.push('art: what the drawing shows, in 8 to 60 characters, such as "the Eiffel Tower"');
+    const svg = have('drawing.svg') ? readFileSync(at('daily/drawing.svg'), 'utf8').trim() + '\n' : ''; if (!svg) bad.push('drawing: daily/drawing.svg is missing'); else bad.push(...await drawing(svg, d.tint));
+    job = { kind, facts: new Set((raw + mine).match(/\{[^}]+\}/g)).size + good.length, path: `/places/${c.id}/`, title: c.name, proof: d.proof, changed: true, new: true, what: [`Lugar novo, comparado com ${rival?.name}`], images: [c.id, slugOf(p)], put() {
+      const file = 'src/data/places.json'; writeFileSync(at(file), readFileSync(at(file), 'utf8').replace(/\n\]\s*$/, () => `,\n${JSON.stringify(c)}\n]\n`));
+      save('src/data/about.json', { ...S.about, [c.id]: d.about }); save('src/data/sights.json', { ...S.sights, [c.id]: l }); save('src/data/pairs.json', [...S.pairs, p]); writeFileSync(at(`public/place/${c.id}.svg`), svg);
+      const [tints, art, ...rest] = readFileSync(at('src/lib/tints.ts'), 'utf8').split('\n};'); writeFileSync(at('src/lib/tints.ts'), [`${tints}\n  '${c.id}': ${d.tint},`, `${art}\n  '${c.id}': ${JSON.stringify(d.art)},`, ...rest].join('\n};'));
+    } };
   } else if (kind !== 'fix') {
     if (!have(`${kind}.md`)) return { bad: [`no daily/${kind}.md`] };
     only(d, ['slug', 'happened', 'math', 'proof'], bad);
@@ -256,9 +292,17 @@ function card(c, about, sights) {
 }
 const [cmd, ...args] = process.argv[1]?.endsWith('daily.mjs') ? process.argv.slice(2) : [];
 const cards = (ids) => { const l = json('src/data/places.json'), a = json('src/data/about.json'), s = json('src/data/sights.json'); return ids.map((id) => { const c = l.find((x) => x.id === id); if (!c) throw new Error(`no place ${id}`); card(c, a[id], s[id]); return c; }); };
-if (cmd === 'today') { const p = plan(json('daily/log.json')); console.log(`New York: ${NY({ dateStyle: 'short', timeStyle: 'short' })}`); p.done.forEach((x) => console.log(`done: ${x.kind} ${x.path}`)); console.log(p.job ? `JOB OF THIS RUN: ${p.job}` : 'NOTHING TO DO: this run is already covered'); }
+if (cmd === 'today') { const q = json('data/places-queue.json'), l = json('src/data/places.json'), p = plan(json('daily/log.json'), undefined, undefined, slots(q, l)); console.log(`New York: ${NY({ dateStyle: 'short', timeStyle: 'short' })}`); p.done.forEach((x) => console.log(`done: ${x.kind} ${x.path}`)); console.log(p.job ? `JOB OF THIS RUN: ${p.job}` : 'NOTHING TO DO: this run is already covered'); }
 else if (cmd === 'next') console.log(nextFix(json('daily/log.json'), json('src/data/places.json'), json('src/data/pairs.json'), articles()));
 else if (cmd === 'place') cards(args);
+else if (cmd === 'new') {
+  const l = json('src/data/places.json'), q = nextPlace(json('data/places-queue.json'), l); if (!q) console.log('THE QUEUE IS OVER');
+  else { console.log(`NEW PLACE: id = ${q.place.id}, compared with ${q.rival}`); card(q.place, [], []); cards([q.rival]); const b = l.find((c) => c.id === q.rival); console.log(`\n{${q.place.id}+${q.rival}.km} straight line between them: ${show({ kind: 'dist' }, away(q.place.at, b.at))}\nTints: ${Object.keys(COLORS).join(', ')}`); }
+}
+else if (cmd === 'drawing') {
+  const d = json('daily/place.json'), svg = readFileSync(at('daily/drawing.svg'), 'utf8').trim(), bad = await drawing(svg, d.tint), l = json('src/data/places.json'), q = nextPlace(json('data/places-queue.json'), l), six = [q.rival, ...l.filter((c) => c.region === q.place.region && c.id !== q.rival).map((c) => c.id), ...l.map((c) => c.id)];
+  if (bad.length) console.log(bad.join('\n')); if (COLORS[d.tint]) { writeFileSync(at('daily/drawing.png'), await sheet(svg, d.tint, [...new Set(six)])); console.log('Now look at daily/drawing.png: yours is the large one, drawings of the site are below it.'); } if (bad.length) process.exit(1); console.log('OK: the drawing passes');
+}
 else if (cmd === 'pair') {
   const q = nextPair(json('data/queue.json'), json('src/data/pairs.json')); if (!q) console.log('THE QUEUE IS OVER');
   else { console.log(`NEXT COMPARISON: a = ${q.a}, b = ${q.b}`); const [a, b] = cards([q.a, q.b]); console.log(`\n{${q.a}+${q.b}.km} straight line between them: ${show({ kind: 'dist' }, away(a.at, b.at))}`); }
