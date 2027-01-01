@@ -1,0 +1,16 @@
+{
+  "name": "sidebytrip-monitor",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  // The account that hosts the site, so that the panel never goes to another one.
+  "account_id": "4a1251a1a5ba7b6039534fe50f635cac",
+  "workers_dev": true,
+  "preview_urls": false, // one address only
+  // Every hour: is the site online, and did the publications of the day arrive? (docs/daily.md)
+  "triggers": { "crons": ["25 * * * *"] },
+  "vars": { "SITE": "https://sidebytrip.com" },
+  // One small key with the last 60 checks. Without an id, Wrangler creates the namespace on the first deploy.
+  "kv_namespaces": [{ "binding": "KV" }],
+  "observability": { "enabled": true }
+  // Secret, never written here: ADMIN_PASSWORD
+}

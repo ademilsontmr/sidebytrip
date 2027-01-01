@@ -7,6 +7,7 @@ Five publications a day, one per hour in New York time: a new comparison at 6, a
 - To stop: pause the task at claude.ai/code/routines. To undo a publication: `git revert` its commit.
 - IndexNow gets every new and changed page by itself.
 - The general panel (painel-geral) reads `/status.json`, which the build writes. The hours are also in its `src/schedule.js`.
+- Control panel: `monitor/`, a Worker at sidebytrip-monitor.siteinstabz.workers.dev. It reads the same file. Publish it with `npx wrangler deploy` inside `monitor/`. Its days are those of New York, and the hours are also in `monitor/src/core.js`. Its password is the secret `ADMIN_PASSWORD`.
 
 # Instructions of the daily writer
 
