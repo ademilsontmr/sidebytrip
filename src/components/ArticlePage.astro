@@ -23,7 +23,7 @@ const schema = { '@type': k.schema, '@id': `${url}#article`, headline: d.title, 
   <figure><Photo place={c} eager />{d.caption && <figcaption>{d.caption}</figcaption>}</figure>
   <div class="short"><h2>In short</h2><ul>{d.short.map((s) => <li>{s}</li>)}</ul></div>
   <Content />
-  <h2>Sources</h2><ul class="src">{shown(d.sources).map((s) => <li><a href={s.url} rel="noopener">{s.name}</a></li>)}</ul>
+  <h2>Sources</h2><ul class="src">{shown(d.sources).map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.name}</a></li>)}</ul>
   </article>
   <section class="block"><h2>{about.length > 1 ? 'Places mentioned' : 'Place mentioned'}</h2><div class="places">{about.map((x) => <PlaceCard c={x} />)}</div></section>
   <aside class="more-reads block" aria-label={`More ${k.name.toLowerCase()}`}><div class="sec-h"><h2>More {k.name.toLowerCase()}</h2><a href={`/${a.collection}/`}>All {k.name.toLowerCase()}</a></div><div class="grid rail phone-3">{more.map((x) => <ArticleCard a={x} />)}</div></aside>

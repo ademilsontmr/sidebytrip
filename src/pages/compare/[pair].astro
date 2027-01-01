@@ -1,4 +1,5 @@
 ---
+import { MAX_SOURCES } from '../../lib/articles.ts';
 import { landHtml } from '../../lib/flags.ts';
 import Base from '../../layouts/Base.astro';
 import Share from '../../components/Share.astro';
@@ -24,7 +25,10 @@ const head = [`${t}: Costs, Weather, Airports and Sights`, `${t}: Costs, Weather
 const faqSchema = { '@type': 'FAQPage', '@id': `https://sidebytrip.com/compare/${slug(p)}/#faq`, mainEntity: asks.map(([q, x]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: x } })) };
 /** One line for each kind of source, with a link for each place, and one link when both use the same. */
 const src = (f: (c: Place) => { src: string | null; url: string | null } | null | undefined) => two.map((c) => ({ c, s: f(c) })).filter((x) => x.s?.url).filter((x, i, l) => l.findIndex((y) => y.s!.url === x.s!.url) === i).map((x) => ({ url: x.s!.url!, name: x.s!.src! }));
-const sources: [string, { url: string; name: string }[]][] = ([['Weather', src((c) => c.climate)], ['Hotel and meal allowances', src((c) => c.cost)], ['Airports', src((c) => c.airport)], ['People', src((c) => c.people)], ['World Heritage', [{ url: 'https://data.unesco.org/explore/dataset/whc001/', name: 'UNESCO World Heritage List' }]]] as [string, { url: string; name: string }[]][]).filter(([, l]) => l.length);
+const every: [string, { url: string; name: string }[]][] = ([['Weather', src((c) => c.climate)], ['Hotel and meal allowances', src((c) => c.cost)], ['Airports', src((c) => c.airport)], ['People', src((c) => c.people)], ['World Heritage', [{ url: 'https://data.unesco.org/explore/dataset/whc001/', name: 'UNESCO World Heritage List' }]]] as [string, { url: string; name: string }[]][]).filter(([, l]) => l.length);
+/** At most five links. Weather, allowances and airports come first, and each place page has all of its own. */
+let room = MAX_SOURCES - 1;
+const sources = every.map(([k, l]): typeof every[number] => { if (k === 'World Heritage') return [k, l]; const some = l.slice(0, room); room -= some.length; return [k, some]; }).filter(([, l]) => l.length);
 ---
 <Base title={head} description={summary} image={a.photo} share={slug(p)} schema={[faqSchema]} page={{ about: two.map(placeRef) }} crumbs={[['Compare', '/compare/'], [t, `/compare/${slug(p)}/`]]}>
   <div class="wrap">
@@ -40,7 +44,7 @@ const sources: [string, { url: string; name: string }[]][] = ([['Weather', src((
   <section class="block" id="faq"><h2>{t}: common questions</h2><div class="faq">{asks.map(([q, x], i) => <details open={i === 0}><summary>{q}</summary><p>{x}</p></details>)}</div></section>
   <section class="block"><h2>More comparisons</h2><div class="grid rail">{others.map((x) => <PairCard p={x} />)}</div></section>
   {two.some((c) => c.heritage.length) && <section class="block" id="heritage"><h2>World Heritage sites</h2><div class="picks">{two.map((c) => <div class="card"><h3>{name(c)}</h3>{c.heritage.length ? <ul class="sites">{c.heritage.map((x) => <li><a href={`https://whc.unesco.org/en/list/${x.id}/`} rel="noopener">{x.name}</a> <small>listed in {x.year}</small></li>)}</ul> : <p>None within 25 km (15 miles) of the center.</p>}</div>)}</div></section>}
-  <section class="block"><h2>Sources</h2><ul class="src">{sources.map(([k, l]) => <li>{k}: {l.map((s, i) => <>{i > 0 && ', '}<a href={s.url} rel="noopener">{s.name}</a></>)}</li>)}</ul><p class="credit">Dates, methods and the rest of the sources are in <a href="/methodology/">Where the data comes from</a>.</p></section>
+  <section class="block"><h2>Sources</h2><ul class="src">{sources.map(([k, l]) => <li>{k}: {l.map((s, i) => <>{i > 0 && ', '}<a href={s.url} target="_blank" rel="noopener">{s.name}</a></>)}</li>)}</ul><p class="credit">Every source of each place is on the pages of <a href={`/places/${a.id}/`}>{name(a)}</a> and <a href={`/places/${b.id}/`}>{name(b)}</a>. Dates and methods are in <a href="/methodology/">Where the data comes from</a>.</p></section>
   </div>
   <Reads places={two} />
 <script>

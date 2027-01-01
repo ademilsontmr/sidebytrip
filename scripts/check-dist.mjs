@@ -22,7 +22,9 @@ for (const f of pages) {
   const seen = h.match(/<body.*<\/body>/s)[0].replace(/<(script|style).*?<\/\1>/gs, '').replace(/<[^>]+>/g, ' ');
   if (/undefined|NaN\b|\bnull\b|\{[a-z-]+\.\w+\}|USDA|calorie/.test(seen)) bad.push(`${f}: strange word "${seen.match(/.{20}(?:undefined|NaN|\bnull\b|\{[a-z-]+\.\w+\}|USDA|calorie).{20}/)?.[0]}"`);
   if (/^(news|guides)\/(?!page\/).+\/index/.test(f)) { const a = ld.find((x) => x['@id']?.endsWith('#article')); if (!a?.datePublished || !a.citation?.length || !h.includes(`datetime="${a.datePublished.slice(0, 10)}"`)) bad.push(`${f}: article without date or sources`); }
-  if ((h.match(/<ul class="src">(.*?)<\/ul>/s)?.[1].match(/<li/g) ?? []).length > 5) bad.push(`${f}: more than 5 sources on the page`);
+  const from = (h.match(/<ul class="src">(.*?)<\/ul>/s)?.[1] ?? '').match(/<a [^>]*>/g) ?? [];
+  if (from.length > 5) bad.push(`${f}: more than 5 sources on the page`);
+  if (from.some((a) => !/target="_blank"/.test(a))) bad.push(`${f}: a source that does not open in a new tab`);
   for (const [, u] of h.matchAll(/href="(\/[^"#?]*)/g)) { links++; if (!existsSync(`${dist}${u}${u.endsWith('/') ? 'index.html' : ''}`)) bad.push(`${f}: broken link ${u}`); }
 }
 if (bad.length) { console.error(bad.join('\n')); process.exit(1); }
