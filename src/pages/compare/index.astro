@@ -10,7 +10,7 @@ import { name, namesHtml, notes, photoHtml, tableHtml } from '../../lib/specs.ts
 // The two places shown before any choice are already in the page, so nothing moves when the script starts.
 const two = [byId(pairs[0].a), byId(pairs[0].b)], both = pairs.find((p) => two.every((c) => [p.a, p.b].includes(c.id)))!;
 ---
-<Base title="Compare Travel Destinations: Up to 4 Side by Side" description="Choose up to four places and compare hotel and meal allowances, weather, rain, airports, World Heritage sites, time zones and plugs in one table." crumbs={[['Compare', '/compare/']]}>
+<Base share="compare" title="Compare Travel Destinations: Up to 4 Side by Side" description="Choose up to four places and compare hotel and meal allowances, weather, rain, airports, World Heritage sites, time zones and plugs in one table." crumbs={[['Compare', '/compare/']]}>
   <div class="wrap"><h1 style="margin-top:1rem">Compare up to four places</h1>
   <form class="slots" id="tool" data-pairs={JSON.stringify(pairs.map(slug))}>{[0, 1, 2, 3].map((i) => <div class={`slot${two[i] ? '' : ' empty'}`}><button type="button" class="x" aria-label={`Remove place ${i + 1}`}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="face">{two[i] ? <Fragment set:html={photoHtml(two[i], true)} /> : <div class="plus"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div>}</div><label for={`s${i}`}>Place {i + 1}</label><select id={`s${i}`} data-pick><option value="">Add a place</option>{GROUPS.map((m) => <optgroup label={m}>{places.filter((c) => c.region === m).map((c) => <option value={c.id} selected={c.id === two[i]?.id}>{name(c)}</option>)}</optgroup>)}</select></div>)}</form>
   <PickPlace />

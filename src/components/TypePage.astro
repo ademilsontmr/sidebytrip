@@ -16,7 +16,7 @@ const sorts = [['name', 'Name'], ['hotel', 'Lowest hotel allowance'], ['hot', 'W
 const say2 = (x: ReturnType<typeof lead>, r: Row) => `${and(x.who.map(name))}, ${show(r, x.best)}`;
 const reads = some((await articles('guides')).filter((a) => a.data.types.includes(t.path)));
 ---
-<Base title={t.title} description={`${t.intro}`} image={list[0]?.photo} page={{ '@type': 'CollectionPage', mainEntity: listSchema(t.name, list.map((c) => [name(c), `/places/${c.id}/`])) }} crumbs={[[t.name, t.path]]}>
+<Base share={t.path.slice(1, -1)} title={t.title} description={`${t.intro}`} image={list[0]?.photo} page={{ '@type': 'CollectionPage', mainEntity: listSchema(t.name, list.map((c) => [name(c), `/places/${c.id}/`])) }} crumbs={[[t.name, t.path]]}>
   <div class="wrap"><h1 style="margin-top:1rem">{t.h1}</h1><p class="lead">{t.intro}</p>
   <div class="slide"><div class="sort" role="group" aria-label="Sort places">{sorts.map(([k, l]) => <button class="chip" type="button" data-sort={k} aria-pressed="false">{l}</button>)}</div><button type="button" class="next" aria-label="Show more sorting options" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>
   <section class="block" style="padding-top:.25rem"><h2 class="sr">{t.name}</h2><PlaceGrid places={list} /></section>

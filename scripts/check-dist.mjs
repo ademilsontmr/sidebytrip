@@ -1,7 +1,7 @@
 // Every internal link must lead to a page that exists, and titles must be unique.
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-const dist = fileURLToPath(new URL('../dist', import.meta.url)), bad = [], titles = new Map(); let links = 0;
+const dist = fileURLToPath(new URL('../dist', import.meta.url)), bad = [], titles = new Map(), cards = new Map(); let links = 0;
 const pages = readdirSync(dist, { recursive: true }).filter((f) => f.endsWith('.html'));
 for (const f of pages) {
   const h = readFileSync(`${dist}/${f}`, 'utf8'), t = h.match(/<title>(.*?)<\/title>/)?.[1];
@@ -11,6 +11,7 @@ for (const f of pages) {
   if (!/name="robots" content="noindex"/.test(h) && !ld.some((x) => x['@id']?.endsWith('#webpage'))) bad.push(`${f}: no structured data`);
   const og = h.match(/og:image" content="https:\/\/sidebytrip\.com([^"]+)/)?.[1];
   if (!og || !existsSync(`${dist}${og}`)) bad.push(`${f}: no share image (npm run share-images)`);
+  if (!/\/page\/|^404/.test(f)) { if (cards.has(og)) bad.push(`${f}: same share image as ${cards.get(og)}`); cards.set(og, f); }
   if (!h.trimEnd().endsWith('</html>')) bad.push(`${f}: something comes after </html>`);
   const about = h.match(/name="description" content="(.*?)"/)?.[1] ?? '';
   if (t.replace(/&#?\w+;/g, '.').length > 60 || about.replace(/&#?\w+;/g, '.').length > 160) bad.push(`${f}: title or description too long`);

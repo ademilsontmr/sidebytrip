@@ -13,7 +13,7 @@ const all = await list(kind), last = pages(all.length), shown = all.slice((n - 1
 const near = [...new Set([1, n - 1, n, n + 1, last])].filter((x) => x >= 1 && x <= last).sort((a, b) => a - b);
 const name = KINDS[kind].name, first = n === 1;
 ---
-<Base title={first ? text.title : `${text.h1}, page ${n} of ${last}`} description={first ? text.about : `Page ${n} of ${last}. ${text.lead}`} page={{ '@type': 'CollectionPage', mainEntity: listSchema(name, shown.map((a) => [a.data.title, path(a)])) }} crumbs={[[name, `/${kind}/`], ...(first ? [] : [[`Page ${n}`, pagePath(kind, n)] as [string, string]])]}>
+<Base share={kind} title={first ? text.title : `${text.h1}, page ${n} of ${last}`} description={first ? text.about : `Page ${n} of ${last}. ${text.lead}`} page={{ '@type': 'CollectionPage', mainEntity: listSchema(name, shown.map((a) => [a.data.title, path(a)])) }} crumbs={[[name, `/${kind}/`], ...(first ? [] : [[`Page ${n}`, pagePath(kind, n)] as [string, string]])]}>
   <div class="wrap"><h1 style="margin-top:1rem">{text.h1}{!first && <span class="sr">, page {n}</span>}</h1><p class="lead">{text.lead}</p><h2 class="sr">{first ? 'Latest' : 'Older'}</h2><div class="grid" style="margin-top:1.5rem">{shown.map((a) => <ArticleCard a={a} />)}</div>
   {last > 1 && <nav class="pager" aria-label={`${name} pages`}>
     {first ? <span /> : <a href={pagePath(kind, n - 1)} rel="prev">Newer</a>}
