@@ -39,5 +39,23 @@
    "https://www.nps.gov/goga/learn/nature/weather.htm",
    "https://www.amtrak.com/coast-starlight-train"
   ]
+ },
+ {
+  "t": "2027-01-01T13:12:26.368Z",
+  "date": "2027-01-01",
+  "kind": "news",
+  "path": "/news/national-park-pass-commercial-tours-2027/",
+  "title": "National Park Tours: The $250 Pass Still Counts in 2027",
+  "new": true,
+  "changed": true,
+  "facts": 28,
+  "what": [],
+  "sources": [
+   "https://www.doi.gov/pressreleases/department-interior-announces-2026-national-park-entrance-fee-policies-continue-2027",
+   "https://www.nps.gov/planyourvisit/passes.htm",
+   "https://www.nps.gov/aboutus/commercial-tours-and-nonresident-fees.htm",
+   "https://www.nps.gov/grca/planyourvisit/fees.htm",
+   "https://www.wyomingpublicmedia.org/2026-12-30/national-park-service-reverses-course-on-foreign-visitor-price-hike"
+  ]
  }
 ]

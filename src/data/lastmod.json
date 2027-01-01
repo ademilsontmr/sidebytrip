@@ -152,7 +152,7 @@
   "date": "2027-01-01"
  },
  "/": {
-  "hash": "3f5174afe328",
+  "hash": "672e90941620",
   "date": "2027-01-01"
  },
  "/latin-america/": {
@@ -172,7 +172,11 @@
   "date": "2027-01-01"
  },
  "/news/": {
-  "hash": "b0071dd6676a",
+  "hash": "c7bf12c05e9c",
+  "date": "2027-01-01"
+ },
+ "/news/national-park-pass-commercial-tours-2027/": {
+  "hash": "5497a65a90f3",
   "date": "2027-01-01"
  },
  "/news/venice-access-fee-2027-dates/": {
