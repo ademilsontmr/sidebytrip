@@ -1,0 +1,502 @@
+{
+ "paris": [
+  [
+   "How the year feels",
+   "Summers are warm without being extreme, with an average high of {paris.hot}, and short heat waves can go well past that. Winter is gray and cool and rarely brings snow. Rain is spread over every month, so no season is dry."
+  ],
+  [
+   "The layout",
+   "The city is a compact oval cut by the Seine and divided into 20 districts that spiral out from the Louvre. The riverbanks between the Île Saint-Louis and the Eiffel Tower are one World Heritage site. Versailles, another one, is a suburban train ride away."
+  ]
+ ],
+ "london": [
+  [
+   "Less rain than its fame",
+   "London gets {london.rain} of rain a year, less than half of Tokyo's or Miami's. It falls often and lightly, on {london.wet} days. Long summer evenings are a feature of the north: the longest day has {london.longest} of light, and the shortest only {london.shortest}."
+  ],
+  [
+   "Several centers in one",
+   "Westminster, the City and the South Bank follow the Thames and are all close to the river. Three of the four World Heritage sites here are on it: Westminster, the Tower and Greenwich. The fourth is Kew Gardens. Heathrow is one of several airports that serve the city."
+  ]
+ ],
+ "new-york": [
+  [
+   "Four clear seasons",
+   "Summer is hot and humid, with highs of {new-york.hot}. January lows average {new-york.cold}, and snow comes most winters. Spring and fall are short and mild. Rain falls in every month."
+  ],
+  [
+   "Five boroughs and one island",
+   "Most first visits stay in Manhattan, a narrow island with a street grid that makes it easy to find the way. The Statue of Liberty and the Guggenheim Museum are on the World Heritage List. JFK is the airport used here, and Newark and LaGuardia serve the city too."
+  ]
+ ],
+ "chicago": [
+  [
+   "Lake and prairie",
+   "Chicago has hot summers, at {chicago.hot}, and some of the coldest winters among the places on this site, at {chicago.cold}. Lake Michigan cools the shore in June and can add snow in winter. Late spring and early fall are mild."
+  ],
+  [
+   "A city of buildings",
+   "The first tall buildings with metal frames rose here in the 1880s, after a fire destroyed the center. Boat tours on the river follow that story. The World Heritage List has Robie House, by Frank Lloyd Wright, in the south of the city. A public park runs along most of the lakefront."
+  ]
+ ],
+ "tokyo": [
+  [
+   "Wet early summer, clear winter",
+   "Rain peaks twice, in the June rainy season and again with the typhoons of September and October. Winter is the clear season, with cold, sunny days. August is hot and sticky, at {tokyo.hot}."
+  ],
+  [
+   "A city of many downtowns",
+   "Tokyo's urban area is one of the largest in the world, with {tokyo.people} people. Instead of one center it has several, such as Shinjuku, Shibuya and Ueno, strung along a loop railway. Haneda is much closer than Narita, the other international airport."
+  ]
+ ],
+ "kyoto": [
+  [
+   "Heat in the basin",
+   "Mountains around the city trap the summer heat, and August highs reach {kyoto.hot}, higher than in Tokyo or Osaka. Winters are chilly, with lows of {kyoto.cold}. Cherry trees flower around early April and maples turn red in November, the two busiest times."
+  ],
+  [
+   "Temples in the city and on the hills",
+   "Seventeen temples, shrines and one castle make up the World Heritage listing. They are spread around the edges of the city and not in one quarter, so visits are usually grouped by area. The old wooden district of Gion is on the east side."
+  ]
+ ],
+ "rome": [
+  [
+   "Long, dry summers",
+   "From June to August there is little rain, with only {rome.driest} in {rome.dryMonth}. The wet months are October and November. The weather station is by the sea, and the center often runs hotter than its {rome.hot}."
+  ],
+  [
+   "A city with a country inside",
+   "Vatican City is a state of its own, with its own World Heritage entry. The historic center of Rome is another, and the Appian Way and Hadrian's Villa in Tivoli complete the list. Much of ancient Rome, from the Forum to the Colosseum, can be walked in one stretch."
+  ]
+ ],
+ "florence": [
+  [
+   "A valley that holds the heat",
+   "Hills ring the city and July highs average {florence.hot}. Nights in winter come close to freezing. Most rain falls in October and November, and {florence.dryMonth} is the driest month."
+  ],
+  [
+   "The Renaissance in a few streets",
+   "The dome by Brunelleschi still shapes the skyline. The historic center is a World Heritage site, and so are the villas that the Medici built in the country around it. The airport is small and only {florence.airkm} away, and many travelers arrive by train from Rome or Milan."
+  ]
+ ],
+ "bangkok": [
+  [
+   "Three seasons",
+   "November to February is dry and a little less hot. April is the hottest month, at {bangkok.hot}. Rain builds from May and peaks in {bangkok.wetMonth}, often as a heavy storm in the late afternoon."
+  ],
+  [
+   "River, temples and trains",
+   "The old royal city sits by the Chao Phraya river, with the Grand Palace, Wat Pho and, on the other bank, Wat Arun. The modern center is further east, along the elevated trains. Boats are part of public transport. The city has no World Heritage site of its own, and Ayutthaya, a former capital, is a day trip."
+  ]
+ ],
+ "kuala-lumpur": [
+  [
+   "Warm rain all year",
+   "Average highs stay between {kuala-lumpur.coolHigh} and {kuala-lumpur.hot} in every month. Rain is as steady. It adds up to {kuala-lumpur.rain} a year, the most of any place on this site, on {kuala-lumpur.wet} days. Storms tend to come in the afternoon and pass."
+  ],
+  [
+   "Towers and forest",
+   "The twin Petronas Towers mark the center. On the northern edge a planted forest, the Forest Research Institute, joined the World Heritage List in 2025. Malay, Chinese and Indian quarters are close to each other, and so is their food. The hotel allowance, {kuala-lumpur.hotel}, is the lowest in our Asian list."
+  ]
+ ],
+ "dubai": [
+  [
+   "Winter is the outdoor season",
+   "From December to March, days are warm and dry. By {dubai.hotMonth}, highs average {dubai.hot} and nights stay at {dubai.hotLow}, so life moves indoors. The whole year brings {dubai.rain} of rain."
+  ],
+  [
+   "A long, thin city",
+   "Dubai stretches along the Gulf. The old quarters by the Creek are at one end, and the Marina and the Palm at the other, with the Burj Khalifa between them. A driverless metro follows that line. The airport is {dubai.airkm} from downtown."
+  ]
+ ],
+ "abu-dhabi": [
+  [
+   "Heat by the Gulf",
+   "Abu Dhabi has the hottest month on this site, with highs of {abu-dhabi.hot} in {abu-dhabi.hotMonth}. Winters are mild and dry. Some months pass with no rain at all."
+  ],
+  [
+   "Islands and a great mosque",
+   "The center is on an island linked by bridges. The Sheikh Zayed Grand Mosque stands at its entrance, and the museum district, with the Louvre Abu Dhabi, is on Saadiyat, another island. The city is the capital of the United Arab Emirates and is quieter than Dubai, an hour or two up the coast by road."
+  ]
+ ],
+ "barcelona": [
+  [
+   "A mild coast",
+   "Winters are soft, with lows of {barcelona.cold}, and summers humid, with highs of {barcelona.hot}. Rain falls on only {barcelona.wet} days a year, and is heaviest in September and October, often as short storms."
+  ],
+  [
+   "Gaudí and the grid",
+   "The works of Antoni Gaudí, the Sagrada Família among them, form one World Heritage listing. They stand in and around the Eixample, a grid of wide streets with cut corners. The Gothic Quarter is older and tighter, and the city beaches start at its edge. Catalan is spoken along with Spanish."
+  ]
+ ],
+ "madrid": [
+  [
+   "Dry air, strong contrasts",
+   "Madrid is far from the sea and more than 600 meters (2,000 feet) up. {madrid.hotMonth} highs average {madrid.hot}, while winter nights drop to {madrid.cold}. It rains little, {madrid.rain} a year, and almost never in July and August."
+  ],
+  [
+   "A mile of museums",
+   "The Prado, the Reina Sofía and the Thyssen stand close to each other, along the avenue that UNESCO lists together with Retiro park. The city keeps late hours, and dinner often starts after nine. High-speed trains leave for most of Spain, and Toledo and Segovia are day trips."
+  ]
+ ],
+ "bali": [
+  [
+   "Dry season in the middle of the year",
+   "The rainy months run from November to March, with {bali.wettest} in {bali.wetMonth}. From May to October the air is drier and a little cooler. These averages come from Denpasar, at sea level. Ubud and the mountains are cooler and wetter."
+  ],
+  [
+   "Rice terraces and temples",
+   "Most people on Bali are Hindu, in a country that is mostly Muslim, and temples and offerings are everywhere. The World Heritage listing covers rice terraces and the water temples that manage their canals. Beaches in the south are the busiest area. Traffic there is slow, so short distances can take long."
+  ]
+ ],
+ "phuket": [
+  [
+   "Calm sea, rough sea",
+   "From December to March the sea is calm and the sky mostly clear. The monsoon brings {phuket.wettest} of rain in {phuket.wetMonth} and strong waves on the west coast, where red flags close beaches to swimmers. Highs barely move, staying near {phuket.hot} in the hottest month."
+  ],
+  [
+   "An island with a bridge",
+   "Phuket is Thailand's largest island and is joined to the mainland by road. The main beaches are on the west side, and the old town, with shophouses from the tin-mining days, is in the south. Boats leave for Phang Nga Bay and the Phi Phi islands. The airport is in the north, {phuket.airkm} from town."
+  ]
+ ],
+ "istanbul": [
+  [
+   "Damp winters, bright summers",
+   "Most of the rain falls from September to March, and {istanbul.wetMonth} is the wettest month. Snow is possible in January and February. Summers are warm, at {istanbul.hot}, and the strait brings a breeze."
+  ],
+  [
+   "Across two continents",
+   "The Bosphorus splits the city between Europe and Asia, and public ferries cross it all day. The historic peninsula, with Hagia Sophia, Topkapi Palace and the city walls, is the World Heritage part. The main airport, opened in 2018, is {istanbul.airkm} from that center and is one of the busiest in this list."
+  ]
+ ],
+ "athens": [
+  [
+   "Heat without rain",
+   "July and August highs average {athens.hot}, with next to no rain. Winter is mild and holds most of the {athens.rain} that fall in a year. On the hottest days the Acropolis can close for some hours in the afternoon."
+  ],
+  [
+   "The hill and the port",
+   "The Acropolis rises from the middle of the city and can be seen from most of it. Below it are the Plaka quarter and the ancient Agora. The port of Piraeus, linked by metro, sends ferries to the islands. The US hotel allowance rises from {athens.hotelLow} in winter to {athens.hotelHigh} between May and October."
+  ]
+ ],
+ "hong-kong": [
+  [
+   "Typhoon season",
+   "Summer is hot, humid and very wet, and typhoons can stop the city for a day between June and October. From November to February the weather is dry and mild, with lows near {hong-kong.cold} in {hong-kong.coldMonth}."
+  ],
+  [
+   "Peaks and harbor",
+   "Skyscrapers fill a strip of flat land on both sides of Victoria Harbour, and a ferry and trains cross it. Most of the territory is green hills and islands, with long trails. Hong Kong is a special region of China with its own money and its own border controls."
+  ]
+ ],
+ "singapore": [
+  [
+   "No seasons to plan around",
+   "It is hot and humid all year, with highs from {singapore.coolHigh} to {singapore.hot}. Rain falls in every month and is heaviest in {singapore.wetMonth}. Day and night last about 12 hours each, all year long."
+  ],
+  [
+   "A city that is a country",
+   "Singapore is an island state with four official languages. English is used at work and on signs. The Botanic Gardens are its World Heritage site. Food centers with many small stalls serve Chinese, Malay and Indian dishes at shared tables. The airport is on the east end of the island, {singapore.airkm} from the center."
+  ]
+ ],
+ "cancun": [
+  [
+   "Warm sea, wet October",
+   "Highs run from {cancun.coolHigh} in January to {cancun.hot} in {cancun.hotMonth}. February to April is the drier stretch, and {cancun.wetMonth} is the wettest month. Hurricane season goes from June to November. Brown seaweed can reach the beaches between spring and fall."
+  ],
+  [
+   "A strip and a town",
+   "The hotel zone is a thin bar of sand between the sea and a lagoon. The town where people live is on the mainland. Small Maya ruins stand among the hotels, and the large ones, such as Chichén Itzá and Tulum, are day trips. Ferries cross to Isla Mujeres in a short ride."
+  ]
+ ],
+ "punta-cana": [
+  [
+   "Even warmth",
+   "Highs stay between {punta-cana.coolHigh} and {punta-cana.hot} through the year, and no month is truly dry. The wettest is {punta-cana.wetMonth}, with {punta-cana.wettest}. Trade winds blow on the east coast for most of the year, and hurricane season runs from June to November."
+  ],
+  [
+   "Resorts at the tip of the island",
+   "Punta Cana is the eastern end of the Dominican Republic, where the Atlantic meets the Caribbean. Most visitors stay in all-inclusive resorts along Bávaro beach. The airport is privately owned and close to the hotels. Santo Domingo, with its colonial center, is a few hours by road."
+  ]
+ ],
+ "seoul": [
+  [
+   "Ice, then monsoon",
+   "January lows average {seoul.cold} and the air is dry. Summer turns hot and wet, and July alone brings {seoul.wettest} of rain. April, May and October are mild and clear, with blossoms in spring and red leaves in fall."
+  ],
+  [
+   "Palaces among towers",
+   "Five royal palaces stand in the middle of the modern city, and the palace of Changdeokgung is on the World Heritage List. Mountains rise inside the city limits, with trails that start at subway stations. The main airport is on an island off the coast, {seoul.airkm} away, with a direct train."
+  ]
+ ],
+ "osaka": [
+  [
+   "Hot and humid at the peak",
+   "August highs average {osaka.hot}, and nights stay warm. Winter is cool and fairly dry, with lows of {osaka.cold}. {osaka.wetMonth} is the wettest month, when the rainy season arrives."
+  ],
+  [
+   "A base for the region",
+   "Osaka is known for its food, its castle and the neon of Dotonbori. Kyoto, Nara and Kobe are all short train rides away, so many travelers stay here and visit them by day. Kansai airport was built on an artificial island in the bay, {osaka.airkm} from the center."
+  ]
+ ],
+ "los-angeles": [
+  [
+   "The ocean sets the temperature",
+   "At the airport, by the coast, highs run from {los-angeles.coolHigh} in winter to {los-angeles.hot} in {los-angeles.hotMonth}. Downtown is warmer and the valleys warmer still. Almost all the rain falls between November and March. Cloudy mornings are common in June."
+  ],
+  [
+   "Many cities in one",
+   "Hollywood, Santa Monica, Downtown and Pasadena are far apart, and traffic decides the day more than distance. Metro lines reach some of them. Hollyhock House, by Frank Lloyd Wright, is the World Heritage site here. Beaches, studios and mountains are all within the same county."
+  ]
+ ],
+ "las-vegas": [
+  [
+   "A desert at altitude",
+   "{las-vegas.hotMonth} highs average {las-vegas.hot} in very dry air. Winter days are mild and nights cold, at {las-vegas.cold}. Rain falls on about {las-vegas.wet} days a year."
+  ],
+  [
+   "The Strip and what is around it",
+   "Most large hotels stand along a few miles of Las Vegas Boulevard, which is outside the city limits. The older downtown is further north. Red Rock Canyon and Hoover Dam are close, and the Grand Canyon is a long day trip. Hotel rates change a lot with weekends and large conventions."
+  ]
+ ],
+ "amsterdam": [
+  [
+   "Mild and damp",
+   "The North Sea keeps winters just above freezing and summers at {amsterdam.hot}. Rain falls on {amsterdam.wet} days a year, more often in fall. Wind is frequent, and the land is flat and open."
+  ],
+  [
+   "Rings of canals",
+   "The 17th-century canal belt wraps around the medieval center, and all of it is a World Heritage site. Bicycles have their own lanes and the right of way on them. The defence lines and the Beemster polder, both nearby, show how the country was drained from the sea. Trains take under half an hour to reach the airport."
+  ]
+ ],
+ "berlin": [
+  [
+   "Warm summers, cold winters",
+   "Highs average {berlin.hot} in {berlin.hotMonth}. Winter is gray, with lows of {berlin.cold}, and some snow. Long June days have {berlin.longest} of light."
+  ],
+  [
+   "Wide and green",
+   "Berlin is spread out, with large parks, forests and lakes inside the city. Museum Island holds five museums on the river Spree. Traces of the Wall can be followed on foot or by bike, and the longest piece left is the East Side Gallery. Trains, trams and buses run on a single ticket."
+  ]
+ ],
+ "lisbon": [
+  [
+   "Bright and breezy",
+   "Summers are dry and warm, at {lisbon.hot} in {lisbon.hotMonth}, with wind from the Atlantic in the afternoon. Most of the rain falls between October and February. Winter lows average {lisbon.cold}."
+  ],
+  [
+   "Hills by the river",
+   "The center climbs steep hills above the Tagus, and old trams and funiculars help with the slopes. Alfama is the oldest quarter. The monastery and the tower at Belém date from the time of the sea voyages and are on the World Heritage List. Ocean beaches and Sintra are short train rides away."
+  ]
+ ],
+ "porto": [
+  [
+   "Atlantic weather",
+   "Porto is cooler and wetter than Lisbon. Summer highs average {porto.hot}, and mornings can be foggy near the sea. {porto.wetMonth} is the wettest month, with {porto.wettest}, and {porto.dryMonth} the driest."
+  ],
+  [
+   "Steep streets and port wine",
+   "The old center drops from the cathedral to the Ribeira, by the Douro. The Luiz I bridge has two decks, with the metro on the upper one. On the other bank are the lodges where port wine ages. Boats and trains go up the river to the vineyards of the Douro valley."
+  ]
+ ],
+ "miami": [
+  [
+   "Two seasons",
+   "From November to April the weather is warm and dry, and that is when hotel rates are highest. From May to October it is hot and humid, with storms on most afternoons. Hurricane season runs from June to November."
+  ],
+  [
+   "A city and an island",
+   "Miami Beach is on a barrier island, across the bay from downtown, and has the largest group of Art Deco hotels in the country. Little Havana and Wynwood are on the mainland. Everglades National Park begins about an hour away. Spanish is heard as much as English in many neighborhoods."
+  ]
+ ],
+ "orlando": [
+  [
+   "Heat and afternoon storms",
+   "Summer highs average {orlando.hot}, and lightning storms come on many afternoons from June to September. Winters are mild by day, and January nights average {orlando.cold}. Spring is the drier and sunnier time."
+  ],
+  [
+   "Built around the parks",
+   "The large theme parks are southwest of downtown, and each group of them works like a town of its own. A car or a hotel shuttle is the common way to move around. Kennedy Space Center is about an hour east. The downtown, with its lakes, is small beside the resort areas."
+  ]
+ ],
+ "venice": [
+  [
+   "Fog, heat and high water",
+   "Summers are warm and humid, with highs of {venice.hot}. Winter brings fog and lows near {venice.cold}. High tides can flood low streets, mostly between October and January, and movable barriers now close the lagoon when a very high tide is forecast."
+  ],
+  [
+   "Streets made of water",
+   "The city stands on more than a hundred small islands, and everything moves by foot or by boat. {venice.people} people live in the historic city. On some days, day visitors pay an entry fee. Murano and Burano are boat rides away, and the airport is on the mainland."
+  ]
+ ],
+ "milan": [
+  [
+   "Hot plain, cold fog",
+   "Milan has highs of {milan.hot} in {milan.hotMonth} and winter lows just below freezing. The Alps block the wind, so fog and still air are common in winter. {milan.wetMonth} is the wettest month."
+  ],
+  [
+   "Gothic and modern",
+   "The cathedral, with its forest of marble spires, is the center of the city. The Last Supper is painted on a wall of a convent that UNESCO lists, and entry is by reservation. The lakes of Como and Maggiore are within an hour or so by train. Malpensa is {milan.airkm} out, and Linate, a smaller airport, is much closer."
+  ]
+ ],
+ "prague": [
+  [
+   "Cold winters, mild summers",
+   "January lows average {prague.cold}, and summer highs {prague.hot}. Rain is light, {prague.rain} a year, and falls mostly from May to August."
+  ],
+  [
+   "A center that survived",
+   "Prague came through the Second World War with little damage, so Gothic, Baroque and Art Nouveau buildings stand side by side. The castle, Charles Bridge and the Old Town Square are all in the World Heritage area and can be walked in a day. Prices are in Czech koruna, and the euro is not the local money."
+  ]
+ ],
+ "budapest": [
+  [
+   "Continental weather",
+   "Summers are hot, at {budapest.hot}, and winters cold, with lows of {budapest.cold}. Rain is spread over the year and adds up to {budapest.rain}. Early summer is the wettest stretch."
+  ],
+  [
+   "Buda and Pest",
+   "Buda is hilly, with the castle and quiet streets. Pest is flat and busy, with the Parliament and the large avenues. Both riverbanks and Andrássy Avenue are on the World Heritage List, along with one of the oldest metro lines in Europe. Thermal baths are open all year, some of them outdoors."
+  ]
+ ],
+ "hanoi": [
+  [
+   "Four seasons in the tropics",
+   "June highs average {hanoi.hot}, and January lows {hanoi.cold}, cool enough for a jacket. Rain falls mainly from May to September, and {hanoi.wetMonth} is the wettest month. October is mild, and the three months after it are the driest."
+  ],
+  [
+   "Lakes and the Old Quarter",
+   "The Old Quarter's streets are still named after the goods once sold in each. Hoan Kiem Lake is at its edge. The citadel, seat of power for centuries, is the World Heritage site. Ha Long Bay, a well-known trip from here, is a few hours away by road."
+  ]
+ ],
+ "ho-chi-minh-city": [
+  [
+   "Dry half, wet half",
+   "Rain is light from December to April and frequent from May to November, often as a short downpour in the afternoon. Highs stay around {ho-chi-minh-city.hot} in the hottest month and hardly fall in the others."
+  ],
+  [
+   "The city still called Saigon",
+   "Saigon is the name of the center and the one many people use for the whole city. French buildings such as the cathedral and the post office stand near glass towers, and motorbikes fill the streets. The War Remnants Museum is in the center. The Cu Chi tunnels and the Mekong delta are day trips."
+  ]
+ ],
+ "sydney": [
+  [
+   "Warm, with rain in any month",
+   "Summer runs from December to February, with highs of {sydney.hot}. July days are cool and bright. Rain adds up to {sydney.rain} a year, with the larger amounts from February to June."
+  ],
+  [
+   "A harbor city",
+   "Ferries are part of daily transport and pass the Opera House and the Harbour Bridge. Bondi and the other ocean beaches are inside the city. The World Heritage sites here are the Opera House and places from the convict period. The Blue Mountains are about two hours away by train."
+  ]
+ ],
+ "melbourne": [
+  [
+   "Four seasons in one day",
+   "That is how locals describe the weather. Hot wind from the interior and cold air from the south can meet on the same day. January highs average {melbourne.hot}, and July lows {melbourne.cold}. Rain is light but frequent."
+  ],
+  [
+   "Lanes, trams and sport",
+   "The center is a grid with narrow lanes full of cafés and street art, and trams inside it are free. The Royal Exhibition Building is the World Heritage site. Large sports grounds are a walk from downtown, and the Great Ocean Road starts a little over an hour away."
+  ]
+ ],
+ "santorini": [
+  [
+   "Dry summers, windy days",
+   "Highs reach {santorini.hot} in {santorini.hotMonth}, and the north wind takes the edge off the heat. Winter is cool, with lows of {santorini.cold}, and many hotels close. We found no official rain averages for the island."
+  ],
+  [
+   "Living on a crater",
+   "The towns of Fira and Oia are built on the rim of a volcano that erupted in the Bronze Age. The same eruption buried Akrotiri, a town that can now be visited under a roof. Steps and cable cars link the rim to the sea. {santorini.people} people live in the municipality, far fewer than visit it in a summer."
+  ]
+ ],
+ "mykonos": [
+  [
+   "The windy island",
+   "The island's windmills were there for a reason. The meltemi blows from the north in July and August, and it picks the beaches for the day: the south coast is more sheltered. Highs in {mykonos.hotMonth} average {mykonos.hot}."
+  ],
+  [
+   "Town, beaches and Delos",
+   "The main town is a maze of white lanes, which break the wind and, by local tradition, confused pirates. Beaches in the south are known for their clubs. Delos, the sacred island of the ancient Greeks, is a short boat ride away and has no hotels. The airport is {mykonos.airkm} from town."
+  ]
+ ],
+ "oahu": [
+  [
+   "Steady warmth",
+   "In Honolulu, highs go from {oahu.coolHigh} in winter to {oahu.hot} in {oahu.hotMonth}. The leeward side, where Waikiki is, gets only {oahu.rain} of rain a year. The mountains and the windward coast get much more. Large waves reach the North Shore in winter."
+  ],
+  [
+   "City and surf",
+   "Most hotels are in Waikiki, beside downtown Honolulu. Pearl Harbor, Diamond Head and Iolani Palace, the only royal palace in the United States, are all close. Buses reach most of the island. The flight from the mainland is domestic, so US citizens need no passport."
+  ]
+ ],
+ "maui": [
+  [
+   "Dry coast, wet coast",
+   "At Kahului, highs run from {maui.coolHigh} in winter to {maui.hot} in late summer. The south and west shores, where most resorts are, are drier than the road to Hana. At the top of Haleakala, above 3,000 meters (10,000 feet), mornings can be close to freezing."
+  ],
+  [
+   "An island between two volcanoes",
+   "A flat valley joins the West Maui Mountains and Haleakala. Humpback whales come to the channel off the west coast every winter. A fire in August 2023 destroyed most of the historic center of Lahaina. The hotel allowance is the highest of the eight US places on this site in most months, at {maui.hotel}."
+  ]
+ ],
+ "marrakech": [
+  [
+   "Cool mornings, hot afternoons",
+   "{marrakech.hotMonth} highs average {marrakech.hot}. In winter the days are mild and the nights drop to {marrakech.cold}. Rain is scarce, {marrakech.rain} a year, and falls mostly from November to April."
+  ],
+  [
+   "Inside the red walls",
+   "The medina is a walled old town with markets, palaces and the Jemaa el-Fna square, which fills with food stalls at night. All of it is a World Heritage site. Many visitors sleep in riads, houses built around a courtyard. The Atlas mountains are in view and within an hour or two by road."
+  ]
+ ],
+ "cairo": [
+  [
+   "Almost no rain",
+   "Cairo gets {cairo.rain} of rain a year and has the fewest wet days on this site. Highs reach {cairo.hot} in {cairo.hotMonth}. Winter days are mild, and nights average {cairo.cold}. In spring a hot wind, the khamsin, can bring dust."
+  ],
+  [
+   "Pyramids at the edge of the city",
+   "The Giza plateau is on the western edge of the urban area, and the Grand Egyptian Museum is next to it. Historic Cairo, on the other side of the Nile, holds hundreds of medieval mosques and gates. Traffic is heavy, and the metro is often the faster way to cross the center."
+  ]
+ ],
+ "dublin": [
+  [
+   "Cool and changeable",
+   "Summer highs average {dublin.hot} and winter lows {dublin.cold}, so neither season goes to extremes. Light rain falls on {dublin.wet} days a year. June evenings stay bright until late, with {dublin.longest} of daylight at the peak."
+  ],
+  [
+   "Small, literary and walkable",
+   "Trinity College, the castle and the pubs of Temple Bar are all south of the Liffey and a few minutes apart. UNESCO named Dublin a City of Literature in 2010. Sea cliffs at Howth and the Wicklow Mountains are short trips. Flights to the US go through American border control before takeoff."
+  ]
+ ],
+ "edinburgh": [
+  [
+   "Northern light",
+   "Summers are cool, at {edinburgh.hot}, and the longest day has {edinburgh.longest} of light. In December that falls to {edinburgh.shortest}. Rain is moderate, and wind off the Firth of Forth is common."
+  ],
+  [
+   "Old Town, New Town",
+   "The medieval Old Town runs down a ridge from the castle, and the New Town, from the 18th century, is a planned grid across the valley. Together they are one World Heritage site. The Forth Bridge, a railway bridge west of the city, is another. In August the festivals fill the streets and the hotels."
+  ]
+ ],
+ "rio-de-janeiro": [
+  [
+   "Hot summers, mild winters",
+   "Summer runs from December to March, with highs of {rio-de-janeiro.hot} and sudden storms. In July the average low is {rio-de-janeiro.cold}, and it rains less. Carnival falls in February or early March."
+  ],
+  [
+   "Between the mountains and the sea",
+   "Granite peaks and forest rise between the neighborhoods. Copacabana and Ipanema are in the south zone, where most visitors stay. Christ the Redeemer stands on Corcovado, inside Tijuca National Park. The list of World Heritage sites also has the Valongo Wharf, where enslaved Africans were brought ashore."
+  ]
+ ],
+ "buenos-aires": [
+  [
+   "Seasons upside down",
+   "January is the hottest month, with highs of {buenos-aires.hot}, and July the coldest, with lows of {buenos-aires.cold}. Rain falls all year. Spring, from September to November, brings the purple flowers of the jacaranda trees."
+  ],
+  [
+   "A city of neighborhoods",
+   "San Telmo, La Boca, Recoleta and Palermo each have a character of their own. Dinner starts late, and the center has many theaters and bookshops. Argentina had years of fast inflation, so prices in pesos go out of date quickly. Ezeiza is {buenos-aires.airkm} from the center, and a smaller airport for domestic flights is in the city."
+  ]
+ ]
+}

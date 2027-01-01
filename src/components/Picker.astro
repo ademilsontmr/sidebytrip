@@ -1,0 +1,40 @@
+---
+import { byId, places, GROUPS, HERO } from '../lib/data.ts';
+import { duelFacts, name, photoHtml, type Place } from '../lib/specs.ts';
+import Photo from './Photo.astro';
+import PickPlace from './PickPlace.astro';
+const { sets = null } = Astro.props;
+const [a, b] = HERO[0]?.map((c) => c.id) ?? places.slice(0, 2).map((c) => c.id);
+const slim = places.map(({ id, name, photo, cost, climate, heritage }) => ({ id, name, photo, cost: cost && { seasons: cost.seasons }, climate: { hi: climate.hi, period: climate.period }, heritage: heritage.map(() => 0) }));
+const ready = (sets?.length ? sets : null)?.map((p: [Place, Place]) => ({ id: p.map((c) => c.id), face: p.map((c) => photoHtml(c, true)), facts: duelFacts(p[0], p[1]) }));
+const start = duelFacts(byId(a), byId(b));
+---
+<form class="duel" action="/compare/" method="get" data-places={JSON.stringify(slim)}>
+  <div class="two">
+  {[['a', 'First place', a], ['b', 'Second place', b]].map(([id, l, v], i) => <div><div class="face">{ready ? <noscript><Photo place={byId(v)} eager /></noscript> : <Fragment set:html={photoHtml(byId(v), true)} />}</div><label for={`p-${id}`}>{l}</label><select id={`p-${id}`} name={id} data-pick>{GROUPS.map((m) => <optgroup label={m}>{places.filter((c) => c.region === m).map((c) => <option value={c.id} selected={c.id === v}>{name(c)}</option>)}</optgroup>)}</select><dl set:html={start[i]} /></div>)}
+  <span class="vs" aria-hidden="true">VS</span>
+  </div>
+  <button class="btn">Compare these places</button>
+</form>
+<PickPlace />
+{ready && <script is:inline define:vars={{ ready }}>
+// Each visit starts with other places. It runs before the page is drawn, so nothing changes in front of the visitor.
+{
+  const f = document.querySelector('.duel'), sel = [...f.querySelectorAll('select')], back = performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
+  let i = Math.floor(Math.random() * ready.length);
+  try { const last = parseInt(localStorage.getItem('hero') ?? '', 10); if (last >= 0) i = (last + (back ? 0 : 1)) % ready.length; localStorage.setItem('hero', String(i)); } catch {}
+  // Back from another page: the browser puts back the places that were chosen, and the script below draws them.
+  f.querySelectorAll('.face').forEach((el, k) => { el.innerHTML = ready[i].face[k]; });
+  f.querySelectorAll('dl').forEach((el, k) => { el.innerHTML = ready[i].facts[k]; });
+  if (!back) sel.forEach((s, k) => { s.value = ready[i].id[k]; });
+}
+</script>}
+<script>
+import { duelFacts, photoHtml, type Place } from '../lib/specs.ts';
+document.querySelectorAll<HTMLFormElement>('.duel').forEach((f) => {
+  const places = JSON.parse(f.dataset.places!) as Place[], sel = [...f.querySelectorAll('select')];
+  const show = (only?: EventTarget | null) => { const two = sel.map((s) => places.find((c) => c.id === s.value)!), facts = duelFacts(two[0], two[1]); sel.forEach((s, i) => { const box = s.parentElement!; if (!only || only === s) box.querySelector('.face')!.innerHTML = photoHtml(two[i], true); box.querySelector('dl')!.innerHTML = facts[i]; }); };
+  f.addEventListener('change', (e) => show(e.target));
+  window.addEventListener('pageshow', () => show());
+});
+</script>

@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import PlaceGrid from '../../components/PlaceGrid.astro';
+import Units from '../../components/Units.astro';
+import { places, GROUPS, TYPES } from '../../lib/data.ts';
+import { listSchema } from '../../lib/schema.ts';
+import { and, html, lead, name, rowOf, type Place } from '../../lib/specs.ts';
+import { wordsOf } from '../../lib/words.ts';
+const words = Object.fromEntries(places.map((c) => [c.id, wordsOf(c)]));
+type Top = ReturnType<typeof lead>;
+const who = (x: Top) => (x.who.length > 3 ? `${x.who.length} places` : and(x.who.map(name)));
+const COLS: [string, (l: Place[]) => Top, string][] = [['Lowest hotel allowance', (l) => lead(l, 'hotelLow', true), 'hotelLow'], ['Warmest month', (l) => lead(l, 'hot'), 'hot'], ['Coldest month', (l) => lead(l, 'cold', true), 'cold'], ['Least rain', (l) => lead(l, 'rain', true), 'rain']];
+const rows = GROUPS.map((g) => ({ g, type: TYPES.find((t) => t.group === g)!, list: places.filter((c) => c.region === g) })).map((r) => ({ ...r, lo: lead(r.list, 'hotelLow', true), hi: lead(r.list, 'hotelHigh') }));
+const cell = (x: Top, k: string) => html(rowOf(k), x.who[0])!;
+const anchor = (g: string) => g.toLowerCase().replace(/\W+/g, '-');
+---
+<Base title={`All ${places.length} Destinations: Costs and Weather`} description={`Hotel allowance, warmest and coldest month and rain of ${places.length} travel destinations, by region. Search for one or pick up to four to compare.`} page={{ '@type': 'CollectionPage', mainEntity: listSchema('All places', GROUPS.flatMap((g) => places.filter((c) => c.region === g)).map((c) => [name(c), `/places/${c.id}/`])) }} crumbs={[['All places', '/places/']]}>
+  <div class="wrap"><h1 style="margin-top:1rem">All the places we compare</h1><p class="lead">{places.length} cities and islands, with the US government hotel allowance and the weather of each one.</p>
+  <div class="find"><label for="find">Find a place</label><input type="search" id="find" data-words={JSON.stringify(words)} placeholder="Try Paris, Bali or NYC" autocomplete="off" spellcheck="false"><p id="none" role="status"></p></div>
+  <nav class="jump" aria-label="On this page">{GROUPS.map((g) => <a href={`#${anchor(g)}`}>{g}</a>)}</nav>
+  {rows.map(({ g, type, list, lo, hi }) => <section class="block" id={anchor(g)}><h2>{g}</h2><p class="about-type">{list.length} places. Hotel allowances run from ${lo.best} in {who(lo)} to ${hi.best} in {who(hi)}. <a href={type.path}>See the region in numbers</a></p><PlaceGrid places={list} /></section>)}
+  <section class="block" id="numbers"><div class="sec-h"><h2>Every region in numbers</h2><Units /></div><div class="scroll rules" tabindex="0" role="region" aria-label="Every region in numbers"><table style="min-width:46rem"><thead><tr><th scope="col">Region</th>{COLS.map(([h]) => <th scope="col">{h}</th>)}</tr></thead><tbody>{rows.map(({ g, type, list }) => <tr><th scope="row"><a href={type.path}>{g}</a></th>{COLS.map(([, get, k]) => { const x = get(list); return <td><b set:html={cell(x, k)} /><br />{who(x)}</td>; })}</tr>)}</tbody></table></div><p class="credit">Hotel allowances are for the lowest season. <a href="/methodology/">Where the data comes from</a></p></section></div>
+<script>
+import { almost, match } from '../../lib/words.ts';
+const box = document.querySelector<HTMLInputElement>('#find')!, words = JSON.parse(box.dataset.words!) as Record<string, string>, none = document.getElementById('none')!, jump = document.querySelector<HTMLElement>('.jump')!, numbers = document.getElementById('numbers')!;
+const run = () => {
+  const q = box.value.trim(), exact = Object.values(words).some((w) => match(w, q) >= 0); let n = 0;
+  document.querySelectorAll<HTMLElement>('.places').forEach((g) => { let any = 0; g.querySelectorAll<HTMLElement>('.placecard').forEach((c) => { const w = words[c.dataset.id!], ok = exact ? match(w, q) >= 0 : almost(w, q); c.hidden = !ok; any += +ok; }); g.toggleAttribute('data-all', q.length > 0); g.dispatchEvent(new Event('relist')); g.parentElement!.hidden = !any; n += any; });
+  jump.hidden = numbers.hidden = q.length > 0; none.textContent = !q.length ? '' : n ? (exact ? `${n} ${n === 1 ? 'place' : 'places'} found` : `No exact match. Did you mean ${n === 1 ? 'this one' : 'one of these'}?`) : 'No place matches. Try a shorter name, such as Rome or Bali.';
+};
+box.addEventListener('input', run); addEventListener('pageshow', run);
+</script>
+</Base>

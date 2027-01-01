@@ -1,0 +1,28 @@
+---
+// The year in one or two places: average highs and lows, then rain. Two small charts with one scale each, and the same numbers in a table.
+import { dual, MONTHS, name, show, type Place } from '../lib/specs.ts';
+const { places } = Astro.props as { places: Place[] };
+const T = { kind: 'temp' } as const, R = { kind: 'rain' } as const, two = places.length > 1;
+const highs = places.flatMap((c) => c.climate.hi), lows = places.flatMap((c) => c.climate.lo), ok = (l: (number | null)[]) => l.filter((x) => x != null) as number[];
+const lo = Math.floor(Math.min(...ok(lows)) / 10) * 10, hi = Math.ceil(Math.max(...ok(highs)) / 10) * 10, at = (v: number) => ((v - lo) / (hi - lo)) * 100;
+const ticks = Array.from({ length: (hi - lo) / 10 + 1 }, (_, i) => lo + i * 10);
+const wet = places.filter((c) => c.climate.rain), most = Math.max(1, ...wet.flatMap((c) => ok(c.climate.rain!)));
+const step = (top: number, l: number[]) => l.find((s) => top / s <= 4.5)!, inch = step(most / 25.4, [1, 2, 4, 5]), mm = step(most, [20, 50, 100, 150]);
+const top = Math.max(Math.ceil(most / 25.4 / inch) * inch * 25.4, most * 1.04), lines = (s: number, unit: number) => Array.from({ length: Math.floor(top / (s * unit) + 0.001) + 1 }, (_, i) => i * s);
+const temp = (v: number | null) => (v == null ? 'n/a' : dual(show(T, v, false), show(T, v))), rain = (v: number) => dual(show(R, v, false), show(R, v));
+const cls = (c: Place) => `k${places.indexOf(c)}`;
+---
+<div class="year">
+  {two && <p class="key" aria-hidden="true">{places.map((c) => <span><i class={cls(c)}></i>{name(c)}</span>)}</p>}
+  <div class="plots">
+  <figure><figcaption><b>Average low to average high</b></figcaption>
+    <div class="plot" role="img" aria-label={`Average lows and highs by month in ${places.map(name).join(' and ')}. The numbers are in the table below.`}><div class="lines">{ticks.map((v) => <span style={`bottom:${at(v)}%`}><em set:html={dual(`${Math.round(v * 1.8 + 32)}°`, `${v}°`)} /></span>)}</div>
+    <div class="cols12">{MONTHS.map((m, i) => <div class="m"><div class="bars2">{places.map((c) => { const a = c.climate.lo[i], b = c.climate.hi[i]; return a == null || b == null ? <i class="none"></i> : <i class={cls(c)} style={`bottom:${at(a)}%;height:${at(b) - at(a)}%`}></i>; })}</div><small>{m[0]}</small><div class="tip"><b>{m}</b>{places.map((c) => <span><i class={cls(c)}></i>{two && name(c)} <span set:html={`${temp(c.climate.lo[i])} to ${temp(c.climate.hi[i])}`} /></span>)}</div></div>)}</div></div>
+  </figure>
+  {wet.length > 0 && <figure><figcaption><b>Rain by month, <Fragment set:html={dual('inches', 'mm')} /></b></figcaption>
+    <div class="plot" role="img" aria-label={`Rain by month in ${wet.map(name).join(' and ')}. The numbers are in the table below.`}><div class="lines us">{lines(inch, 25.4).map((v) => <span style={`bottom:${((v * 25.4) / top) * 100}%`}><em>{v}</em></span>)}</div><div class="lines mt">{lines(mm, 1).map((v) => <span style={`bottom:${(v / top) * 100}%`}><em>{v}</em></span>)}</div>
+    <div class="cols12">{MONTHS.map((m, i) => <div class="m"><div class="bars2 up">{wet.map((c) => <i class={cls(c)} style={`bottom:0;height:${(c.climate.rain![i]! / top) * 100}%`}></i>)}</div><small>{m[0]}</small><div class="tip"><b>{m}</b>{wet.map((c) => <span><i class={cls(c)}></i>{two && name(c)} <span set:html={rain(c.climate.rain![i]!)} /></span>)}</div></div>)}</div></div>
+  </figure>}
+  </div>
+  <div class="scroll rules months" tabindex="0" role="region" aria-label="Weather by month"><table><thead><tr><th scope="col">Month</th>{places.map((c) => <th scope="col">{two && <>{name(c)}<br /></>}<small>low to high</small></th>)}{wet.map((c) => <th scope="col">{two && <>{name(c)}<br /></>}<small>rain</small></th>)}{!two && places[0].climate.days && <th scope="col"><small>wet days</small></th>}</tr></thead><tbody>{MONTHS.map((m, i) => <tr><th scope="row"><span class="long">{m}</span><span class="abbr" aria-hidden="true">{m.slice(0, 3)}</span></th>{places.map((c) => <td set:html={`${temp(c.climate.lo[i])} to ${temp(c.climate.hi[i])}`} />)}{wet.map((c) => <td set:html={rain(c.climate.rain![i]!)} />)}{!two && places[0].climate.days && <td>{Math.round(places[0].climate.days[i]!)}</td>}</tr>)}</tbody></table></div>
+</div>

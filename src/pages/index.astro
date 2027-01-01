@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import Picker from '../components/Picker.astro';
+import Icon from '../components/Icon.astro';
+import Photo from '../components/Photo.astro';
+import Units from '../components/Units.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import PairCard from '../components/PairCard.astro';
+import { list } from '../lib/articles.ts';
+import { places, byId, HERO, pairs, slug, TYPES } from '../lib/data.ts';
+import { html, name, photoHtml, rowOf, val, type Place } from '../lib/specs.ts';
+const order = (k: string, way: number) => places.filter((c) => val(c, k) != null).sort((a, b) => way * ((val(a, k) as number) - (val(b, k) as number))).slice(0, 5);
+const lists: [string, Place[], string][] = [['Lowest hotel allowances', order('hotelLow', 1), 'hotelLow'], ['Least rain in a year', order('rain', 1), 'rain'], ['Mildest coldest month', order('cold', -1), 'cold']];
+// The best-known sight of each region, always the same one.
+const FACE: Record<string, string> = { Europe: 'paris', Asia: 'kyoto', 'United States': 'new-york', 'Latin America': 'rio-de-janeiro', 'Middle East and Africa': 'cairo', Oceania: 'sydney' };
+const news = await list('news'), guides = await list('guides'), reads = news.length ? [news[0], guides[0], news[1]].filter((a) => !!a) : guides.slice(0, 3);
+const show = pairs.slice(0, 9);
+// The links under the picker stay on one line: the first five with short names.
+const quick = pairs.filter((p) => `${name(byId(p.a))} vs ${name(byId(p.b))}`.length < 27).slice(0, 5);
+---
+<Base title="Compare Travel Destinations Side by Side" description={`Compare ${places.length} cities and islands side by side: hotel and meal allowances, weather by month, rain, airports and World Heritage sites, with sources.`} image={HERO[0]?.[0].photo}>
+  <section class="hero"><div class="wrap"><h1>Compare destinations <b>side by side</b></h1><p class="lead">See how two places differ on costs, weather, airports and sights, with a public source for every number.</p><Picker sets={HERO} /><div class="quick">{quick.map((p) => <a class="chip" href={`/compare/${slug(p)}/`}>{name(byId(p.a))} vs {name(byId(p.b))}</a>)}</div></div></section>
+  <section class="sec"><div class="wrap"><div class="sec-h"><h2>Browse by region</h2><a class="wide" href="/places/">All places</a></div><div class="types">{TYPES.map((t) => <a href={t.path}><Photo place={byId(FACE[t.group])} />{t.name}</a>)}<a href="/vacations/"><Fragment set:html={photoHtml({ id: 'vacations', name: 'by month', photo: '/place/vacations.svg' })} />Vacations</a><a class="all" href="/places/"><span class="ph"><Icon name="list" /></span>All places</a></div></div></section>
+  {show.length > 0 && <section class="sec tint"><div class="wrap"><div class="sec-h"><h2>Popular comparisons</h2><a href="/compare/">See all</a></div><div class="grid rail">{show.map((p) => <PairCard p={p} />)}</div></div></section>}
+  <section class="sec"><div class="wrap"><div class="sec-h"><h2>The numbers at a glance</h2><Units /></div><div class="tops">{lists.map(([h, l, k]) => <div class="card"><h3>{h}</h3><ol>{l.map((c) => <li><a href={`/places/${c.id}/`}><Photo place={c} />{name(c)}<b set:html={html(rowOf(k), c)!} /></a></li>)}</ol></div>)}</div><p class="credit">Among the {places.length} places on this site. Hotel allowances are the most the US government pays its travelers for a night, in the lowest season. <a href="/methodology/">Where the data comes from</a></p></div></section>
+  {reads.length > 0 && <section class="sec tint"><div class="wrap"><div class="sec-h"><h2>{news.length ? 'News and guides' : 'Guides'}</h2><span class="all wide">{news.length > 0 && <a href="/news/">All news</a>}{guides.length > 0 && <a href="/guides/">All guides</a>}</span></div><div class="grid rail">{reads.map((a) => <ArticleCard a={a} />)}</div></div></section>}
+</Base>

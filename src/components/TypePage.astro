@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import PlaceGrid from './PlaceGrid.astro';
+import ArticleCard from './ArticleCard.astro';
+import PairCard from './PairCard.astro';
+import Units from './Units.astro';
+import { list as articles, some } from '../lib/articles.ts';
+import { places, byId, pairs, type Type } from '../lib/data.ts';
+import { listSchema } from '../lib/schema.ts';
+import { and, html, lead, name, rowOf, show, type Place, type Row } from '../lib/specs.ts';
+const { t } = Astro.props as { t: Type };
+const list = places.filter((c) => c.region === t.group), mine = pairs.filter((p) => [p.a, p.b].some((x) => byId(x).region === t.group)), say = t.group === 'Middle East and Africa' ? 'the Middle East and Africa' : t.group === 'United States' ? 'the United States' : t.name;
+const keys = ['hotelLow', 'hot', 'cold', 'rain', 'sites'].map(rowOf);
+const facts = ([['hotelLow', 'Hotel allowance, low season'], ['hot', 'Warmest month'], ['cold', 'Coldest month'], ['rain', 'Rain in a year']] as const).map(([k, q]) => ({ q, r: rowOf(k), m: lead(list, k), l: lead(list, k, true) })).filter((x) => x.m.of > 1);
+const sorts = [['name', 'Name'], ['hotel', 'Lowest hotel allowance'], ['hot', 'Warmest'], ['rain', 'Least rain'], ['sites', 'Most World Heritage sites']];
+const say2 = (x: ReturnType<typeof lead>, r: Row) => `${and(x.who.map(name))}, ${show(r, x.best)}`;
+const reads = some((await articles('guides')).filter((a) => a.data.types.includes(t.path)));
+---
+<Base title={t.title} description={`${t.intro}`} image={list[0]?.photo} page={{ '@type': 'CollectionPage', mainEntity: listSchema(t.name, list.map((c) => [name(c), `/places/${c.id}/`])) }} crumbs={[[t.name, t.path]]}>
+  <div class="wrap"><h1 style="margin-top:1rem">{t.h1}</h1><p class="lead">{t.intro}</p>
+  <div class="slide"><div class="sort" role="group" aria-label="Sort places">{sorts.map(([k, l]) => <button class="chip" type="button" data-sort={k} aria-pressed="false">{l}</button>)}</div><button type="button" class="next" aria-label="Show more sorting options" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>
+  <section class="block" style="padding-top:.25rem"><h2 class="sr">{t.name}</h2><PlaceGrid places={list} /></section>
+  <section class="block"><div class="sec-h"><h2>{t.name} in numbers</h2><Units /></div><div class="scroll rules" tabindex="0" role="region" aria-label={`${t.name} in numbers`}><table><thead><tr><th scope="col">Place</th>{keys.map((r) => <th scope="col">{r.short ?? r.label}</th>)}</tr></thead><tbody>{list.map((c) => <tr><th scope="row"><a href={`/places/${c.id}/`}>{name(c)}</a></th>{keys.map((r) => <td set:html={html(r, c) ?? 'None'} />)}</tr>)}</tbody></table></div></section>
+  {mine.length > 0 && <section class="block" id="compared"><h2>{t.name} compared</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}</div></section>}
+  <section class="block"><h2>Highest and lowest</h2><div class="picks">{facts.map(({ q, m, l, r }) => <div class="card"><h3>{q}</h3><p>Highest: {say2(m, r)}.<br />Lowest: {say2(l, r)}.</p></div>)}</div><p class="credit">Among the {list.length} places on this page. Hotel allowances are what the US government pays its own travelers at most. <a href="/methodology/">Where the data comes from</a></p></section>
+  {reads.length > 0 && <section class="block"><div class="sec-h"><h2>Guides about {say}</h2><a href="/guides/">All guides</a></div><div class="grid rail phone-3">{reads.map((a) => <ArticleCard a={a} />)}</div></section>}
+  </div>
+<script>
+// The arrow shows only while there are buttons hidden past the right edge.
+const row = document.querySelector<HTMLElement>('.slide .sort')!, next = document.querySelector<HTMLButtonElement>('.next')!;
+const arrow = () => { next.hidden = row.scrollLeft + row.clientWidth >= row.scrollWidth - 4; };
+row.addEventListener('scroll', arrow, { passive: true });
+new ResizeObserver(arrow).observe(row);
+document.fonts?.ready.then(arrow);
+next.addEventListener('click', () => row.scrollBy({ left: row.clientWidth * 0.7, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }));
+const b = [...document.querySelectorAll<HTMLButtonElement>('[data-sort]')];
+b.forEach((x) => x.addEventListener('click', () => { const k = x.dataset.sort!; b.forEach((y) => y.setAttribute('aria-pressed', String(x === y))); document.querySelectorAll('.places').forEach((g) => { g.append(...[...g.querySelectorAll('.placecard')].sort((m, n) => { const at = (e: Element) => (e as HTMLElement).dataset, v = (e: Element) => +(at(e)[k] ?? 0); return k === 'name' ? at(m).name!.localeCompare(at(n).name!) : k === 'hotel' || k === 'rain' ? v(m) - v(n) : v(n) - v(m); })); g.dispatchEvent(new Event('relist')); }); }));
+</script>
+</Base>

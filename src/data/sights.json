@@ -1,0 +1,1902 @@
+{
+ "paris": [
+  {
+   "name": "Eiffel Tower",
+   "text": "Built over two years for the 1889 world fair. Visitors can stop on three floors, at 57, 115 and 276 m. Stairs and elevators serve the first two, and only an elevator goes to the top one.",
+   "url": "https://www.visitparisregion.com/en/eiffel-tower",
+   "publisher": "Visit Paris Region"
+  },
+  {
+   "name": "Louvre Pyramid",
+   "text": "The glass pyramid in the Cour Napoléon is the entrance to the Louvre museum. I. M. Pei designed it, and it opened on March 29, 1989. It is 21 m high and 35 m wide at the base.",
+   "url": "https://www.louvre.fr/en/explore/the-palace/a-pyramid-for-a-symbol",
+   "publisher": "Musée du Louvre"
+  },
+  {
+   "name": "Notre-Dame Cathedral",
+   "text": "The first stone of this Gothic cathedral on the Île de la Cité was laid in 1163. It is 69 m tall. It reopened after the 2019 fire, and 424 steps lead up the towers to the south terrace.",
+   "url": "https://www.visitparisregion.com/en/notre-dame-de-paris-cathedral",
+   "publisher": "Visit Paris Region"
+  },
+  {
+   "name": "Arc de Triomphe",
+   "text": "Napoleon ordered this arch in 1806. It stands in the middle of Place Charles de Gaulle, with the Tomb of the Unknown Soldier at its base. Its terrace is 50 m above the ground, up 284 steps.",
+   "url": "https://www.visitparisregion.com/en/arc-de-triomphe",
+   "publisher": "Visit Paris Region"
+  },
+  {
+   "name": "Musée d’Orsay",
+   "text": "This museum by the Seine fills a former railway station built for the 1900 world fair. It holds more than 1,000 Impressionist paintings, shown on the top floor, and 24 canvases by Van Gogh.",
+   "url": "https://www.visitparisregion.com/en/musee-d-orsay",
+   "publisher": "Visit Paris Region"
+  },
+  {
+   "name": "Sacré-Cœur Basilica",
+   "text": "A white church at the top of Montmartre hill, begun in 1875 and consecrated in 1919. Inside is a mosaic of Christ covering 475 square meters. Climbing the dome takes 300 steps.",
+   "url": "https://www.visitparisregion.com/en/montmartre-sacre-coeur-basilica",
+   "publisher": "Visit Paris Region"
+  }
+ ],
+ "london": [
+  {
+   "name": "Big Ben",
+   "text": "Big Ben is the bell inside the Elizabeth Tower, which is 96.3 m tall and part of the Palace of Westminster. The clock dials are 7 m across, and the clock mechanism was installed in 1859.",
+   "url": "https://virtualtours-assets.parliament.uk/elizabeth-tower/index.html",
+   "publisher": "UK Parliament"
+  },
+  {
+   "name": "Tower Bridge",
+   "text": "This road bridge over the Thames opened in 1894, and its two halves tilt up like seesaws. The towers rise almost 63 m above the road. The high walkways between them have had glass floors since 2014.",
+   "url": "https://www.towerbridge.org.uk/stories/top-facts-of-tower-bridge",
+   "publisher": "Tower Bridge"
+  },
+  {
+   "name": "London Eye",
+   "text": "A wheel 135 m high on the South Bank of the Thames, with 32 passenger capsules. It carried its first passengers in March 2000. One full turn takes 30 minutes.",
+   "url": "https://www.londoneye.com/about-us/history/",
+   "publisher": "London Eye"
+  },
+  {
+   "name": "Buckingham Palace",
+   "text": "The official London residence of British monarchs since 1837. It has 775 rooms, 19 of them State Rooms, and the front is 108 m long. Visitors can go inside the State Rooms in summer.",
+   "url": "https://www.royal.uk/royal-residences-buckingham-palace",
+   "publisher": "The Royal Family"
+  },
+  {
+   "name": "Westminster Abbey",
+   "text": "Every coronation since 1066 has been held in this church. The Gothic building was consecrated in 1269. Inside are the shrine of St. Edward the Confessor and the tombs of kings and queens.",
+   "url": "https://www.westminster-abbey.org/history/history-of-westminster-abbey",
+   "publisher": "Westminster Abbey"
+  },
+  {
+   "name": "St. Paul’s Cathedral",
+   "text": "The dome of this cathedral by Christopher Wren is 111 m high. It takes 257 steps to reach the Whispering Gallery inside it, and 528 to reach the Golden Gallery, outside at 85 m.",
+   "url": "https://www.stpauls.co.uk/explore-our-map",
+   "publisher": "St Paul’s Cathedral"
+  }
+ ],
+ "new-york": [
+  {
+   "name": "Statue of Liberty",
+   "text": "The copper statue rises 93 m from the ground to the tip of the torch, and about half of that is the pedestal. The crown has 25 windows and seven rays, and the tablet carries the date July 4, 1776.",
+   "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
+   "publisher": "National Park Service"
+  },
+  {
+   "name": "Empire State Building",
+   "text": "An Art Deco tower in Midtown Manhattan, opened in 1931. It is 443 m tall with its antenna and has 102 floors, with an open-air deck on the 86th and an enclosed one on the 102nd.",
+   "url": "https://www.esbnyc.com/about/facts-figures",
+   "publisher": "Empire State Building"
+  },
+  {
+   "name": "Central Park",
+   "text": "A 341-hectare park in the middle of Manhattan, created in 1858 and designed by Frederick Law Olmsted and Calvert Vaux. Inside are lakes, lawns, woodland, a zoo, a carousel and two skating rinks.",
+   "url": "https://www.centralparknyc.org/park-history",
+   "publisher": "Central Park Conservancy"
+  },
+  {
+   "name": "Brooklyn Bridge",
+   "text": "This suspension bridge crosses the East River between Manhattan and Brooklyn, with a main span of 486 m. It was built from 1869 to 1883 and has a walkway and a protected bike lane.",
+   "url": "https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml",
+   "publisher": "New York City Department of Transportation"
+  },
+  {
+   "name": "9/11 Memorial",
+   "text": "Two square pools fill the footprints of the former Twin Towers, with water falling 9 m down their sides. Bronze edges carry 2,983 names, and about 400 oaks grow on the plaza. It opened on September 11, 2011.",
+   "url": "https://www.911memorial.org/visit/memorial/about-memorial",
+   "publisher": "9/11 Memorial & Museum"
+  },
+  {
+   "name": "High Line",
+   "text": "A park on an old elevated freight railway on the West Side of Manhattan. The first train ran in 1933 and the first park section opened in 2009. The path is 2.3 km long, with more than 500 kinds of plants and trees.",
+   "url": "https://www.thehighline.org/history/",
+   "publisher": "Friends of the High Line"
+  }
+ ],
+ "chicago": [
+  {
+   "name": "Cloud Gate (The Bean)",
+   "text": "Anish Kapoor’s mirror-like steel sculpture stands in Millennium Park. It is 20 m long, 10 m high and weighs 110 US tons. Visitors can walk under its arch, which is 3.7 m high.",
+   "url": "https://www.chicago.gov/city/en/depts/dca/supp_info/chicago_s_publicartcloudgateinmillenniumpark.html",
+   "publisher": "City of Chicago"
+  },
+  {
+   "name": "Willis Tower",
+   "text": "Once called the Sears Tower, this 110-story building is 442 m tall and made of nine joined tubes. Skydeck Chicago, on the 103rd floor, has glass bays that stick out 412 m above the ground.",
+   "url": "https://www.choosechicago.com/blog/architecture-history/10-iconic-buildings-in-downtown-chicago/",
+   "publisher": "Choose Chicago"
+  },
+  {
+   "name": "Art Institute of Chicago",
+   "text": "Two bronze lions stand at the Michigan Avenue entrance. The second floor has Impressionist works by Monet, Renoir and Degas, and a bridge links the Modern Wing to Millennium Park.",
+   "url": "https://www.choosechicago.com/articles/itineraries/24-hours-in-downtown-chicago/",
+   "publisher": "Choose Chicago"
+  },
+  {
+   "name": "Buckingham Fountain",
+   "text": "A fountain of pink Georgia marble in Grant Park, installed in 1927. It usually runs from early May to mid-October, and in the main display the center jet reaches 46 m.",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/clarence-f-buckingham-memorial-fountain",
+   "publisher": "Chicago Park District"
+  },
+  {
+   "name": "Navy Pier",
+   "text": "A pier that opened in 1916 as Municipal Pier, built for shipping and recreation. It was renamed in 1927 for the Navy personnel housed there during World War I and has been a Chicago landmark since 1977.",
+   "url": "https://navypier.org/support-the-pier/articles/navy-pier-through-the-years/",
+   "publisher": "Navy Pier"
+  },
+  {
+   "name": "Lincoln Park",
+   "text": "A park of 481 hectares along Lake Michigan, from Ohio Street Beach north to Ardmore Avenue. It began as a small public cemetery on what was then the northern edge of the city.",
+   "url": "https://www.chicagoparkdistrict.com/parks-facilities/lincoln-abraham-park",
+   "publisher": "Chicago Park District"
+  }
+ ],
+ "tokyo": [
+  {
+   "name": "Tokyo Skytree",
+   "text": "A broadcasting tower 634 m tall. Elevators take 50 seconds to reach the first deck, at 350 m, and a second deck sits at 450 m. Oshiage and Tokyo Skytree stations are a minute away on foot.",
+   "url": "https://www.gotokyo.org/en/spot/6/index.html",
+   "publisher": "Tokyo Convention & Visitors Bureau"
+  },
+  {
+   "name": "Sensoji Temple",
+   "text": "The oldest Buddhist temple in the capital, founded in 628, with a five-story pagoda. The red main building was rebuilt after World War II. About 90 shops line Nakamise-dori, the street leading to it.",
+   "url": "https://www.gotokyo.org/en/spot/15/index.html",
+   "publisher": "Tokyo Convention & Visitors Bureau"
+  },
+  {
+   "name": "Tokyo Tower",
+   "text": "Built in 1958, it rises 333 m. The main deck is at 150 m, reached by elevator or 600 steps, and the top deck is at 250 m. Glass floor panels look straight down to the ground.",
+   "url": "https://www.gotokyo.org/en/spot/4/index.html",
+   "publisher": "Tokyo Convention & Visitors Bureau"
+  },
+  {
+   "name": "Meiji Jingu",
+   "text": "A Shinto shrine to Emperor Meiji and Empress Shoken, set in a forest of about 70 hectares. Around 100,000 donated trees were planted to create it. Harajuku Station is a minute away on foot.",
+   "url": "https://www.gotokyo.org/en/spot/76/index.html",
+   "publisher": "Tokyo Convention & Visitors Bureau"
+  },
+  {
+   "name": "Shibuya Scramble Crossing",
+   "text": "A junction beside Shibuya Station where more than 1,000 people can cross at once, walking in from every side. Shibuya Center Gai, a street with hundreds of shops, bars and restaurants, starts across the road.",
+   "url": "https://www.gotokyo.org/en/spot/78/index.html",
+   "publisher": "Tokyo Convention & Visitors Bureau"
+  },
+  {
+   "name": "Hama-rikyu Gardens",
+   "text": "A garden from the Edo period on the edge of Tokyo Bay. Seawater flows in and out of its central pond with the tide, and a teahouse stands in the middle. It opened to the public in 1946.",
+   "url": "https://www.gotokyo.org/en/spot/20/index.html",
+   "publisher": "Tokyo Convention & Visitors Bureau"
+  }
+ ],
+ "kyoto": [
+  {
+   "name": "Fushimi Inari Taisha",
+   "text": "The shrine’s sacred mountain, Inariyama, is 233 m high and has three peaks. A path to the top passes through several thousand red torii gates, along with stones carved with the names of deities.",
+   "url": "https://inari.jp/en/map/spot_01/",
+   "publisher": "Fushimi Inari Taisha"
+  },
+  {
+   "name": "Kinkaku-ji (Golden Pavilion)",
+   "text": "A pavilion covered in gold leaf beside a mirror pond. It began as the home of the retired shogun Ashikaga Yoshimitsu, then became a Zen temple. A monk burned it down in 1950 and it was rebuilt in 1955.",
+   "url": "https://kyoto.travel/en/destinations/kinkakuji-temple-the-golden-pavilion/",
+   "publisher": "Kyoto City Tourism Association"
+  },
+  {
+   "name": "Kiyomizu-dera",
+   "text": "A hillside temple whose veranda stands on wooden columns 13 m high and looks west over the city. The main hall, roofed in cypress bark, houses a statue of Kannon. Visitors drink from three streams of a waterfall.",
+   "url": "https://kyoto.travel/en/destinations/kiyomizudera-temple/",
+   "publisher": "Kyoto City Tourism Association"
+  },
+  {
+   "name": "Nijo-jo Castle",
+   "text": "The Kyoto residence of the Tokugawa shoguns, who ruled Japan from 1603 to 1868. Behind a wide moat and stone walls, the palace has painted screens and floors made to squeak and warn guards of intruders.",
+   "url": "https://kyoto.travel/en/destinations/nijojo-castle/",
+   "publisher": "Kyoto City Tourism Association"
+  },
+  {
+   "name": "Ryoan-ji",
+   "text": "A temple built in 1450 and known for its rock garden. Fifteen rocks sit in raked white gravel inside an earthen wall, placed so that you can never see all of them from one spot.",
+   "url": "https://kyoto.travel/en/destinations/ryoanji-temple/",
+   "publisher": "Kyoto City Tourism Association"
+  },
+  {
+   "name": "Tenryu-ji",
+   "text": "A Zen temple in Arashiyama, built in 1339 where Emperor Go-Daigo had a villa. Its garden dates from the 14th century and has a large pond edged with rocks, with the nearby hills as a backdrop.",
+   "url": "https://kyoto.travel/en/destinations/tenryuji-temple/",
+   "publisher": "Kyoto City Tourism Association"
+  }
+ ],
+ "rome": [
+  {
+   "name": "Colosseum",
+   "text": "Work on this amphitheater began in 70 AD and ended in 80 AD. It is 189 m long, 156 m wide and over 48 m high, and had room for about 50,000 people. Gladiator fights were held inside.",
+   "url": "https://www.turismoroma.it/en/places/flavian-amphitheatre-colosseum",
+   "publisher": "Turismo Roma"
+  },
+  {
+   "name": "Roman Forum",
+   "text": "This valley was the center of public life in Rome for over a thousand years. The Arch of Septimius Severus dates from 203 AD. The last monument put up here was the Column of Phocas, in 608 AD.",
+   "url": "https://www.turismoroma.it/en/places/roman-forum-and-palatine",
+   "publisher": "Turismo Roma"
+  },
+  {
+   "name": "Pantheon",
+   "text": "Hadrian rebuilt this temple between 118 and 125 AD, and it became a church in 609. The dome is just over 43 m across, with an 8.92 m opening at the top that lets in the light. Raphael is buried here.",
+   "url": "https://www.turismoroma.it/en/places/pantheon",
+   "publisher": "Turismo Roma"
+  },
+  {
+   "name": "Trevi Fountain",
+   "text": "Nicola Salvi’s design was picked after a contest Pope Clement XII opened in 1732. The fountain leans on Palazzo Poli, with the god Ocean in a shell chariot at the center. An ancient aqueduct ends here.",
+   "url": "https://www.turismoroma.it/en/places/trevi-fountain",
+   "publisher": "Turismo Roma"
+  },
+  {
+   "name": "St. Peter’s Basilica",
+   "text": "Michelangelo designed the dome, which was finished in 1588-89. His marble Pietà is in the first chapel on the right. From the terrace, 330 steps lead up to a walkway inside the dome.",
+   "url": "https://www.turismoroma.it/en/places/basilica-st-peter-vatican",
+   "publisher": "Turismo Roma"
+  },
+  {
+   "name": "Spanish Steps",
+   "text": "This travertine staircase was built between 1723 and 1726 to join Piazza di Spagna with the Pincio hill above. It has 11 ramps of 12 steps each. Azaleas are set out on it from mid-April to mid-May.",
+   "url": "https://www.turismoroma.it/en/places/spanish-steps",
+   "publisher": "Turismo Roma"
+  }
+ ],
+ "florence": [
+  {
+   "name": "Florence Cathedral",
+   "text": "Arnolfo di Cambio designed the cathedral and Brunelleschi its dome, which visitors can climb. It is 153 m long and 90 m high to the lantern opening, and is covered in white, green and red marble.",
+   "url": "https://www.italia.it/en/tuscany/florence/duomo-florence",
+   "publisher": "Italia.it"
+  },
+  {
+   "name": "Uffizi Gallery",
+   "text": "The gallery takes up the first and second floors of a building by Giorgio Vasari, put up between 1560 and 1580. It shows works by Giotto, Botticelli, Leonardo and Michelangelo, and ancient statues.",
+   "url": "https://www.uffizi.it/en/the-uffizi",
+   "publisher": "Uffizi Galleries"
+  },
+  {
+   "name": "Ponte Vecchio",
+   "text": "This stone bridge over the Arno dates from 1345 and is lined with goldsmith shops. Butchers traded here until 1593. The Vasari Corridor of 1565 runs above it to Palazzo Pitti.",
+   "url": "https://www.italia.it/en/tuscany/florence/ponte-vecchio",
+   "publisher": "Italia.it"
+  },
+  {
+   "name": "Michelangelo’s David",
+   "text": "The marble statue stands in the Galleria dell’Accademia. Michelangelo carved it between 1501 and 1504. With its base it is 517 cm high and weighs 5,560 kg. It first stood at the entrance of Palazzo Vecchio.",
+   "url": "https://www.galleriaaccademiafirenze.it/en/artworks/david-michelangelo/",
+   "publisher": "Galleria dell’Accademia di Firenze"
+  },
+  {
+   "name": "Palazzo Vecchio",
+   "text": "Florence’s city hall, with a medieval tower 94 m high. The largest room, the Salone dei Cinquecento, holds Michelangelo’s Genius of Victory. Remains of a Roman theater can be seen in the basement.",
+   "url": "https://www.italia.it/en/tuscany/florence/palazzo-vecchio",
+   "publisher": "Italia.it"
+  },
+  {
+   "name": "Pitti Palace",
+   "text": "Banker Luca Pitti began the palace in the mid-1400s, and the Medici bought it in 1550. It stands across the Arno at the foot of Boboli hill. Five museums are inside, including the Palatine Gallery.",
+   "url": "https://www.uffizi.it/en/pitti-palace",
+   "publisher": "Uffizi Galleries"
+  }
+ ],
+ "bangkok": [
+  {
+   "name": "Grand Palace and Wat Phra Kaew",
+   "text": "Founded in 1782, when the capital moved to the left bank of the Chao Phraya River, the walled palace covers 218,000 square meters. It has throne halls, residences and the Temple of the Emerald Buddha, where no monks live.",
+   "url": "https://www.royalgrandpalace.th/en/discover/history",
+   "publisher": "The Grand Palace"
+  },
+  {
+   "name": "Wat Pho",
+   "text": "A large temple next to the Grand Palace. Its gold-covered Reclining Buddha is 46 m long and 15 m high, with mother-of-pearl inlay on the soles of the feet. A school of Thai massage is behind the temple.",
+   "url": "https://image.mfa.go.th/mfa/0/uK8Kxy2oDV/Bangkok_2019.pdf",
+   "publisher": "Tourism Authority of Thailand"
+  },
+  {
+   "name": "Wat Arun",
+   "text": "Known as the Temple of Dawn, it stands on the bank of the Chao Phraya River, diagonally across from the Grand Palace. Its tall central tower is covered in porcelain. Boats cross from Tha Tian Pier, near Wat Pho.",
+   "url": "https://image.mfa.go.th/mfa/0/uK8Kxy2oDV/Bangkok_2019.pdf",
+   "publisher": "Tourism Authority of Thailand"
+  },
+  {
+   "name": "Golden Mount (Wat Saket)",
+   "text": "A temple hill dating from the 1800s. The chedi at the top, built in a Sri Lankan style, contains relics of the Buddha and looks out over historic Bangkok.",
+   "url": "https://image.mfa.go.th/mfa/0/uK8Kxy2oDV/Bangkok_2019.pdf",
+   "publisher": "Tourism Authority of Thailand"
+  },
+  {
+   "name": "Jim Thompson House",
+   "text": "Several traditional Thai houses joined into one home beside a canal. It belonged to the man who helped revive the Thai silk industry after World War II, and is now a museum of Asian art near National Stadium station.",
+   "url": "https://image.mfa.go.th/mfa/0/uK8Kxy2oDV/Bangkok_2019.pdf",
+   "publisher": "Tourism Authority of Thailand"
+  },
+  {
+   "name": "Chatuchak Weekend Market",
+   "text": "A market held on Saturdays and Sundays next to Chatuchak Park. Stalls sell clothing, potted plants, furniture and home decor, and artists show and sell their work here too.",
+   "url": "https://image.mfa.go.th/mfa/0/uK8Kxy2oDV/Bangkok_2019.pdf",
+   "publisher": "Tourism Authority of Thailand"
+  }
+ ],
+ "kuala-lumpur": [
+  {
+   "name": "Petronas Twin Towers",
+   "text": "Two towers of 88 stories and 451.9 m, designed by the architect Cesar Pelli. A two-story Skybridge joins them, and there is an observation deck on the 86th floor.",
+   "url": "https://www.tourism.gov.my/pdf/uploads/Cruise_Feb_2016.pdf",
+   "publisher": "Tourism Malaysia"
+  },
+  {
+   "name": "Batu Caves",
+   "text": "Large limestone outcrops with Hindu temples in their caves. A golden statue of Lord Murugan, 42.7 m high, stands at the entrance, next to the 272 steps that lead up to the cave temples.",
+   "url": "https://www.tourism.gov.my/pdf/uploads/Cruise_Feb_2016.pdf",
+   "publisher": "Tourism Malaysia"
+  },
+  {
+   "name": "KL Tower",
+   "text": "A tower with an observation deck on Bukit Nanas hill. Around it is a forest reserve of 10.05 hectares, the oldest protected by law in the country. An aquarium and an animal zone are also on the grounds.",
+   "url": "https://www.tourism.gov.my/pdf/uploads/Cruise_Feb_2016.pdf",
+   "publisher": "Tourism Malaysia"
+  },
+  {
+   "name": "Merdeka Square",
+   "text": "The field where the British flag came down and the Malayan flag was first raised, on August 31, 1957. Beside it is the Sultan Abdul Samad Building, from 1897, with copper domes and a clock tower 41 m high.",
+   "url": "https://www.tourism.gov.my/media/view/a-free-walk-down-kuala-lumpur-s-memory-lane",
+   "publisher": "Tourism Malaysia"
+  },
+  {
+   "name": "Central Market",
+   "text": "Built in 1888 as a market for fresh food, it is now a center for Malaysian arts and crafts. Inside there are batik painting sessions, henna artists, traditional clothing and a gallery about the city’s history.",
+   "url": "https://www.centralmarket.com.my/",
+   "publisher": "Central Market Kuala Lumpur"
+  },
+  {
+   "name": "KL Bird Park",
+   "text": "More than 3,000 birds of about 200 species live in this park of about 8.5 hectares in the Lake Gardens. In most of its four zones they fly free inside a walk-in aviary. It is a 10-minute drive from the city center.",
+   "url": "https://www.klbirdpark.com/about-us",
+   "publisher": "Kuala Lumpur Bird Park"
+  }
+ ],
+ "dubai": [
+  {
+   "name": "Burj Khalifa",
+   "text": "The tower rises 828 m, with three wings set around a six-sided core. A hotel fills the lowest floors, homes and offices sit above, and the public observatory At the Top is on level 124.",
+   "url": "https://www.burjkhalifa.ae/the-tower/architecture-design/",
+   "publisher": "Burj Khalifa"
+  },
+  {
+   "name": "Dubai Frame",
+   "text": "A giant picture frame 150 m high and 95 m wide, with Old Dubai on one side and New Dubai on the other. An elevator climbs 48 floors in 75 seconds to a bridge with a glass walkway at the top.",
+   "url": "https://www.dubaiframe.ae/en/about-us",
+   "publisher": "Dubai Frame"
+  },
+  {
+   "name": "Museum of the Future",
+   "text": "A ring-shaped building 77 m tall, set on a green hill and open in the middle. Its steel facade has 1,024 pieces and is engraved with Arabic calligraphy. The museum first opened in 2022.",
+   "url": "https://museumofthefuture.ae/en/get-help",
+   "publisher": "Museum of the Future"
+  },
+  {
+   "name": "Palm Jumeirah",
+   "text": "This artificial island in the shape of a date palm reaches 5 km into the Arabian Gulf and covers 560 hectares. A monorail serves it, and a tunnel links the trunk to the outer crescent, which is lined with resorts.",
+   "url": "https://www.nakheel.com/en/developments/nakheel-collections/palmjumeirah",
+   "publisher": "Nakheel"
+  },
+  {
+   "name": "Burj Al Arab",
+   "text": "The 321 m hotel takes its shape from the sail of an Arabian dhow. It opened in 1999 on an artificial island 280 m from the shore, joined to the mainland by a curving causeway.",
+   "url": "https://www.jumeirah.com/en/article/stories/dubai/the-story-of-an-icon",
+   "publisher": "Jumeirah"
+  },
+  {
+   "name": "Al Fahidi Fort",
+   "text": "Thought to date from 1787, the fort began as a single watchtower and later served as a seat of government, jail and armory. It became Dubai’s first museum in 1971 and has a collection of Islamic arms and armor.",
+   "url": "https://alfahidifort.dubaiculture.gov.ae/en",
+   "publisher": "Dubai Culture"
+  }
+ ],
+ "abu-dhabi": [
+  {
+   "name": "Sheikh Zayed Grand Mosque",
+   "text": "The largest dome reaches a height of 84 m. Building began in 1996 and the mosque opened in December 2007. At night its lighting shifts from white to blue with the phases of the moon.",
+   "url": "https://visitabudhabi.ae/en/plan-your-trip/article-hub/facts-about-szgm",
+   "publisher": "Experience Abu Dhabi"
+  },
+  {
+   "name": "Louvre Abu Dhabi",
+   "text": "Jean Nouvel’s museum on Saadiyat Island sits under a dome 180 m wide, made of 7,850 stars in eight layers that let sunlight through in patterns. The galleries cover 9,200 square meters, and kayaks can go beneath the dome.",
+   "url": "https://visitabudhabi.ae/en/things-to-do/culture/museums-and-art/louvre-abu-dhabi",
+   "publisher": "Experience Abu Dhabi"
+  },
+  {
+   "name": "Qasr Al Hosn",
+   "text": "The oldest standing structure in the city is a fort from 1795 with an outer palace added between 1939 and 1945. The ruling family once lived here. It opened as a museum in 2018, with craft workshops on site.",
+   "url": "https://visitabudhabi.ae/en/things-to-do/culture/heritage/qasr-al-hosn",
+   "publisher": "Experience Abu Dhabi"
+  },
+  {
+   "name": "Qasr Al Watan",
+   "text": "Visits to the palace begin in the Great Hall, where the central dome is 37 m across and rises to 60 m. The rooms use blue, white and yellow, for the Gulf waters, purity and the desert sand.",
+   "url": "https://www.qasralwatan.ae/en/explore-the-palace/the-great-hall",
+   "publisher": "Qasr Al Watan"
+  },
+  {
+   "name": "Zayed National Museum",
+   "text": "Five towers modeled on traditional wind towers rise above this Saadiyat Island museum by Norman Foster. More than 1,500 objects are on display, including an 8,000-year-old natural pearl.",
+   "url": "https://visitabudhabi.ae/en/things-to-do/culture/museums-and-art/zayed-national-museum",
+   "publisher": "Experience Abu Dhabi"
+  },
+  {
+   "name": "Emirates Palace",
+   "text": "The main building of this hotel runs for more than 1 km from wing to wing, in gardens of 100 hectares. It has 114 domes, 1,002 chandeliers and 394 rooms and suites.",
+   "url": "https://visitabudhabi.ae/en/plan-your-trip/article-hub/13-must-see-architecture",
+   "publisher": "Experience Abu Dhabi"
+  }
+ ],
+ "barcelona": [
+  {
+   "name": "Sagrada Família",
+   "text": "The first stone was laid in 1882 and Antoni Gaudí took over in 1883. Work still goes on. The tower of Jesus Christ, the tallest, was topped with its cross in 2026. The Virgin Mary tower is 138 m high.",
+   "url": "https://sagradafamilia.org/en/history-of-the-temple",
+   "publisher": "Sagrada Família"
+  },
+  {
+   "name": "Park Güell",
+   "text": "A 12-hectare park designed by Antoni Gaudí. Spain listed it as a Monument of Cultural Interest in 1969, and it has been a World Heritage Site since 1984, along with other works by the architect.",
+   "url": "https://parkguell.barcelona/en/park-guell/world-heritage-site",
+   "publisher": "Park Güell"
+  },
+  {
+   "name": "Casa Batlló",
+   "text": "A house from 1877 that Antoni Gaudí fully remade between 1904 and 1906 for Josep Batlló, a textile businessman. He changed the facade and enlarged the light well. It opened to the public in 1995.",
+   "url": "https://www.casabatllo.es/en/antoni-gaudi/casa-batllo/history/",
+   "publisher": "Casa Batlló"
+  },
+  {
+   "name": "Casa Milà (La Pedrera)",
+   "text": "Antoni Gaudí built this house with a wavy stone front between 1906 and 1912. It stands at Passeig de Gràcia 92. Visitors see the attic, with its 270 arches, and the sculpted chimneys on the roof.",
+   "url": "https://www.barcelonaturisme.com/wv3/en/page/2885/casa-mila-la-pedrera.html",
+   "publisher": "Barcelona Turisme"
+  },
+  {
+   "name": "Palau de la Música Catalana",
+   "text": "A concert hall by Lluís Domènech i Montaner, opened in 1908. The front is brick with mosaics and sculptures, and inside there is a large central skylight of stained glass.",
+   "url": "https://www.palaumusica.cat/en/the-most-iconic-buildings-to-visit-in-barcelona_1645476",
+   "publisher": "Palau de la Música Catalana"
+  },
+  {
+   "name": "Barcelona Cathedral",
+   "text": "The Gothic cloister dates from the 14th and 15th centuries and has a garden with palm trees and a pond with 13 white geese. An elevator goes up to the roof, which looks over the city.",
+   "url": "https://catedralbcn.org/en/tourist-visit/visitable-spaces/",
+   "publisher": "Catedral de Barcelona"
+  }
+ ],
+ "madrid": [
+  {
+   "name": "Royal Palace",
+   "text": "The first stone was laid in 1738, after a fire in 1734 destroyed the old royal residence. It has over 3,000 rooms, among them a throne hall with a ceiling painted by Tiepolo, and a royal pharmacy.",
+   "url": "https://www.esmadrid.com/en/tourist-information/royal-palace",
+   "publisher": "Madrid City Tourism"
+  },
+  {
+   "name": "Prado Museum",
+   "text": "An art museum with 8,600 paintings and over 700 sculptures. It shows Las Meninas by Velázquez, The Third of May 1808 and the Black Paintings by Goya, and Italian and Flemish works.",
+   "url": "https://www.esmadrid.com/en/tourist-information/museo-del-prado",
+   "publisher": "Madrid City Tourism"
+  },
+  {
+   "name": "El Retiro Park",
+   "text": "A park of over 125 hectares with more than 15,000 trees. Rowboats can be rented on its lake, beside the Monument to Alfonso XII. The Glass Palace, from 1887, was built to house exotic plants.",
+   "url": "https://www.esmadrid.com/en/tourist-information/parque-del-retiro",
+   "publisher": "Madrid City Tourism"
+  },
+  {
+   "name": "Plaza Mayor",
+   "text": "This square in the oldest part of the city was rebuilt by Juan de Villanueva after a fire in 1790. Nine arches lead into it. A statue of King Philip III on horseback, finished in 1616, is in the middle.",
+   "url": "https://www.esmadrid.com/en/tourist-information/plaza-mayor-madrid",
+   "publisher": "Madrid City Tourism"
+  },
+  {
+   "name": "Puerta del Sol",
+   "text": "A semicircular square in the center of Madrid. A slab in the pavement marks Kilometer 0, where Spain’s main radial roads start. The bear and strawberry tree statue, symbol of the city, is also here.",
+   "url": "https://www.esmadrid.com/en/tourist-information/puerta-del-sol",
+   "publisher": "Madrid City Tourism"
+  },
+  {
+   "name": "Temple of Debod",
+   "text": "Egypt gave Spain this monument, which is more than 2,000 years old. It was moved stone by stone from the area flooded by the Aswan Dam. It has stood in gardens covering 8 hectares since 1972.",
+   "url": "https://www.esmadrid.com/en/tourist-information/templo-de-debod",
+   "publisher": "Madrid City Tourism"
+  }
+ ],
+ "bali": [
+  {
+   "name": "Tanah Lot",
+   "text": "A sea temple on a rock off the coast of Tabanan, about 30 km from Denpasar. Tradition says the priest Dang Hyang Nirartha founded it in the 16th century. The name means land in the sea.",
+   "url": "https://www.indonesia.travel/us/en/destination/bali-nusa-tenggara/bali/tanah-lot",
+   "publisher": "Ministry of Tourism, Republic of Indonesia"
+  },
+  {
+   "name": "Uluwatu Temple",
+   "text": "A Hindu temple on top of a sheer cliff 70 m above the Indian Ocean. Legend dates it to the 11th century, and the priest Dang Hyang Nirartha is said to have strengthened it in the 16th.",
+   "url": "https://www.indonesia.travel/sa/en/travel-ideas/pilgrimage/pura-uluwatu",
+   "publisher": "Ministry of Tourism, Republic of Indonesia"
+  },
+  {
+   "name": "Besakih Temple",
+   "text": "The largest temple complex in Bali, called the Mother Temple, with more than 80 temples on the slopes of Mount Agung. It is in the east of the island, about 2 to 3 hours by road from Ubud.",
+   "url": "https://www.indonesia.travel/id/en/travel-ideas/heritage/6-must-visit-temples-in-bali-to-experience-bliss",
+   "publisher": "Ministry of Tourism, Republic of Indonesia"
+  },
+  {
+   "name": "Tirta Empul",
+   "text": "A water temple near Ubud, founded in 926. Spring water pours through 30 spouts into two pools, where worshippers line up to bathe in a cleansing ritual called melukat. Visitors can take part.",
+   "url": "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/bali---the-holy-springs-of-tirta-empul",
+   "publisher": "Ministry of Tourism, Republic of Indonesia"
+  },
+  {
+   "name": "Ubud Monkey Forest",
+   "text": "A sacred forest in Ubud where groups of long-tailed macaques each keep their own territory. It has at least 115 species of trees and three temples, one with a holy spring and one used for cremation ceremonies.",
+   "url": "https://www.indonesia.travel/us/en/destination/bali-nusa-tenggara/bali/ubud---monkey-forest-ubud-sebuah-situs-alam-nan-suci",
+   "publisher": "Ministry of Tourism, Republic of Indonesia"
+  },
+  {
+   "name": "Garuda Wisnu Kencana",
+   "text": "A statue of the Hindu god Vishnu riding the bird Garuda, 121 m tall with a wingspan of 64 m, completed in 2018. It is made of copper and brass and stands in a park of more than 60 hectares with daily dance shows.",
+   "url": "https://www.gwkbali.com/monthly-release/the-highest-statue-in-bali",
+   "publisher": "GWK Cultural Park"
+  }
+ ],
+ "phuket": [
+  {
+   "name": "Big Buddha",
+   "text": "A Buddha statue 45 m tall and 25.45 m wide on top of Nak Koet hill. It is the largest Buddha on the island and is part of a temple called Wat Phra Yai.",
+   "url": "https://image.mfa.go.th/mfa/0/uK8Kxy2oDV/Phuket_2019.pdf",
+   "publisher": "Tourism Authority of Thailand"
+  },
+  {
+   "name": "Phuket Old Town",
+   "text": "Streets of shophouses from the tin mining years, mixing Chinese and Portuguese styles. They look narrow from the front but can run back more than 50 m. Many on Thalang Road and Soi Rommanee are now cafés and guesthouses.",
+   "url": "https://www.tatnews.org/2015/11/old-phuket-town-is-a-casserole-of-cultures-with-a-very-thai-taste/",
+   "publisher": "Tourism Authority of Thailand"
+  },
+  {
+   "name": "Wat Chalong",
+   "text": "A temple about 8 km outside Phuket Town. It holds a statue of Luangpho Chaem, a monk who helped the island’s people put down a rebellion by Chinese workers in 1876, and statues of other abbots.",
+   "url": "https://image.mfa.go.th/mfa/0/uK8Kxy2oDV/Phuket_2019.pdf",
+   "publisher": "Tourism Authority of Thailand"
+  },
+  {
+   "name": "Patong Beach",
+   "text": "A beach along a crescent bay 3 km long. Windsurfing, snorkeling, sailing and swimming fill the day, and the area is known for its nightlife and seafood restaurants.",
+   "url": "https://image.mfa.go.th/mfa/0/uK8Kxy2oDV/Phuket_2019.pdf",
+   "publisher": "Tourism Authority of Thailand"
+  },
+  {
+   "name": "Promthep Cape",
+   "text": "The southern tip of Phuket, between Nai Han and Rawai beaches. A lighthouse with an outdoor terrace stands here, and on a clear day the Phi Phi and Racha islands are in sight. Many people come at sunset.",
+   "url": "https://www.tatnews.org/2021/03/phuket-and-phang-nga-viewpoints-are-among-the-worlds-best-for-good-reason/",
+   "publisher": "Tourism Authority of Thailand"
+  },
+  {
+   "name": "Karon Viewpoint",
+   "text": "A hillside lookout just south of Kata Noi Beach, off the coastal road. It takes in three bays in a row, Kata Noi, Kata and Karon, which is why its Thai name means the hill of the three beaches.",
+   "url": "https://www.tatnews.org/2021/03/phuket-and-phang-nga-viewpoints-are-among-the-worlds-best-for-good-reason/",
+   "publisher": "Tourism Authority of Thailand"
+  }
+ ],
+ "istanbul": [
+  {
+   "name": "Hagia Sophia",
+   "text": "Opened as a church in 537 after five years of work, and a mosque again since 2020. The main dome is 55.6 m high and about 32 m wide. The building is 100 m long, and its minarets rise 60 m.",
+   "url": "https://muze.gen.tr/muze-detay/ayasofya",
+   "publisher": "Turkish Museums (Ministry of Culture and Tourism)"
+  },
+  {
+   "name": "Topkapı Palace",
+   "text": "Sultan Mehmed II had it built between 1460 and 1478, and the sultans lived here until the mid-19th century. Three gates lead through four courtyards. It became a museum in 1924.",
+   "url": "https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Sarayi?culture=en",
+   "publisher": "National Palaces of Türkiye"
+  },
+  {
+   "name": "Blue Mosque",
+   "text": "A working mosque with six minarets, also called Sultanahmet Camii. Thousands of tiles in the İznik tradition cover the interior and give it its name. The tomb of Ahmet I is next door.",
+   "url": "https://goturkiye.com/istanbul/blue-mosque",
+   "publisher": "GoTürkiye"
+  },
+  {
+   "name": "Basilica Cistern",
+   "text": "An underground water store from the 6th century, built under Emperor Justinian I. More than 300 marble columns hold up the roof, and two of them have carved heads of Medusa. Wooden paths cross it.",
+   "url": "https://goturkiye.com/istanbul/basilica-cistern",
+   "publisher": "GoTürkiye"
+  },
+  {
+   "name": "Galata Tower",
+   "text": "The Genoese put up the present tower in 1348. The first one, from 507-508, was a fire lookout. The cone-shaped roof and the top two floors date from the time of Sultan Mahmud II.",
+   "url": "https://goturkiye.com/blog/3-historical-towers-of-istanbul",
+   "publisher": "GoTürkiye"
+  },
+  {
+   "name": "Dolmabahçe Palace",
+   "text": "This palace on the Bosphorus has 285 rooms, 44 halls and 6 Turkish baths. Sultans lived here from 1856, and Atatürk died here. It opened as a museum with its original furniture in 1984.",
+   "url": "https://www.millisaraylar.gov.tr/Lokasyon/3/Dolmabahce-Sarayi?culture=en",
+   "publisher": "National Palaces of Türkiye"
+  }
+ ],
+ "athens": [
+  {
+   "name": "Acropolis",
+   "text": "A rocky hill about 150 m above sea level, with steep drops around a flat top. People have lived on it since Neolithic times. The Parthenon, the Erechtheion and the Temple of Athena Nike stand here.",
+   "url": "https://www.thisisathens.org/antiquities/acropolis",
+   "publisher": "This is Athens (City of Athens)"
+  },
+  {
+   "name": "Parthenon",
+   "text": "Temple to the goddess Athena on the Acropolis, completed in 438 BC and made entirely of marble from Pendeli. The corner columns are slightly wider than the rest. Traces of paint show it once had color.",
+   "url": "https://www.thisisathens.org/antiquities/parthenon",
+   "publisher": "This is Athens (City of Athens)"
+  },
+  {
+   "name": "Ancient Agora",
+   "text": "The center of public life in ancient Athens, with shops, temples and the seat of the 500-member city council. The Temple of Hephaestus, a Doric building from the 5th century BC, is on the site.",
+   "url": "https://www.thisisathens.org/antiquities/ancient-agora-stoa-attalos",
+   "publisher": "This is Athens (City of Athens)"
+  },
+  {
+   "name": "Temple of Olympian Zeus",
+   "text": "Work began in the 6th century BC and took more than 700 years. The temple was almost 100 m long and had 104 columns, each 17 m high. Fifteen still stand and one lies on the ground.",
+   "url": "https://www.thisisathens.org/antiquities/temple-olympian-zeus",
+   "publisher": "This is Athens (City of Athens)"
+  },
+  {
+   "name": "Panathenaic Stadium",
+   "text": "Host of the first modern Olympic Games in 1896. The first stadium here dates from 330-329 BC, and the white marble stands were restored from 1895 to 1900. The Athens Marathon ends here.",
+   "url": "https://www.thisisathens.org/antiquities/panathenaic-stadium",
+   "publisher": "This is Athens (City of Athens)"
+  },
+  {
+   "name": "Odeon of Herodes Atticus",
+   "text": "A Roman open-air theater cut into the south face of the Acropolis hill, finished around 160 to 174 AD. Restored in 1952-1953, it seats about 5,000 and is the main stage of the Athens Epidaurus Festival.",
+   "url": "https://www.thisisathens.org/antiquities/odeon-herodes-atticus",
+   "publisher": "This is Athens (City of Athens)"
+  }
+ ],
+ "hong-kong": [
+  {
+   "name": "Victoria Peak and the Peak Tram",
+   "text": "At about 552 m, the Peak is the highest point on Hong Kong Island. The Peak Tram, a funicular running since 1888, climbs from downtown to the Peak Tower, which has a viewing platform, shops and restaurants.",
+   "url": "https://www.gohk.gov.hk/en/spots/spot_detail.php?spot=The+Peak+and+Peak+Tram",
+   "publisher": "Home Affairs Department, Hong Kong Government"
+  },
+  {
+   "name": "Tian Tan Buddha (Big Buddha)",
+   "text": "A seated bronze Buddha on a peak in front of Po Lin Monastery, on Lantau Island. The figure is 26.4 m tall, or 34 m with its base, and used 250 tonnes of bronze. Visitors climb 268 steps to reach it.",
+   "url": "https://www.gohk.gov.hk/en/spots/spot_detail.php?spot=Po+Lin+Monastery+and+The+Big+Buddha",
+   "publisher": "Home Affairs Department, Hong Kong Government"
+  },
+  {
+   "name": "Star Ferry",
+   "text": "Green and white ferries that cross Victoria Harbour between Hong Kong Island and Kowloon. The service grew out of a company set up in 1880 and took its present name in 1898. Piers are in Tsim Sha Tsui, Central and Wan Chai.",
+   "url": "https://www.gohk.gov.hk/en/spots/spot_detail.php?spot=Star+Ferry+Pier",
+   "publisher": "Home Affairs Department, Hong Kong Government"
+  },
+  {
+   "name": "Man Mo Temple",
+   "text": "A temple compound on Hollywood Road, Sheung Wan, built between 1847 and 1862. It honors Man Cheong, god of literature, and Kwan Tai, god of martial arts. Its three blocks are separated by two alleys.",
+   "url": "https://www.gohk.gov.hk/en/spots/spot_detail.php?spot=Man+Mo+Temple%2C+Sheung+Wan",
+   "publisher": "Home Affairs Department, Hong Kong Government"
+  },
+  {
+   "name": "Wong Tai Sin Temple",
+   "text": "A Taoist temple in Chuk Yuen Village founded in 1921 and open to the public since 1956. People come to ask for predictions, and crowds gather on Lunar New Year’s Eve to make the first incense offering.",
+   "url": "https://www.gohk.gov.hk/en/spots/spot_detail.php?spot=Wong+Tai+Sin+Temple",
+   "publisher": "Home Affairs Department, Hong Kong Government"
+  },
+  {
+   "name": "Avenue of Stars",
+   "text": "A harborside promenade about Hong Kong cinema, opened in 2004 and renovated in 2019. More than a hundred celebrity handprints are set into its wooden handrails, and there are statues of Bruce Lee and Anita Mui.",
+   "url": "https://www.gohk.gov.hk/en/spots/spot_detail.php?spot=The+Avenue+of+Stars",
+   "publisher": "Home Affairs Department, Hong Kong Government"
+  }
+ ],
+ "singapore": [
+  {
+   "name": "Supertree Grove, Gardens by the Bay",
+   "text": "Twelve of the 18 Supertrees, vertical gardens up to 50 m high, stand here. More than 162,900 plants grow on them. The tallest has an observatory, and a walkway crosses the grove 22 m up.",
+   "url": "https://www.gardensbythebay.com.sg/en/things-to-do/attractions/supertree-grove.html",
+   "publisher": "Gardens by the Bay"
+  },
+  {
+   "name": "Merlion Park",
+   "text": "A statue with a lion’s head and a fish’s body, 8.6 m tall, that spouts water and overlooks Marina Bay. It was unveiled in 1972 at the mouth of the Singapore River and later moved to this spot by the Fullerton Hotel.",
+   "url": "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/marina-bay/merlion-park/",
+   "publisher": "Singapore Tourism Board"
+  },
+  {
+   "name": "Marina Bay Sands",
+   "text": "A resort on the Marina Bay waterfront with the SkyPark observation deck and an infinity pool. The lotus-inspired ArtScience Museum and a shopping mall are part of it, and a light and water show runs on some nights.",
+   "url": "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/marina-bay/marina-bay-sands/",
+   "publisher": "Singapore Tourism Board"
+  },
+  {
+   "name": "Singapore Botanic Gardens",
+   "text": "Started by a horticultural society in 1859 and laid out with rolling hills and curving paths. It became a public park in 1874 and the country’s first World Heritage Site in 2015. It includes a patch of rain forest and Swan Lake.",
+   "url": "https://www.roots.gov.sg/places/places-landing/Places/landmarks/orchard-heritage-trail/singapore-botanic-gardens",
+   "publisher": "National Heritage Board"
+  },
+  {
+   "name": "Singapore Flyer",
+   "text": "An observation wheel 165 m tall, with views over Marina Bay. A ride in one of its glass capsules lasts 30 minutes, and on a clear day the view can reach 45 km, as far as parts of Malaysia and Indonesia.",
+   "url": "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/marina-bay/singapore-flyer/",
+   "publisher": "Singapore Tourism Board"
+  },
+  {
+   "name": "Buddha Tooth Relic Temple",
+   "text": "A Chinese Buddhist temple built in 2007 in the style of the Tang Dynasty. It is named after a tooth said to be the Buddha’s, kept in a stupa made with 320 kg of gold. There are two museums inside.",
+   "url": "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/buddha-tooth-relic-temple/",
+   "publisher": "Singapore Tourism Board"
+  }
+ ],
+ "cancun": [
+  {
+   "name": "El Rey",
+   "text": "About 47 Maya structures, among them palace-like buildings and small temples, stand at km 18 of the Hotel Zone. Most date from around 1200 to 1500. Iguanas sun themselves on the platforms.",
+   "url": "https://mexicancaribbean.travel/news/the-archaeological-sites-in-cancun",
+   "publisher": "Mexican Caribbean"
+  },
+  {
+   "name": "Maya Museum of Cancún",
+   "text": "The museum has two permanent halls and one for temporary shows, with most pieces found at sites in Quintana Roo. It stands on Kukulcán Avenue in the Hotel Zone, beside the San Miguelito ruins.",
+   "url": "https://www.inah.gob.mx/boletines/para-el-asueto-cancun-cuenta-con-tres-zonas-arqueologicas-y-el-museo-maya",
+   "publisher": "INAH"
+  },
+  {
+   "name": "San Miguelito",
+   "text": "A path through the jungle links fourteen restored Maya structures, with houses, altars and a main pyramid about 8 m tall. The site dates from about 1200 to 1550, and the way in is through the Maya Museum.",
+   "url": "https://mexicancaribbean.travel/news/the-archaeological-sites-in-cancun",
+   "publisher": "Mexican Caribbean"
+  },
+  {
+   "name": "El Meco",
+   "text": "This former Maya port lies about 8 km north of downtown, facing the channel to Isla Mujeres. Its main pyramid, El Castillo, is about 12.5 m high.",
+   "url": "https://mexicancaribbean.travel/news/the-archaeological-sites-in-cancun",
+   "publisher": "Mexican Caribbean"
+  },
+  {
+   "name": "MUSA Underwater Museum",
+   "text": "More than 500 sculptures rest on the seabed, made so that coral can grow on them. Visitors see them by snorkeling, scuba diving or from a glass-bottom boat.",
+   "url": "https://mexicancaribbean.travel/news/10-things-to-do-in-isla-mujeres-a-tropical-paradise-in-the-mexican-caribbean",
+   "publisher": "Mexican Caribbean"
+  },
+  {
+   "name": "Punta Sur, Isla Mujeres",
+   "text": "Cliffs about 20 m high mark the southern tip of Isla Mujeres, the easternmost point of Mexico. A sculpture park and the remains of a Maya temple to Ixchel stand there. The ferry from Puerto Juárez takes about 20 minutes.",
+   "url": "https://mexicancaribbean.travel/destinations/isla-mujeres",
+   "publisher": "Mexican Caribbean"
+  }
+ ],
+ "punta-cana": [
+  {
+   "name": "Hoyo Azul",
+   "text": "This blue freshwater pool, about 14 m deep, lies at the foot of a 75 m limestone cliff inside Scape Park in Cap Cana. A trail with a suspension bridge leads to it, and swimming is allowed.",
+   "url": "https://www.godominicanrepublic.com/things-to-do/hoyo-azul",
+   "publisher": "Dominican Republic Ministry of Tourism"
+  },
+  {
+   "name": "Saona Island",
+   "text": "The island covers 110 square km and belongs to Cotubanamá National Park. Speedboats and catamarans leave mostly from Bayahíbe, with stops at the Palmilla natural pool and Mano Juan, the only inhabited part.",
+   "url": "https://www.godominicanrepublic.com/things-to-do/isla-saona",
+   "publisher": "Dominican Republic Ministry of Tourism"
+  },
+  {
+   "name": "Indigenous Eyes Ecological Reserve",
+   "text": "The protected area covers about 600 hectares and has more than 500 kinds of plants. Its 12 pools, fed by the Yauya river, have names from the Taíno language and are home to freshwater turtles.",
+   "url": "https://www.godominicanrepublic.com/blog/post/25-amazing-things-to-do-in-punta-cana-dominican-republic",
+   "publisher": "Dominican Republic Ministry of Tourism"
+  },
+  {
+   "name": "Macao Beach",
+   "text": "This white-sand beach has waves for surfing, and buggies and four-wheelers run along the sand.",
+   "url": "https://www.godominicanrepublic.com/blog/post/25-amazing-things-to-do-in-punta-cana-dominican-republic",
+   "publisher": "Dominican Republic Ministry of Tourism"
+  },
+  {
+   "name": "Basilica of Higüey",
+   "text": "The modern church with tall arches is dedicated to Our Lady of Altagracia, patron saint of the country. Pilgrims gather here every January 21. It is about 45 minutes by road from Punta Cana.",
+   "url": "https://www.godominicanrepublic.com/things-to-do/basilica-cathedral-of-our-lady-of-la-altagracia",
+   "publisher": "Dominican Republic Ministry of Tourism"
+  },
+  {
+   "name": "Altos de Chavón",
+   "text": "A stone village in La Romana, modeled on the 16th-century Mediterranean, stands about 90 m above the Chavón River. It opened in 1982 and has a 5,000-seat open-air amphitheater, a church and an archaeology museum.",
+   "url": "https://www.godominicanrepublic.com/things-to-do/altos-de-chavon",
+   "publisher": "Dominican Republic Ministry of Tourism"
+  }
+ ],
+ "seoul": [
+  {
+   "name": "Gyeongbokgung Palace",
+   "text": "The first and largest of the royal palaces of the Joseon Dynasty, built in 1395. Work has gone into rebuilding what was destroyed during the Japanese occupation. Two national museums stand on the grounds.",
+   "url": "https://english.visitseoul.net/attractions/Gyeongbokgung/ENP000072",
+   "publisher": "Seoul Tourism Organization"
+  },
+  {
+   "name": "Changdeokgung Palace",
+   "text": "Built by King Taejong in 1405, rebuilt in 1610 after war, and used as the royal palace for about 270 years. It is a UNESCO World Heritage Site. The rear garden, Huwon, has ponds and is seen on a separate tour.",
+   "url": "https://english.visitseoul.net/attractions/Changdeokgung-Palace/ENP000295",
+   "publisher": "Seoul Tourism Organization"
+  },
+  {
+   "name": "N Seoul Tower",
+   "text": "A tower 236.7 m tall on top of Namsan, a mountain of 262 m in the middle of the city. It has observation decks with a view in every direction, restaurants, and a place where couples leave locks.",
+   "url": "https://english.visitseoul.net/attractions/Namsan-Seoul-Tower/ENP000036",
+   "publisher": "Seoul Tourism Organization"
+  },
+  {
+   "name": "Bukchon Hanok Village",
+   "text": "A residential district of traditional Korean houses, called hanok, between Gyeongbokgung and Changdeokgung palaces. People still live here, and some of the houses hold galleries, workshops and restaurants.",
+   "url": "https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261",
+   "publisher": "Seoul Tourism Organization"
+  },
+  {
+   "name": "Seoul City Wall",
+   "text": "Built in 1396, the wall runs 18.6 km along four mountains around the old city. It is 7 to 8 m high on average. Six of its eight original gates still stand.",
+   "url": "https://english.visitseoul.net/attractions/Seoul-City-Wall/ENP000090",
+   "publisher": "Seoul Tourism Organization"
+  },
+  {
+   "name": "Lotte World Tower",
+   "text": "A skyscraper of 123 stories and 555 m in the Jamsil area. Its observation deck, Seoul Sky, is at 500 m. The complex also has a hotel, a shopping mall, an aquarium and a concert hall.",
+   "url": "https://english.visitseoul.net/attractions/Lotte-World-Tower/ENP021278",
+   "publisher": "Seoul Tourism Organization"
+  }
+ ],
+ "osaka": [
+  {
+   "name": "Osaka Castle",
+   "text": "Toyotomi Hideyoshi began the castle in 1583. Today’s main tower dates from 1931, was paid for by citizens, and stands 55 m above the ground. It holds a museum, with an observation deck on the 8th floor.",
+   "url": "https://osaka-info.jp/en/spot/osaka-castle-main-keep/",
+   "publisher": "Osaka Convention & Tourism Bureau"
+  },
+  {
+   "name": "Dotonbori",
+   "text": "A street of restaurants beside a waterway dug in 1612 and named after Doton Yasui, who paid for it. Giant 3D signs, including a crab and the Glico sign, hang over the area. It is next to Namba Station.",
+   "url": "https://osaka-info.jp/en/spot/dotonbori/",
+   "publisher": "Osaka Convention & Tourism Bureau"
+  },
+  {
+   "name": "Tsutenkaku Tower",
+   "text": "The first tower here went up in 1912, modeled on the Eiffel Tower, and was taken down after a fire in 1943. The present one, 108 m tall, dates from 1956. Its deck has a statue of Billiken, a good luck figure.",
+   "url": "https://osaka-info.jp/en/spot/tsutenkaku/",
+   "publisher": "Osaka Convention & Tourism Bureau"
+  },
+  {
+   "name": "Umeda Sky Building",
+   "text": "The observatory covers the 39th and 40th floors and an open-air roof deck, 173 m above the ground. A see-through escalator climbs from the 35th to the 39th floor. It is a 7-minute walk from JR Osaka Station.",
+   "url": "https://osaka-info.jp/en/spot/umeda-sky-building/",
+   "publisher": "Osaka Convention & Tourism Bureau"
+  },
+  {
+   "name": "Osaka Aquarium Kaiyukan",
+   "text": "An aquarium that recreates the regions around the Pacific Ocean, tank by tank. It keeps about 30,000 animals of 620 species, among them a whale shark, dolphins and ringed seals. Osakako Station is 5 minutes away on foot.",
+   "url": "https://osaka-info.jp/en/spot/osaka-aquarium-kaiyukan/",
+   "publisher": "Osaka Convention & Tourism Bureau"
+  },
+  {
+   "name": "Shitennoji",
+   "text": "Founded by Prince Shotoku in 593 as the first official Buddhist temple in Japan. The central buildings were rebuilt in the 20th century to match the original form. Stalls fill the grounds on the 21st and 22nd of each month.",
+   "url": "https://osaka-info.jp/en/spot/shitennoji/",
+   "publisher": "Osaka Convention & Tourism Bureau"
+  }
+ ],
+ "los-angeles": [
+  {
+   "name": "Hollywood Sign",
+   "text": "Nine white letters, each 14 m tall, stand just below the top of Mount Lee. The 1923 original read Hollywoodland and advertised a housing development. The sign seen today was rebuilt in 1978.",
+   "url": "https://www.discoverlosangeles.com/things-to-do/the-hollywood-sign-the-story-of-an-la-icon",
+   "publisher": "Los Angeles Tourism"
+  },
+  {
+   "name": "Griffith Observatory",
+   "text": "A public observatory and planetarium that opened on May 14, 1935. Its original exhibits include a Foucault pendulum and a 12-inch (30 cm) Zeiss telescope. It was paid for by the estate of Griffith J. Griffith.",
+   "url": "https://griffithobservatory.org/about/observatory-history/history-1896-2002/",
+   "publisher": "Griffith Observatory"
+  },
+  {
+   "name": "Getty Center",
+   "text": "An art campus by architect Richard Meier on a hilltop in the Santa Monica Mountains. A tram climbs from the parking structure at street level. The buildings are covered in travertine stone from near Rome.",
+   "url": "https://www.getty.edu/visit/center/top-things-to-do/architecture/",
+   "publisher": "Getty"
+  },
+  {
+   "name": "Santa Monica Pier",
+   "text": "The pier opened on September 9, 1909. Carousel builder Charles Looff began his own pleasure pier there in 1916, with the Hippodrome building for merry-go-rounds. Pacific Park, an amusement park, came later.",
+   "url": "https://pacpark.com/the-santa-monica-pier/",
+   "publisher": "Pacific Park on the Santa Monica Pier"
+  },
+  {
+   "name": "Hollywood Walk of Fame",
+   "text": "More than 2,700 stars of terrazzo and brass are set into the sidewalk. They run along 15 blocks of Hollywood Boulevard and three of Vine Street, and honor actors, musicians, directors and producers.",
+   "url": "https://www.discoverlosangeles.com/things-to-do/the-guide-to-the-hollywood-walk-of-fame-ceremony",
+   "publisher": "Los Angeles Tourism"
+  },
+  {
+   "name": "La Brea Tar Pits",
+   "text": "Ice Age animals and plants were trapped in sticky asphalt here over the last 50,000 years, and digs go on in Hancock Park. The Lake Pit, left by asphalt mining in the 1800s, still bubbles beside mammoth models.",
+   "url": "https://tarpits.org/experience-tar-pits/la-brea-tar-pits-and-hancock-park",
+   "publisher": "La Brea Tar Pits"
+  }
+ ],
+ "las-vegas": [
+  {
+   "name": "Welcome to Fabulous Las Vegas sign",
+   "text": "Betty Willis designed this roadside sign on Las Vegas Boulevard South in 1959. The back has its own message for people leaving town: Drive Carefully, Come Back Soon.",
+   "url": "https://www.clarkcountynv.gov/government/departments/parks___recreation/cultural_division/america250-signal-boxes/las-vegas-sign",
+   "publisher": "Clark County, Nevada"
+  },
+  {
+   "name": "Fremont Street",
+   "text": "Opened in 1905, this was the first paved street in Las Vegas. Since 1995 it has been a pedestrian street under an LED canopy five blocks long. Vegas Vic, a neon cowboy more than 12 m tall, dates from 1951.",
+   "url": "https://neonmuseum.org/news/7-fun-facts-about-fremont-street-in-las-vegas/",
+   "publisher": "The Neon Museum"
+  },
+  {
+   "name": "The STRAT Tower",
+   "text": "A freestanding observation tower 350 m tall, part of The STRAT hotel and casino. It has indoor and outdoor decks, thrill rides at the top, and a jump off the side from 108 floors up.",
+   "url": "https://thestrat.com/attractions",
+   "publisher": "The STRAT"
+  },
+  {
+   "name": "The Neon Museum",
+   "text": "Old casino and motel signs stand outdoors in the Neon Boneyard, part of a collection of more than 250. The visitor center is the shell-shaped lobby of the La Concha Motel, built in 1961 and moved here in 2006.",
+   "url": "https://www.neonmuseum.org/about",
+   "publisher": "The Neon Museum"
+  },
+  {
+   "name": "Hoover Dam",
+   "text": "A concrete dam on the Colorado River, on the Arizona and Nevada border about 48 km southeast of Las Vegas. It is about 221 m high and 201 m thick at the base, and it holds back Lake Mead.",
+   "url": "https://www.nps.gov/articles/nevada-and-arizona-hoover-dam.htm",
+   "publisher": "National Park Service"
+  },
+  {
+   "name": "Red Rock Canyon",
+   "text": "A desert conservation area 27 km west of the Strip, and Nevada’s first National Conservation Area. A scenic drive of 21 km runs through it, with a visitor center, hiking trails and rock climbing.",
+   "url": "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+   "publisher": "Bureau of Land Management"
+  }
+ ],
+ "amsterdam": [
+  {
+   "name": "Rijksmuseum",
+   "text": "The national museum on Museumplein covers 800 years of Dutch history. Rembrandt’s Night Watch hangs here, along with paintings by Vermeer. There are also ship models, doll houses and an old art library.",
+   "url": "https://www.iamsterdam.com/en/see-and-do/things-to-do/museums-and-galleries/museums/rijksmuseum",
+   "publisher": "I amsterdam"
+  },
+  {
+   "name": "Anne Frank House",
+   "text": "Anne Frank hid for two years in the annex of this house at Prinsengracht 263 during World War II, and wrote her diary here. It opened to the public on May 3, 1960. The annex was left empty.",
+   "url": "https://www.annefrank.org/en/about-us/how-it-all-began/",
+   "publisher": "Anne Frank House"
+  },
+  {
+   "name": "Van Gogh Museum",
+   "text": "The collection kept by the painter’s family, with over 200 paintings and 500 drawings, is the base of this museum. Gerrit Rietveld designed the main building, opened in 1973. A second wing dates from 1999.",
+   "url": "https://www.vangoghmuseum.nl/en/about/organisation/the-building",
+   "publisher": "Van Gogh Museum"
+  },
+  {
+   "name": "Royal Palace Amsterdam",
+   "text": "Jacob van Campen designed this 17th-century building on Dam Square as the town hall. King Louis Bonaparte made it a palace in 1808. The Dutch king now uses it for official receptions.",
+   "url": "https://www.paleisamsterdam.nl/en/about-palace/",
+   "publisher": "Royal Palace Amsterdam"
+  },
+  {
+   "name": "Oude Kerk",
+   "text": "Amsterdam’s oldest building began as a wooden chapel around 1250 and was consecrated in 1306. About 60,000 people are buried here. The church now also shows contemporary art.",
+   "url": "https://www.oudekerk.nl/en/about-the-oude-kerk",
+   "publisher": "Oude Kerk"
+  },
+  {
+   "name": "Vondelpark",
+   "text": "A central park that first opened in 1865. It has a rose garden from 1936, a sculpture by Picasso in the southern part and a round modernist tea house, the Blauwe Theehuis.",
+   "url": "https://www.iamsterdam.com/en/see-and-do/nature-and-active/best-parks-in-amsterdam",
+   "publisher": "I amsterdam"
+  }
+ ],
+ "berlin": [
+  {
+   "name": "Brandenburg Gate",
+   "text": "A sandstone city gate built between 1788 and 1791, modeled on the entrance to the Acropolis in Athens. It is 26 m high and 65.5 m long. The Quadriga statue was placed on top in 1793.",
+   "url": "https://www.visitberlin.de/en/brandenburg-gate",
+   "publisher": "visitBerlin"
+  },
+  {
+   "name": "Reichstag",
+   "text": "The seat of the German parliament, built from 1884 to 1894. Norman Foster added the glass dome, 40 m across and 23.5 m high. Two spiral paths inside it lead to an observation deck.",
+   "url": "https://www.berlin.de/en/attractions-and-sights/3560965-3104052-reichstag.en.html",
+   "publisher": "Berlin.de"
+  },
+  {
+   "name": "Berlin TV Tower",
+   "text": "The tower on Alexanderplatz is 368 m tall and opened on October 3, 1969, in East German times. An elevator reaches the viewing platform in 40 seconds. There is a revolving restaurant at 207 m.",
+   "url": "https://www.visitberlin.de/en/berlin-television-tower",
+   "publisher": "visitBerlin"
+  },
+  {
+   "name": "East Side Gallery",
+   "text": "The longest surviving stretch of the Berlin Wall, 1,316 m along the Spree river. After the Wall came down, 118 artists from 21 countries painted it. It opened as an outdoor gallery in September 1990.",
+   "url": "https://www.visitberlin.de/en/east-side-gallery",
+   "publisher": "visitBerlin"
+  },
+  {
+   "name": "Museum Island",
+   "text": "Five historic museums share this site in the city center. The oldest, the Altes Museum, opened in 1830. The collections include the bust of the Egyptian queen Nefertiti, which is 3,000 years old.",
+   "url": "https://www.visitberlin.de/en/museum-island-in-berlin",
+   "publisher": "visitBerlin"
+  },
+  {
+   "name": "Charlottenburg Palace",
+   "text": "Built between 1695 and 1699 as a summer palace for Sophie Charlotte, wife of Elector Frederick III. Side wings and a large dome were added later. It is now a museum in the west of Berlin, with gardens.",
+   "url": "https://www.berlin.de/en/attractions-and-sights/3561308-3104052-charlottenburg-palace.en.html",
+   "publisher": "Berlin.de"
+  }
+ ],
+ "lisbon": [
+  {
+   "name": "Belém Tower",
+   "text": "Francisco de Arruda designed this tower to help guard Lisbon from enemy ships. Its bastion juts out over the river, and the walls carry the royal coat of arms and the cross of the Order of Christ.",
+   "url": "https://www.visitlisboa.com/en/places/torre-de-belem",
+   "publisher": "Visit Lisboa"
+  },
+  {
+   "name": "Jerónimos Monastery",
+   "text": "King Manuel I decided to found this monastery near the Tagus in 1496 and gave it to the monks of St. Jerome. Its church holds the tombs of Vasco da Gama and the poet Luís de Camões.",
+   "url": "https://www.visitlisboa.com/en/places/jeronimos-monastery",
+   "publisher": "Visit Lisboa"
+  },
+  {
+   "name": "São Jorge Castle",
+   "text": "A medieval castle on top of a hill, built after the Christian reconquest of Lisbon where the Islamic citadel stood. Its square outline has 11 towers, wide walkways along the walls and a moat.",
+   "url": "https://castelodesaojorge.pt/en/castle/national-monument/the-castelo-de-sao-jorge/",
+   "publisher": "Castelo de São Jorge"
+  },
+  {
+   "name": "Monument to the Discoveries",
+   "text": "A stone ship beside the Tagus with figures of navigators such as Vasco da Gama and Magellan. It was made for the 1940 Portuguese World Expo and became permanent in 1960. Visitors can go up to the top.",
+   "url": "https://www.visitlisboa.com/en/places/monument-to-the-discoveries",
+   "publisher": "Visit Lisboa"
+  },
+  {
+   "name": "25 de Abril Bridge",
+   "text": "A suspension bridge over the Tagus, opened in 1966. It is about 2.3 km long, and its main towers rise 190.5 m above the water. Cars use the upper deck, and trains have run on the lower one since 1999.",
+   "url": "https://www.visitlisboa.com/en/places/25-de-abril-bridge",
+   "publisher": "Visit Lisboa"
+  },
+  {
+   "name": "Águas Livres Aqueduct",
+   "text": "This 18th-century water system runs for over 14 km and survived the 1755 earthquake. Its 35 arches across the Alcântara valley reach up to 65 m high. It was in use until 1968.",
+   "url": "https://www.visitlisboa.com/en/places/aqueduto-das-aguas-livres",
+   "publisher": "Visit Lisboa"
+  }
+ ],
+ "porto": [
+  {
+   "name": "Dom Luís I Bridge",
+   "text": "An iron bridge with two decks, opened in 1886 and designed by Théophile Seyrig. It is 395 m long. The metro runs on the upper deck, from the cathedral area to Vila Nova de Gaia.",
+   "url": "https://visitporto.travel/en-GB/poi/5cd04b46f979e00001234af3",
+   "publisher": "Visit Porto"
+  },
+  {
+   "name": "Clérigos Tower",
+   "text": "A baroque bell tower 75 m high, with 225 steps to the top. The Italian architect Nicolau Nasoni designed it, and it was finished in July 1763. The view covers Porto and Vila Nova de Gaia.",
+   "url": "https://www.torredosclerigos.pt/en/clerigos-architectural-complex/",
+   "publisher": "Torre dos Clérigos"
+  },
+  {
+   "name": "São Bento Station",
+   "text": "A working railway station from the early 20th century, built where a convent once stood. About 20,000 tiles painted by Jorge Colaço line the entrance hall, with scenes of transport and Portuguese history.",
+   "url": "https://visitporto.travel/en-GB/poi/5cd04b4ef979e00001fe480a",
+   "publisher": "Visit Porto"
+  },
+  {
+   "name": "Porto Cathedral",
+   "text": "A Romanesque church from the 12th and 13th centuries, changed many times until the 20th. Inside are a 14th-century cloister with tiles, a silver altar and 18th-century frescoes by Nicolau Nasoni.",
+   "url": "https://visitporto.travel/en-GB/poi/5cd04b4bf979e0000193909e",
+   "publisher": "Visit Porto"
+  },
+  {
+   "name": "Palácio da Bolsa",
+   "text": "The old stock exchange, started in 1842 by the city’s traders and completed in 1909. Its Arab Room took 18 years to build and opened in 1880. The Porto Commercial Association still owns it.",
+   "url": "https://palaciodabolsa.com/en/history/",
+   "publisher": "Palácio da Bolsa"
+  },
+  {
+   "name": "Praça da Ribeira",
+   "text": "A riverside square recorded as early as 1389 and remodeled in the 18th century. Medieval buildings remain on the east side. A fountain in the square is topped by a sculpture known as the Cube.",
+   "url": "https://visitporto.travel/en-GB/poi/5cd04b4ff979e00001f6f762",
+   "publisher": "Visit Porto"
+  }
+ ],
+ "miami": [
+  {
+   "name": "Art Deco Historic District",
+   "text": "More than 800 historic buildings, many from the 1930s and 1940s, line Ocean Drive and Collins Avenue in Miami Beach. Look for pastel colors, neon lights and geometric details.",
+   "url": "https://www.miamiandbeaches.com/things-to-do/art-and-culture/miami-architecture",
+   "publisher": "Greater Miami Convention & Visitors Bureau"
+  },
+  {
+   "name": "Vizcaya Museum & Gardens",
+   "text": "The winter home of industrialist James Deering, who stayed here from 1916 to 1925. The Renaissance-style house has more than 70 rooms, 34 of them filled with antiques, and 4 hectares of gardens.",
+   "url": "https://www.miamiandbeaches.com/l/attractions/vizcaya-museum-and-gardens/2025",
+   "publisher": "Greater Miami Convention & Visitors Bureau"
+  },
+  {
+   "name": "Freedom Tower",
+   "text": "This 17-story tower on Biscayne Boulevard opened in 1925 as the home of a newspaper, with a design based on the Giralda in Seville. From 1962 to 1974 it was an assistance center for Cuban refugees.",
+   "url": "https://www.nps.gov/places/freedom-tower.htm",
+   "publisher": "National Park Service"
+  },
+  {
+   "name": "Wynwood Walls",
+   "text": "An outdoor museum of large murals in Wynwood, a former garment district of warehouses. It opened in 2009, covers about 5,800 square meters and has shown work by more than 125 artists.",
+   "url": "https://www.miamiandbeaches.com/things-to-do/art-and-culture/explore-the-wynwood-walls-in-miami",
+   "publisher": "Greater Miami Convention & Visitors Bureau"
+  },
+  {
+   "name": "Cape Florida Lighthouse",
+   "text": "Built in 1825, this is the oldest structure in Miami-Dade County. It stands in a state park at the southern tip of Key Biscayne, and 109 spiral steps lead up to a balcony that looks over the Atlantic.",
+   "url": "https://www.miamiandbeaches.com/l/attractions/bill-baggs-cape-florida-state-park/2976",
+   "publisher": "Greater Miami Convention & Visitors Bureau"
+  },
+  {
+   "name": "Shark Valley, Everglades",
+   "text": "An entry point to the Everglades west of Miami, with a flat paved road of 24 km for trams, bikes and walkers. A spiral ramp climbs to a deck 20 m high. Alligators, turtles and wading birds live here.",
+   "url": "https://www.miamiandbeaches.com/things-to-do/parks-recreation/shark-valley-at-everglades-national-park",
+   "publisher": "Greater Miami Convention & Visitors Bureau"
+  }
+ ],
+ "orlando": [
+  {
+   "name": "Cinderella Castle",
+   "text": "The 58 m castle at the center of Magic Kingdom has 18 towers and 13 gargoyles. It took about 18 months to build and was finished in 1971, using concrete, steel and fiberglass but no bricks.",
+   "url": "https://disneyparksblog.com/wdw/walt-disney-world-memories-cinderella-castle-through-the-years/",
+   "publisher": "Disney Parks Blog"
+  },
+  {
+   "name": "Spaceship Earth",
+   "text": "The globe that marks Epcot is 50 m across and stands on six legs, 4.6 m above the ground. It opened on October 1, 1982. The ride inside climbs through the history of human communication.",
+   "url": "https://d23.com/a-to-z/spaceship-earth/",
+   "publisher": "D23, The Official Disney Fan Club"
+  },
+  {
+   "name": "Tree of Life",
+   "text": "A giant carved tree at the center of Disney’s Animal Kingdom, 14 stories high and 52 m across at its base. Animal shapes are carved all over the trunk.",
+   "url": "https://d23.com/a-to-z/tree-of-life/",
+   "publisher": "D23, The Official Disney Fan Club"
+  },
+  {
+   "name": "The Orlando Eye",
+   "text": "An observation wheel 122 m tall at ICON Park. A ride in its air-conditioned capsules takes about 20 minutes, with views of downtown Orlando and Walt Disney World.",
+   "url": "https://iconparkorlando.com/venues/attractions/the-wheel/",
+   "publisher": "ICON Park"
+  },
+  {
+   "name": "Lake Eola Park",
+   "text": "A downtown park around a lake that began as a sinkhole, public since 1888. A path of 1.4 km circles the water, where swan-shaped paddle boats can be rented. The fountain in the middle dates from 1957.",
+   "url": "https://www.orlando.gov/Parks-the-Environment/Directory/Lake-Eola-Park/Lake-Eola-History",
+   "publisher": "City of Orlando"
+  },
+  {
+   "name": "Apollo/Saturn V Center",
+   "text": "This hall at Kennedy Space Center displays a Saturn V, the 111 m rocket type that carried crews to the Moon. Visitors can touch a Moon rock and see Lunar Module 9. A bus from the visitor complex goes there.",
+   "url": "https://www.kennedyspacecenter.com/explore-attractions/behind-the-gates/apollo-saturn-v-center/",
+   "publisher": "Kennedy Space Center Visitor Complex"
+  }
+ ],
+ "venice": [
+  {
+   "name": "St. Mark’s Square",
+   "text": "The only space in Venice called a piazza, since the others are known as campi. It is 175 m long and 72 m wide, with the basilica at one end. It lies low and floods easily at high tide.",
+   "url": "https://www.italia.it/en/veneto/venice/st-marks-square",
+   "publisher": "Italia.it (Italian national tourism site)"
+  },
+  {
+   "name": "St. Mark’s Basilica",
+   "text": "Gold mosaics cover 8,000 square meters of this church, the city’s cathedral since 1807. The Pala d’Oro, a golden altarpiece, stands behind the main altar. The bell tower outside is about 99 m tall.",
+   "url": "https://www.italia.it/en/veneto/venice/st-marks-basilica",
+   "publisher": "Italia.it (Italian national tourism site)"
+  },
+  {
+   "name": "Doge’s Palace",
+   "text": "The Gothic former home of the Doge, on St. Mark’s Square. The Gold Staircase leads to rooms with works by Tintoretto, Veronese and Titian. The prisons are across the Bridge of Sighs.",
+   "url": "https://www.italia.it/en/veneto/venice/doges-palace",
+   "publisher": "Italia.it (Italian national tourism site)"
+  },
+  {
+   "name": "Rialto Bridge",
+   "text": "The oldest of the four bridges over the Grand Canal, built between 1588 and 1591. Its single arch spans more than 28 m, and 24 shops line the two sides. Wooden bridges stood here before it.",
+   "url": "https://www.italia.it/en/veneto/venice/rialto-bridge",
+   "publisher": "Italia.it (Italian national tourism site)"
+  },
+  {
+   "name": "Bridge of Sighs",
+   "text": "A covered bridge from 1614 that joins the Doge’s Palace to the New Prisons. Two separate corridors run side by side inside it. The name refers to the sighs of prisoners on the way to their cells.",
+   "url": "https://palazzoducale.visitmuve.it/en/layout-and-collections/prisons/",
+   "publisher": "Palazzo Ducale (Fondazione Musei Civici di Venezia)"
+  },
+  {
+   "name": "Murano",
+   "text": "Seven small islands joined by bridges, northeast of Venice and reached by boat from Fondamenta Nove. The city’s glass furnaces were moved here in 1291 because of fires. A museum tells the history of the glass.",
+   "url": "https://www.italia.it/en/veneto/venice/venice-island-murano",
+   "publisher": "Italia.it (Italian national tourism site)"
+  }
+ ],
+ "milan": [
+  {
+   "name": "Milan Cathedral (Duomo)",
+   "text": "The cathedral is built of white marble from Candoglia, with many spires and statues on the outside. An elevator goes up to the roof terraces, near the Madonnina, the statue of the Virgin Mary on top.",
+   "url": "https://www.in-lombardia.it/en/tourism-in-lombardy/tourism-milan/churches-milan/duomo-milan",
+   "publisher": "in-Lombardia (Lombardy Region tourism)"
+  },
+  {
+   "name": "The Last Supper",
+   "text": "Leonardo da Vinci painted this mural between 1494 and 1498 in the refectory of Santa Maria delle Grazie. It measures 460 by 880 cm. He worked on dry plaster instead of using the usual fresco technique.",
+   "url": "https://cenacolovinciano.org/en/museum/the-works/the-last-supper-leonardo-da-vinci-1452-1519/",
+   "publisher": "Museo del Cenacolo Vinciano"
+  },
+  {
+   "name": "Galleria Vittorio Emanuele II",
+   "text": "A shopping arcade by the architect Giuseppe Mengoni, completed in 1878, next to Piazza della Scala. It has a glass and iron roof, marble floors and mosaics. A bull on the floor marks the central octagon.",
+   "url": "https://www.in-lombardia.it/en/tourism-in-lombardy/tourism-milan/monuments-milan/vittorio-emanuele-gallery",
+   "publisher": "in-Lombardia (Lombardy Region tourism)"
+  },
+  {
+   "name": "Sforza Castle",
+   "text": "One of the largest castles in Europe, now home to several museums. Michelangelo’s Pietà Rondanini is on show here. Parco Sempione is close by, and a walk through it leads to the Arco della Pace.",
+   "url": "https://www.italia.it/en/lombardy/milan/guide-history-facts",
+   "publisher": "Italia.it (Italian national tourism site)"
+  },
+  {
+   "name": "Teatro alla Scala",
+   "text": "Opera house opened on August 3, 1778, named after the church that stood on the site. Bombs destroyed the ceiling in 1943, and it reopened in 1946. The season starts every year on December 7.",
+   "url": "https://www.in-lombardia.it/en/tourism-in-lombardy/tourism-milan/theaters-milan/la-scala-theater",
+   "publisher": "in-Lombardia (Lombardy Region tourism)"
+  },
+  {
+   "name": "Basilica of Sant’Ambrogio",
+   "text": "Saint Ambrose had this church built between 379 and 386, and it was largely altered in the 11th century. It has three aisles and a golden altar made by the goldsmith Vuolvinius in 835.",
+   "url": "https://www.in-lombardia.it/en/tourism-in-lombardy/tourism-milan/churches-milan/sant-ambrogio-basilica",
+   "publisher": "in-Lombardia (Lombardy Region tourism)"
+  }
+ ],
+ "prague": [
+  {
+   "name": "Charles Bridge",
+   "text": "The oldest bridge in Prague, built of sandstone between 1357 and 1402 under Charles IV. Thirty statues of saints line it, and a fortified tower stands at each end.",
+   "url": "https://prague.eu/en/objevujte/charles-bridge-karluv-most/",
+   "publisher": "Prague City Tourism"
+  },
+  {
+   "name": "Prague Castle",
+   "text": "A hilltop complex of palaces, churches and offices that covers 45 hectares around three courtyards. It was founded in the 9th century, and the president has had his seat here since 1918.",
+   "url": "https://prague.eu/en/objevujte/prague-castle-prazsky-hrad/",
+   "publisher": "Prague City Tourism"
+  },
+  {
+   "name": "St. Vitus Cathedral",
+   "text": "A Gothic cathedral inside Prague Castle, founded in 1344 and completed in 1929. It holds the tomb of St. Wenceslas, the crypt of the Czech kings and the chamber where the Crown Jewels are kept.",
+   "url": "https://prague.eu/en/objevujte/prague-castle-cathedral-of-st-vitus-st-wenceslas-and-st-adalbert-katedrala-sv-vita-vaclava-a-vojtecha/",
+   "publisher": "Prague City Tourism"
+  },
+  {
+   "name": "Old Town Hall and Astronomical Clock",
+   "text": "The clock was built in 1410 on the south side of the town hall tower, and figures of the twelve apostles appear every hour in the daytime. The tower is 69.5 m high and has an elevator.",
+   "url": "https://prague.eu/en/objevujte/old-town-hall-with-astronomical-clock-staromestska-radnice-s-orlojem/",
+   "publisher": "Prague City Tourism"
+  },
+  {
+   "name": "Petřín Tower",
+   "text": "A lookout tower modeled loosely on the Eiffel Tower and built for an exhibition in 1891. It is 58.7 m high, with 299 steps to the top. An elevator goes up to the platform at 51 m.",
+   "url": "https://prague.eu/en/objevujte/petrin-tower-petrinska-rozhledna/",
+   "publisher": "Prague City Tourism"
+  },
+  {
+   "name": "Powder Gate Tower",
+   "text": "A late Gothic gate completed in 1475, later used to store gunpowder. Coronation processions of Czech kings entered the Old Town through it. The viewing gallery is 44 m up.",
+   "url": "https://prague.eu/en/objevujte/powder-gate-tower-prasna-brana/",
+   "publisher": "Prague City Tourism"
+  }
+ ],
+ "budapest": [
+  {
+   "name": "Hungarian Parliament",
+   "text": "Imre Steindl designed this neo-Gothic building, which runs for 271 m along the Danube. The dome is 96 m high. Tours go up the grand staircase and show the Holy Crown of Hungary.",
+   "url": "https://www.budapestinfo.hu/en/parliament",
+   "publisher": "Budapest Info (official city tourism site)"
+  },
+  {
+   "name": "Széchenyi Chain Bridge",
+   "text": "The first permanent bridge over the Danube in Budapest, opened in 1849 after ten years of work. It was blown up in World War II and reopened in 1949. Stone lions guard both ends.",
+   "url": "https://www.budapestinfo.hu/en/chain-bridge",
+   "publisher": "Budapest Info (official city tourism site)"
+  },
+  {
+   "name": "Fisherman’s Bastion",
+   "text": "A neo-Romanesque terrace in the Buda Castle District, built between 1895 and 1902. Its seven pointed towers stand for the seven Hungarian chieftains. The 140 m deck looks over the Danube.",
+   "url": "https://www.budapestinfo.hu/en/fishermans-bastion",
+   "publisher": "Budapest Info (official city tourism site)"
+  },
+  {
+   "name": "Matthias Church",
+   "text": "First built in the 1240s in the Buda Castle District and named after King Matthias, who was married here twice. It served as a mosque for almost 150 years. The tower has a lookout level at 47 m.",
+   "url": "https://audioguide.matyas-templom.hu/eng/home/",
+   "publisher": "Matthias Church"
+  },
+  {
+   "name": "St. Stephen’s Basilica",
+   "text": "Work on the church began in 1851 and ended in 1906. It has a Greek cross plan, room for 8,000 people and a bell of 9.2 tons. The relic of the Holy Right Hand is kept here, and the dome has a terrace.",
+   "url": "https://www.budapestinfo.hu/en/st-stephens-basilica-en",
+   "publisher": "Budapest Info (official city tourism site)"
+  },
+  {
+   "name": "Széchenyi Thermal Bath",
+   "text": "A large spa complex in City Park, built in 1913 to plans by Győző Czigler. It was the first thermal bath on the Pest side. A public bathing section and an outdoor part were added in 1927.",
+   "url": "https://www.szechenyibath.hu/past-and-present",
+   "publisher": "Széchenyi Thermal Bath"
+  }
+ ],
+ "hanoi": [
+  {
+   "name": "Temple of Literature",
+   "text": "Built in 1070, it became Vietnam’s first university in 1076. Five courtyards lead through the grounds, and 82 inscribed slabs on stone tortoises stand in the third. It lies about 2 km west of Hoan Kiem Lake.",
+   "url": "https://vietnam.travel/things-to-do/hanoi-six-heritage-sites/",
+   "publisher": "Vietnam National Authority of Tourism"
+  },
+  {
+   "name": "Hoan Kiem Lake and Ngoc Son Temple",
+   "text": "A red bridge crosses to Ngoc Son Temple, on a small island on the north side of the lake. Legend says a giant turtle living here took back a magic sword once the war was won. Locals practice Tai Chi by the water.",
+   "url": "https://vietnam.travel/things-to-do/11-must-see-attractions-ha-noi/",
+   "publisher": "Vietnam National Authority of Tourism"
+  },
+  {
+   "name": "Ho Chi Minh Mausoleum",
+   "text": "The marble building went up between 1973 and 1975 with materials from around the country. Inside, the preserved body of Ho Chi Minh lies in a glass sarcophagus, and guards in white uniforms stand outside.",
+   "url": "https://vietnam.travel/things-to-do/hanoi-six-heritage-sites/",
+   "publisher": "Vietnam National Authority of Tourism"
+  },
+  {
+   "name": "One Pillar Pagoda",
+   "text": "This wooden Buddhist pagoda stands on a single stone pillar in the middle of a lotus pond. First built in 1049, it is shaped to look like a lotus flower in bloom.",
+   "url": "https://vietnam.travel/things-to-do/11-must-see-attractions-ha-noi/",
+   "publisher": "Vietnam National Authority of Tourism"
+  },
+  {
+   "name": "Old Quarter",
+   "text": "The 36 streets north of Hoan Kiem Lake cover about 1 square km. Craftsmen have worked here since the 15th century, and each street took the name of the goods sold on it, such as silver, silk or bamboo.",
+   "url": "https://vietnam.travel/things-to-do/11-must-see-attractions-ha-noi/",
+   "publisher": "Vietnam National Authority of Tourism"
+  },
+  {
+   "name": "Thang Long Imperial Citadel",
+   "text": "The complex joined the UNESCO World Heritage list in 2010. It holds remains of ancient palaces, archaeological digs, military bunkers and French colonial buildings, along with the south and north gates and a flag tower.",
+   "url": "https://vietnam.travel/things-to-do/hanoi-six-heritage-sites/",
+   "publisher": "Vietnam National Authority of Tourism"
+  }
+ ],
+ "ho-chi-minh-city": [
+  {
+   "name": "Notre Dame Cathedral",
+   "text": "The largest church in the city has two bell towers, each 60 m high. Its construction dates from October 1877, and its official name is the Cathedral Basilica of the Immaculate Conception.",
+   "url": "https://vietnam.travel/things-to-do/10-tourist-spots-not-be-missed-ho-chi-minh-city/",
+   "publisher": "Vietnam National Authority of Tourism"
+  },
+  {
+   "name": "Central Post Office",
+   "text": "This French building next to Notre Dame Cathedral was designed by Villedieu and his assistant Foulhoux. A large clock hangs over the entrance, and inside are two old maps, one of Saigon and its surroundings in 1892.",
+   "url": "https://vietnam.travel/things-to-do/10-tourist-spots-not-be-missed-ho-chi-minh-city/",
+   "publisher": "Vietnam National Authority of Tourism"
+  },
+  {
+   "name": "Reunification Palace",
+   "text": "A 1960s building with more than 100 rooms, among them a ballroom, a movie room, a strategic operations room and the presidential family’s residence. It is tied to the events of April 30, 1975, which reunified the country.",
+   "url": "https://vietnam.travel/things-to-do/10-tourist-spots-not-be-missed-ho-chi-minh-city/",
+   "publisher": "Vietnam National Authority of Tourism"
+  },
+  {
+   "name": "War Remnants Museum",
+   "text": "Documents, images and objects show what the war did to Vietnam and its people. The museum stands on Vo Van Tan Street in District 3, behind the Reunification Palace.",
+   "url": "https://vietnam.travel/things-to-do/10-tourist-spots-not-be-missed-ho-chi-minh-city/",
+   "publisher": "Vietnam National Authority of Tourism"
+  },
+  {
+   "name": "Cu Chi Tunnels",
+   "text": "About 250 km of wartime tunnels spread underground some 70 km northwest of the city center. The network held sleeping quarters, kitchens, wells, food stores, meeting rooms and field medicine posts.",
+   "url": "https://vietnam.travel/things-to-do/10-tourist-spots-not-be-missed-ho-chi-minh-city/",
+   "publisher": "Vietnam National Authority of Tourism"
+  },
+  {
+   "name": "Landmark 81",
+   "text": "The tower is 461.2 m tall, and its shape comes from a bundle of bamboo. From the SkyView deck, visitors look out over the whole city through clear glass.",
+   "url": "https://vietnam.travel/things-to-do/10-tourist-spots-not-be-missed-ho-chi-minh-city/",
+   "publisher": "Vietnam National Authority of Tourism"
+  }
+ ],
+ "sydney": [
+  {
+   "name": "Sydney Opera House",
+   "text": "Danish architect Jørn Utzon designed this performing arts center on Bennelong Point, with a roof shaped like sails. Building work began in March 1959 and it opened in 1973. It is a World Heritage site.",
+   "url": "https://www.sydneyoperahouse.com/our-story",
+   "publisher": "Sydney Opera House"
+  },
+  {
+   "name": "Sydney Harbour Bridge",
+   "text": "A steel arch bridge opened in 1932, with a span of 503 m and a top 134 m above the water. The walkway is on the eastern side and the cycleway on the western side. Guided climbs go to the top.",
+   "url": "https://www.sydney.com/destinations/sydney/sydney-city/sydney-harbour/sydney-harbour-bridge",
+   "publisher": "Destination NSW"
+  },
+  {
+   "name": "Bondi Beach",
+   "text": "A surf beach with a lifesaving club founded in 1907. At the south end is the ocean pool of the Bondi Icebergs, a winter swimming club from 1929. A 6 km clifftop walk leads from here to Coogee.",
+   "url": "https://www.sydney.com/destinations/sydney/sydney-east/bondi",
+   "publisher": "Destination NSW"
+  },
+  {
+   "name": "Royal Botanic Garden",
+   "text": "A garden of 30 hectares on the harbor, next to the Opera House. It was founded in 1816 and is the oldest scientific institution in Australia. It has a rose garden and a section of rare and threatened plants.",
+   "url": "https://www.sydney.com/destinations/sydney/sydney-city/city-centre/attractions/royal-botanic-garden-and-the-domain",
+   "publisher": "Destination NSW"
+  },
+  {
+   "name": "Queen Victoria Building",
+   "text": "A sandstone shopping arcade in Romanesque style, opened in 1898 on the site of an old market. Its central dome of glass and copper is 19 m wide, and the top is 58 m above the ground.",
+   "url": "https://news.cityofsydney.nsw.gov.au/articles/celebrating-120-years-of-the-queen-victoria-building",
+   "publisher": "City of Sydney"
+  },
+  {
+   "name": "Sydney Tower",
+   "text": "A tower with a golden turret, 309 m high to the tip of its spire and open since 1981. Double-deck lifts go up to the observation deck, and an outdoor walk runs at 268 m.",
+   "url": "https://www.sydneytowereye.com.au/explore/explore/about-sydney-tower/",
+   "publisher": "Sydney Tower Eye"
+  }
+ ],
+ "melbourne": [
+  {
+   "name": "Flinders Street Station",
+   "text": "A heritage-listed rail station, completed in 1910, with an arched entrance, a tower and clocks. The upper floors once had a library, a gym and a ballroom. Its main platform is 708 m long.",
+   "url": "https://whatson.melbourne.vic.gov.au/things-to-do/flinders-street-railway-station",
+   "publisher": "City of Melbourne"
+  },
+  {
+   "name": "Melbourne Cricket Ground",
+   "text": "A stadium in Yarra Park, about 10 minutes on foot from the city center, set up in 1853. The first Test cricket match was played here in 1877, and it was the main venue of the 1956 Olympics.",
+   "url": "https://www.mcg.org.au/about",
+   "publisher": "Melbourne Cricket Ground"
+  },
+  {
+   "name": "Queen Victoria Market",
+   "text": "A market of seven hectares, officially opened on March 20, 1878. Many of its sheds have been in use since then. Part of it stands on the site of the city’s first official cemetery.",
+   "url": "https://qvm.com.au/history/",
+   "publisher": "Queen Victoria Market"
+  },
+  {
+   "name": "Royal Exhibition Building",
+   "text": "A great hall in Carlton Gardens, built for the 1880 international exhibition, with a dome influenced by Florence cathedral. The first Federal Parliament met here in 1901. It became a World Heritage site in 2004.",
+   "url": "https://whatson.melbourne.vic.gov.au/things-to-do/royal-exhibition-building",
+   "publisher": "City of Melbourne"
+  },
+  {
+   "name": "Royal Botanic Gardens",
+   "text": "Gardens of 38 hectares on the edge of the city center, with more than 8,500 plant species. Collections include camellias, cacti, roses, cycads and rainforest plants. The Shrine of Remembrance is nearby.",
+   "url": "https://www.rbg.vic.gov.au/melbourne-gardens/",
+   "publisher": "Royal Botanic Gardens Victoria"
+  },
+  {
+   "name": "Shrine of Remembrance",
+   "text": "A war memorial in a reserve of 13 hectares. On November 11 each year a ray of sunlight falls on the word LOVE on a stone in the Sanctuary. Stairs lead up to a balcony with views of the city.",
+   "url": "https://www.shrine.org.au/shrine-highlights",
+   "publisher": "Shrine of Remembrance"
+  }
+ ],
+ "santorini": [
+  {
+   "name": "Oia",
+   "text": "A village by the caldera known for sunsets seen from its castle, and protected as a settlement since 1976. It has cave houses, captains’ mansions and two old ports, Ammoudi and Armeni.",
+   "url": "https://santorini.gr/villagescpt/oia/",
+   "publisher": "Municipality of Thira (santorini.gr)"
+  },
+  {
+   "name": "Fira",
+   "text": "The island’s capital and largest town, set on the cliffs of the caldera facing the volcano. It grew from the 18th century on. The Archaeological Museum and the Museum of Prehistoric Thera are here.",
+   "url": "https://santorini.gr/villagescpt/fira/",
+   "publisher": "Municipality of Thira (santorini.gr)"
+  },
+  {
+   "name": "Akrotiri",
+   "text": "A prehistoric town buried by a volcanic eruption, which preserved its houses and frescoes. Digs began in 1967, and a roof now covers the site. It is 15 km from Fira, at the southwestern tip of the island.",
+   "url": "https://santorini.gr/archaeolog/",
+   "publisher": "Municipality of Thira (santorini.gr)"
+  },
+  {
+   "name": "Ancient Thera",
+   "text": "Ruins of a city founded by Dorian settlers in the 9th century BC, at 396 m on the Mesa Vouno mountain. The site includes an agora, a theater and temples, between modern Kamari and Perissa.",
+   "url": "https://santorini.gr/archaeolog/",
+   "publisher": "Municipality of Thira (santorini.gr)"
+  },
+  {
+   "name": "Nea Kameni",
+   "text": "A volcanic islet in the middle of the caldera, reached by boat. A trail crosses lava from eruptions in 1570, 1940 and 1950 and climbs to the highest point, at 127 m, next to two large craters.",
+   "url": "https://santorini.gr/volcano/",
+   "publisher": "Municipality of Thira (santorini.gr)"
+  },
+  {
+   "name": "Pyrgos",
+   "text": "A hillside village protected since 1995, with the ruins of the Kasteli. It has 56 churches, neoclassical mansions and a main square, and the view takes in the island.",
+   "url": "https://santorini.gr/villagescpt/pyrgos/",
+   "publisher": "Municipality of Thira (santorini.gr)"
+  }
+ ],
+ "mykonos": [
+  {
+   "name": "Windmills",
+   "text": "A row of white windmills south of Chora, the main town, facing the sea between Alefkandra and Niochori. From the late 18th to the mid-19th century, 28 mills worked on the island, driven by its steady winds.",
+   "url": "https://mykonos.gr/en/home-page-visitor-version-1-3d/attractions/",
+   "publisher": "Municipality of Mykonos"
+  },
+  {
+   "name": "Little Venice",
+   "text": "A waterfront quarter between Kastro and Skarpa. The houses have colored balconies and wooden projections that hang over the sea, and people come here to watch the sunset.",
+   "url": "https://mykonos.gr/en/home-page-visitor-version-1-3d/attractions/",
+   "publisher": "Municipality of Mykonos"
+  },
+  {
+   "name": "Delos",
+   "text": "An island that was sacred to the ancient Greeks as the birthplace of Apollo and Artemis. French archaeologists began digging in 1873. Ruins of a large ancient town remain, and there is a museum.",
+   "url": "https://mykonos.gr/en/home-page-visitor-version-1-3d/information-about-delos/",
+   "publisher": "Municipality of Mykonos"
+  },
+  {
+   "name": "Armenistis Lighthouse",
+   "text": "Built in 1891, four years after the steamship Volta sank nearby with many deaths. It still works and looks out toward Delos and Tinos. The original lens is in the Aegean Maritime Museum.",
+   "url": "https://mykonos.gr/en/home-page-visitor-version-1-3d/armenistis-lighthouse/",
+   "publisher": "Municipality of Mykonos"
+  },
+  {
+   "name": "Panagia Tourliani Monastery",
+   "text": "A white monastery founded in 1542, on the main square of Ano Mera. The village is in the middle of the island, about 7 km from Chora, and grew up around the monastery.",
+   "url": "https://mykonos.gr/en/home-page-visitor-version-1-3d/ano-mera/",
+   "publisher": "Municipality of Mykonos"
+  },
+  {
+   "name": "Archaeological Museum of Mykonos",
+   "text": "Built in 1900-1902 above the old port to hold finds from the island of Rhenea. Its large clay jar from the 7th century BC shows the Trojan War in relief, with the Trojan Horse in the center.",
+   "url": "https://mykonos.gr/en/home-page-visitor-version-1-3d/museums/",
+   "publisher": "Municipality of Mykonos"
+  }
+ ],
+ "oahu": [
+  {
+   "name": "Diamond Head",
+   "text": "A volcanic crater at the edge of Waikiki, formed about 300,000 years ago. The summit trail, built in 1908, runs 1.3 km and climbs 171 m, with steep stairs and a lighted tunnel near the top.",
+   "url": "https://dlnr.hawaii.gov/dsp/parks/oahu/diamond-head-state-monument/",
+   "publisher": "Hawaii Division of State Parks"
+  },
+  {
+   "name": "USS Arizona Memorial",
+   "text": "A 56 m structure over the middle of the battleship sunk at Pearl Harbor on December 7, 1941. It was dedicated in 1962. A marble wall in the shrine room lists the names of those killed on the ship.",
+   "url": "https://www.nps.gov/places/uss-arizona-memorial.htm",
+   "publisher": "National Park Service"
+  },
+  {
+   "name": "ʻIolani Palace",
+   "text": "The official home of Hawaii’s monarchs, completed in 1882. Queen Liliʻuokalani was imprisoned here after the kingdom was overthrown. It then served as the capitol for almost 80 years.",
+   "url": "https://www.iolanipalace.org/history/",
+   "publisher": "ʻIolani Palace"
+  },
+  {
+   "name": "Hanauma Bay",
+   "text": "A bay formed by two craters whose seaward rims were worn away by waves. It has a beach, a shallow reef just offshore, and protected marine life since 1967. It is about 15 minutes from Waikiki.",
+   "url": "https://dlnr.hawaii.gov/dar/marine-managed-areas/hawaii-marine-life-conservation-districts/oahu-hanauma-bay/",
+   "publisher": "Hawaii Division of Aquatic Resources"
+  },
+  {
+   "name": "Nuʻuanu Pali Lookout",
+   "text": "A viewpoint at the edge of cliffs in the Koʻolau Range, about 366 m above sea level. It looks over the windward side of Oahu, and the wind is often strong enough to lean on.",
+   "url": "https://dlnr.hawaii.gov/dsp/parks/oahu/nuuanu-pali-state-wayside/",
+   "publisher": "Hawaii Division of State Parks"
+  },
+  {
+   "name": "Makapuʻu Point Lighthouse Trail",
+   "text": "A trail of 3.2 km round trip on the southeast tip of Oahu, with a climb of about 150 m. It ends with a view of a red-roofed lighthouse from 1909, which is closed to visitors. Humpback whales pass from November to May.",
+   "url": "https://dlnr.hawaii.gov/dsp/hiking/oahu/makapuu-point-lighthouse-trail/",
+   "publisher": "Hawaii Division of State Parks"
+  }
+ ],
+ "maui": [
+  {
+   "name": "Haleakalā",
+   "text": "A shield volcano with a summit at 3,055 m. Near the top is a valley up to 914 m deep and about 4 km wide, often called the crater, with 14 cinder cones in different colors.",
+   "url": "https://www.nps.gov/hale/learn/nature/geology-guide.htm",
+   "publisher": "National Park Service"
+  },
+  {
+   "name": "ʻĪao Valley",
+   "text": "The ʻĪao Needle, a ridge shaped by erosion, rises 366 m from the valley floor. A paved walk of about 1 km leads to the viewpoint. Kamehameha I defeated the Maui army here in 1790.",
+   "url": "https://dlnr.hawaii.gov/dsp/parks/maui/iao-valley-state-monument/",
+   "publisher": "Hawaii Division of State Parks"
+  },
+  {
+   "name": "Waiʻānapanapa State Park",
+   "text": "A park on the volcanic coast near the end of the Hāna Highway, with a small black sand beach. It also has a natural stone arch, sea stacks, blowholes and an old coastal trail that leads to Hāna.",
+   "url": "https://dlnr.hawaii.gov/dsp/parks/maui/waianapanapa-state-park/",
+   "publisher": "Hawaii Division of State Parks"
+  },
+  {
+   "name": "Molokini",
+   "text": "A crescent-shaped islet about 5 km off southwest Maui, the rim of an extinct volcanic crater. It can be reached only by boat, and landing is not allowed. The cove inside is the sunken floor of the crater.",
+   "url": "https://dlnr.hawaii.gov/dar/marine-managed-areas/hawaii-marine-life-conservation-districts/maui-molokini-shoal/",
+   "publisher": "Hawaii Division of Aquatic Resources"
+  },
+  {
+   "name": "Mākena State Park",
+   "text": "A beach park of about 67 hectares with a large white sand beach known as Big Beach. A cinder cone, Puʻu Ōlaʻi, rises beside it. The waves that break on the shore can be very dangerous.",
+   "url": "https://dlnr.hawaii.gov/dsp/parks/maui/makena-state-park/",
+   "publisher": "Hawaii Division of State Parks"
+  },
+  {
+   "name": "Kīpahulu",
+   "text": "The coastal part of Haleakalā National Park, 19 km past the town of Hāna. Trails lead to views of the ʻOheʻo pools and of streams on the Pīpīwai Trail. Waimoku Falls drops 122 m.",
+   "url": "https://www.nps.gov/hale/planyourvisit/kipahulu.htm",
+   "publisher": "National Park Service"
+  }
+ ],
+ "marrakech": [
+  {
+   "name": "Koutoubia Mosque",
+   "text": "The stone minaret is 77 m high, with a ramp inside leading to the top and bands of white and green tiles on its upper part. The first mosque opened in 1157, and the second was built a year later with the minaret.",
+   "url": "https://visitmarrakech.com/en/places/koutoubia-mosque",
+   "publisher": "Visit Marrakech"
+  },
+  {
+   "name": "Majorelle Garden",
+   "text": "French painter Jacques Majorelle created this garden in 1931 around his Art Deco studio and colored it a deep blue. It holds plants from five continents, and the studio is now a Berber museum with over 600 objects.",
+   "url": "https://visitmarrakech.com/en/places/jardin-majorelle",
+   "publisher": "Visit Marrakech"
+  },
+  {
+   "name": "Bahia Palace",
+   "text": "Craftsmen worked for fourteen years on this maze-like palace, ordered by the Grand Vizier Ba Ahmed. The tiles came from Tétouan, the marble from Meknès and the cedar for the painted ceilings from the Middle Atlas.",
+   "url": "https://visitmarrakech.com/en/places/palais-bahia",
+   "publisher": "Visit Marrakech"
+  },
+  {
+   "name": "Ben Youssef Madrasa",
+   "text": "This 16th-century Quranic school in the medina covers 1,680 square meters. Its 130 student rooms are spread over two floors around a courtyard, which opens onto the prayer hall.",
+   "url": "https://visitmarrakech.com/en/places/medersa-ben-youssef",
+   "publisher": "Visit Marrakech"
+  },
+  {
+   "name": "Saadian Tombs",
+   "text": "The Saadian royal family began burying its dead here in 1557. The Hall of the Twelve Columns holds the tomb of Sultan Ahmed El Mansour, and a separate area is set aside for children’s graves.",
+   "url": "https://visitmarrakech.com/en/places/saadian-tombs",
+   "publisher": "Visit Marrakech"
+  },
+  {
+   "name": "El Badi Palace",
+   "text": "Sultan Ahmed El Mansour had this palace built in the late 16th century, with more than 300 decorated rooms. It stands in the Kasbah district beside the Royal Palace, and its central square hosts shows.",
+   "url": "https://visitmarrakech.com/en/places/el-badi-palace",
+   "publisher": "Visit Marrakech"
+  }
+ ],
+ "cairo": [
+  {
+   "name": "Great Pyramid of Giza",
+   "text": "The tomb of King Khufu first stood 146.5 m high and was the tallest structure in the world for 3,800 years. Inside, the Grand Gallery climbs to the King’s Chamber, where his sarcophagus remains.",
+   "url": "https://egymonuments.gov.eg/en/monuments/the-great-pyramid",
+   "publisher": "Egypt Ministry of Tourism and Antiquities"
+  },
+  {
+   "name": "Great Sphinx",
+   "text": "Carved straight from the bedrock during the 4th Dynasty, it has a lion’s body and the head of a king, probably Khafre. A stone slab set up by Thutmose IV stands between its front paws.",
+   "url": "https://egymonuments.gov.eg/en/monuments/the-great-sphinx",
+   "publisher": "Egypt Ministry of Tourism and Antiquities"
+  },
+  {
+   "name": "Egyptian Museum",
+   "text": "Opened in 1902 in downtown Cairo, it is the oldest archaeological museum in the Middle East. The displays include the Narmer Palette, the treasures of Tanis and statues of the kings who built the Giza pyramids.",
+   "url": "https://egymonuments.gov.eg/en/museums/egyptian-museum",
+   "publisher": "Egypt Ministry of Tourism and Antiquities"
+  },
+  {
+   "name": "Muhammad Ali Mosque",
+   "text": "Built in 1848 inside the Citadel of Saladin, it is also called the Alabaster Mosque for the panels on its walls. Its twin minarets reach 84 m, and a clock tower given by Louis Philippe of France stands in the court.",
+   "url": "https://egymonuments.gov.eg/en/monuments/muhammad-ali-mosque",
+   "publisher": "Egypt Ministry of Tourism and Antiquities"
+  },
+  {
+   "name": "Khan el-Khalili",
+   "text": "This market has been trading for more than 600 years and was one of 38 in Cairo in Mamluk times. It lies in the Al Hussein area, next to Al Hussein Mosque.",
+   "url": "https://www.cairo.gov.eg/en/tourism/tourism-destinations/cultural/khan-al-khalili/",
+   "publisher": "Cairo Governorate"
+  },
+  {
+   "name": "Hanging Church",
+   "text": "The church takes its name from its position above the ruins of a Roman fort in Old Cairo. The ceiling was made to look like Noah’s Ark, and the marble pulpit on ten columns dates from the 11th century.",
+   "url": "https://egymonuments.gov.eg/en/monuments/the-hanging-church",
+   "publisher": "Egypt Ministry of Tourism and Antiquities"
+  }
+ ],
+ "dublin": [
+  {
+   "name": "Trinity College Long Room",
+   "text": "The main hall of the Old Library is nearly 65 m long and was built between 1712 and 1732. The barrel-vaulted ceiling was added in 1860. Marble busts line the room, and an old Irish harp is on display.",
+   "url": "https://www.tcd.ie/library/old-library/long-room/",
+   "publisher": "The Library of Trinity College Dublin"
+  },
+  {
+   "name": "Dublin Castle",
+   "text": "The seat of English, then British, rule in Ireland from 1204 to 1922. A fire in 1684 damaged much of the medieval fortress, and a Georgian palace replaced it. Some medieval and Viking remains can be visited.",
+   "url": "https://www.dublincastle.ie/history/",
+   "publisher": "Dublin Castle"
+  },
+  {
+   "name": "Kilmainham Gaol",
+   "text": "This prison opened in 1796 and closed in 1924. Leaders of the Irish rebellions from 1798 to 1916 were held here, and some were executed. It is now a museum, visited on a guided tour.",
+   "url": "https://heritageireland.ie/places-to-visit/kilmainham-gaol/",
+   "publisher": "Heritage Ireland"
+  },
+  {
+   "name": "St. Patrick’s Cathedral",
+   "text": "Founded in 1191, this is the largest cathedral in Ireland. Jonathan Swift, who wrote Gulliver’s Travels, was dean here in the 1700s and is buried inside. The choir dates from 1432.",
+   "url": "https://www.visitdublin.com/st-patrick-s-cathedral",
+   "publisher": "Visit Dublin"
+  },
+  {
+   "name": "Ha’penny Bridge",
+   "text": "A cast-iron footbridge over the River Liffey, put up in 1816 as the Wellington Bridge. Its nickname comes from the halfpenny toll that people paid to cross until 1919.",
+   "url": "https://www.visitdublin.com/ha-penny-bridge",
+   "publisher": "Visit Dublin"
+  },
+  {
+   "name": "Phoenix Park",
+   "text": "An enclosed park of more than 700 hectares, laid out in the 1660s for royal deer hunting and open to the public since 1747. Fallow deer still live here. Dublin Zoo and the president’s home are inside.",
+   "url": "https://heritageireland.ie/places-to-visit/phoenix-park/",
+   "publisher": "Heritage Ireland"
+  }
+ ],
+ "edinburgh": [
+  {
+   "name": "Edinburgh Castle",
+   "text": "A fortress on a rock above the city. St. Margaret’s Chapel is the oldest building in Edinburgh, and the Great Hall was completed in 1511. Mary, Queen of Scots gave birth to James VI in its Royal Palace in 1566.",
+   "url": "https://www.edinburghcastle.scot/the-castle/history",
+   "publisher": "Edinburgh Castle"
+  },
+  {
+   "name": "Palace of Holyroodhouse",
+   "text": "The monarch’s official residence in Scotland, at the end of the Royal Mile. It was founded as a monastery in 1128. Mary, Queen of Scots lived here, and her secretary David Rizzio was murdered in her rooms.",
+   "url": "https://www.royal.uk/royal-residences-the-palace-of-holyroodhouse",
+   "publisher": "The Royal Family"
+  },
+  {
+   "name": "Arthur’s Seat",
+   "text": "The highest point of Holyrood Park, 251 m above sea level. The hill is an ancient volcano that erupted 350 million years ago. The top looks out over the whole city.",
+   "url": "https://edinburgh.org/blog/edinburghs-mythical-dragons/",
+   "publisher": "Forever Edinburgh"
+  },
+  {
+   "name": "Scott Monument",
+   "text": "A tower in memory of the writer Sir Walter Scott, begun in 1840 to a design by George Meikle Kemp. It stands by Princes Street Gardens. A marble statue of Scott with his dog Maida is at the foot.",
+   "url": "https://edinburgh.org/point-of-interest/scott-monument/",
+   "publisher": "Forever Edinburgh"
+  },
+  {
+   "name": "Nelson Monument",
+   "text": "A tower on Calton Hill shaped like an upturned telescope, built between 1807 and 1815 to mark Nelson’s victory at Trafalgar. A time ball, added in 1853, drops as the castle fires its one o’clock gun.",
+   "url": "https://www.edinburghmuseums.org.uk/venue/nelson-monument",
+   "publisher": "Culture Edinburgh"
+  },
+  {
+   "name": "Royal Botanic Garden",
+   "text": "A garden of more than 28 hectares, 1.6 km north of the city center. It has a rock garden, a pond, woodland, a Chinese hillside and a rhododendron collection, along with Palm Houses.",
+   "url": "https://www.rbge.org.uk/visit/royal-botanic-garden-edinburgh/",
+   "publisher": "Royal Botanic Garden Edinburgh"
+  }
+ ],
+ "rio-de-janeiro": [
+  {
+   "name": "Christ the Redeemer",
+   "text": "The statue opened in 1931. It is 30 m tall, or 38 m with its base, and stands on Corcovado at 710 m above the sea. A train climbs through the forest in about 20 minutes.",
+   "url": "https://www.riotur.rio/o-que-fazer/cristoredentor",
+   "publisher": "Riotur"
+  },
+  {
+   "name": "Sugarloaf",
+   "text": "Two cable cars go up, the first to Urca hill and the second to the top, at 396 m. The line opened in 1912 and was the first in Brazil.",
+   "url": "https://www.riotur.rio/en/things-to-do/sugarloaf",
+   "publisher": "Riotur"
+  },
+  {
+   "name": "Selarón Steps",
+   "text": "The Chilean artist Jorge Selarón began to cover this public stairway with tiles in 1990. It links Lapa to Santa Teresa.",
+   "url": "https://www.riotur.rio/en/things-to-do/escadaria-selaron-lapa-steps",
+   "publisher": "Riotur"
+  },
+  {
+   "name": "Lapa Arches",
+   "text": "A stone aqueduct from the colonial period, with 42 double arches. The steps are five minutes away on foot.",
+   "url": "https://www.riotur.rio/o-que-fazer/arcosdalapa",
+   "publisher": "Riotur"
+  },
+  {
+   "name": "Botanical Garden",
+   "text": "Created in 1808. It has greenhouses for orchids, bromeliads and ferns, and a Japanese garden from 1935.",
+   "url": "https://www.riotur.rio/en/things-to-do/jardim-botanico",
+   "publisher": "Riotur"
+  },
+  {
+   "name": "Maracanã",
+   "text": "The stadium opened on June 16, 1950 and had games in the World Cups of 1950 and 2014. It holds 78,838 people.",
+   "url": "https://www.riotur.rio/o-que-fazer/maracana",
+   "publisher": "Riotur"
+  }
+ ],
+ "buenos-aires": [
+  {
+   "name": "Obelisco",
+   "text": "The 67.5 m monument stands where Avenida Corrientes meets Avenida 9 de Julio. Designed by Alberto Prebisch, it went up in 1936 to mark 400 years since the city was first founded.",
+   "url": "https://turismo.buenosaires.gob.ar/en/atractivo/obelisco-obelisk",
+   "publisher": "Buenos Aires City Tourism"
+  },
+  {
+   "name": "Teatro Colón",
+   "text": "The opera house took 20 years to build and opened in 1908. Stravinsky, Callas, Pavarotti and Nureyev all performed here. It reopened in 2010 after a restoration, and set and costume workshops share the building.",
+   "url": "https://turismo.buenosaires.gob.ar/en/otros-establecimientos/teatro-col%C3%B3n",
+   "publisher": "Buenos Aires City Tourism"
+  },
+  {
+   "name": "Casa Rosada",
+   "text": "The pink seat of the national government faces Plaza de Mayo, on the site of a Spanish fort from 1580. Juan and Eva Perón spoke to crowds from its balconies. The central archway was finished in 1890.",
+   "url": "https://turismo.buenosaires.gob.ar/en/otros-establecimientos/casa-rosada",
+   "publisher": "Buenos Aires City Tourism"
+  },
+  {
+   "name": "Recoleta Cemetery",
+   "text": "The city’s first public cemetery opened in 1822 on the former orchard of the church next door. Walkways run between marble mausoleums, and over 90 tombs are national monuments. Eva Perón is buried here.",
+   "url": "https://turismo.buenosaires.gob.ar/en/otros-establecimientos/recoleta-cemetery",
+   "publisher": "Buenos Aires City Tourism"
+  },
+  {
+   "name": "Caminito",
+   "text": "This street museum in La Boca is lined with painted houses of wood and sheet metal, of the kind Genoese immigrants built. It follows an old stream bed and rail line, and artist Benito Quinquela Martín revived it in the 1950s.",
+   "url": "https://turismo.buenosaires.gob.ar/en/otros-establecimientos/caminito",
+   "publisher": "Buenos Aires City Tourism"
+  },
+  {
+   "name": "Puente de la Mujer",
+   "text": "Santiago Calatrava designed this footbridge in Puerto Madero, his first work in Latin America. Its white mast and curved deck stand for a couple dancing tango, and it swings open to let sailing ships pass.",
+   "url": "https://turismo.buenosaires.gob.ar/en/otros-establecimientos/puente-de-la-mujer",
+   "publisher": "Buenos Aires City Tourism"
+  }
+ ]
+}

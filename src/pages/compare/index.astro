@@ -1,0 +1,106 @@
+---
+import Base from '../../layouts/Base.astro';
+import Share from '../../components/Share.astro';
+import PairCard from '../../components/PairCard.astro';
+import PickPlace from '../../components/PickPlace.astro';
+import Units from '../../components/Units.astro';
+import { places, GROUPS, pairs, byId, slug } from '../../lib/data.ts';
+import { counts, FILTERS, SORTS } from '../../lib/find.ts';
+import { name, namesHtml, notes, photoHtml, tableHtml } from '../../lib/specs.ts';
+// The two places shown before any choice are already in the page, so nothing moves when the script starts.
+const two = [byId(pairs[0].a), byId(pairs[0].b)], both = pairs.find((p) => two.every((c) => [p.a, p.b].includes(c.id)))!;
+---
+<Base title="Compare Travel Destinations: Up to 4 Side by Side" description="Choose up to four places and compare hotel and meal allowances, weather, rain, airports, World Heritage sites, time zones and plugs in one table." crumbs={[['Compare', '/compare/']]}>
+  <div class="wrap"><h1 style="margin-top:1rem">Compare up to four places</h1>
+  <form class="slots" id="tool" data-pairs={JSON.stringify(pairs.map(slug))}>{[0, 1, 2, 3].map((i) => <div class={`slot${two[i] ? '' : ' empty'}`}><button type="button" class="x" aria-label={`Remove place ${i + 1}`}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="face">{two[i] ? <Fragment set:html={photoHtml(two[i], true)} /> : <div class="plus"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div>}</div><label for={`s${i}`}>Place {i + 1}</label><select id={`s${i}`} data-pick><option value="">Add a place</option>{GROUPS.map((m) => <optgroup label={m}>{places.filter((c) => c.region === m).map((c) => <option value={c.id} selected={c.id === two[i]?.id}>{name(c)}</option>)}</optgroup>)}</select></div>)}</form>
+  <PickPlace />
+  <section class="finder" id="finder" aria-labelledby="finder-h"><h2 id="finder-h">Find places to compare</h2>
+  <form>{FILTERS.map((f, i) => { const n = counts(places, {}, f); return <div class={i > 2 ? 'extra' : undefined}><label for={`f-${f.key}`}>{f.label}</label><select id={`f-${f.key}`} name={f.key}><option value="">{f.any}</option>{f.options.map(([v, l], j) => <option value={v} data-label={l} disabled={!n[j]}>{l} ({n[j]})</option>)}</select></div>; })}<button type="button" class="more-f" aria-expanded="false">More filters</button></form>
+  <div class="found" hidden><div class="tools"><p role="status"></p><div><label for="f-sort">Sort by</label><select id="f-sort">{SORTS.map(([v, l]) => <option value={v}>{l}</option>)}</select><button type="button" class="clear">Clear filters</button></div></div><ul></ul><p class="credit">Hotel amounts are the most the US government pays its travelers for a night.</p></div></section>
+  <p id="full"><a href={`/compare/${slug(both)}/`}>Read the full {name(byId(both.a))} vs {name(byId(both.b))} comparison</a></p>
+  <div id="send"><Share title="Compare places side by side" /></div>
+  <div class="cmpbox" id="result"><div class="tools"><Units /><label><input type="checkbox" role="switch" class="only"> Hide similarities</label><span class="legend">Highest number</span></div><div class="names" aria-hidden="true" set:html={namesHtml(two)} /><div class="scroll" tabindex="0" role="region" aria-label="Table of facts" set:html={tableHtml(two)} /><ul class="notes">{notes(two).map((n) => <li>{n}</li>)}</ul></div>
+  <script is:inline>
+  // With places in the address, the places take their final size before the page is drawn. The table comes right after them, and the filters go below it.
+  {
+    const q = new URLSearchParams(location.search), get = (i) => document.getElementById(i), slots = [...document.querySelectorAll('.slot')], ok = new Set([...slots[0].querySelectorAll('option')].map((o) => o.value).filter(Boolean));
+    const ids = [...new Set((q.get('places')?.split(',') ?? [q.get('a'), q.get('b')]).filter((x) => ok.has(x)))].slice(0, 4);
+    if (ids.length) {
+      document.documentElement.classList.add('wait');
+      slots.forEach((s, i) => s.classList.toggle('empty', i >= ids.length));
+      const written = JSON.parse(get('tool').dataset.pairs);
+      get('full').hidden = ids.length > 2 || (ids.length === 2 && !written.includes(ids.join('-vs-')) && !written.includes(`${ids[1]}-vs-${ids[0]}`));
+      if (ids.length > 1) get('result').after(get('finder'));
+    }
+  }
+  </script>
+  <noscript><style>#finder{display:none}</style><p>This tool needs JavaScript. The comparisons below work without it.</p></noscript>
+  <div id="ready"><h2>Popular comparisons</h2><p>Two places side by side, with the differences that the numbers show.</p>{GROUPS.map((g) => { const l = pairs.filter((p) => byId(p.a).region === g); return l.length > 0 && <section class="block"><h3>{g}</h3><div class="grid few">{l.map((p) => <PairCard p={p} />)}</div>{l.length > 2 && <button type="button" class={`more${l.length > 3 ? '' : ' small'}`}>Show all {l.length}<span class="sr"> comparisons in {g}</span></button>}</section>; })}</div>
+  </div>
+<script>
+// Not lib/data.ts: it would bring the text of every comparison to the phone.
+import { landHtml } from '../../lib/flags.ts';
+import raw from '../../data/places.json';
+import { follow } from '../../lib/table.ts';
+import { aim } from '../../lib/share.ts';
+import '../../lib/units.ts';
+import { counts, FILTERS, matches, SORTS, type Chosen } from '../../lib/find.ts';
+import { esc, hotel, html, name, namesHtml, notes, photoHtml, rowOf, tableHtml, type Place } from '../../lib/specs.ts';
+const places = raw as unknown as Place[], written = JSON.parse(document.getElementById('tool')!.dataset.pairs!) as string[];
+const slots = [...document.querySelectorAll<HTMLElement>('.slot')], sel = slots.map((s) => s.querySelector('select')!), plus = slots[3].querySelector('.face')!.innerHTML;
+const box = document.getElementById('result')!, full = document.getElementById('full')!;
+const q = new URLSearchParams(location.search);
+const start = [...new Set((q.get('places')?.split(',') ?? [q.get('a'), q.get('b')]).filter((x) => places.some((c) => c.id === x)))].slice(0, 4) as string[];
+let sample = !start.length; // the two places shown before the visitor chooses any
+(start.length ? start : (written[0]?.split('-vs-') ?? places.slice(0, 2).map((c) => c.id))).forEach((id, i) => (sel[i].value = id));
+// The filters. The places found stay in one row, and each one goes into the first free place.
+const finder = document.getElementById('finder')!, picks = finder.querySelector('form')!, found = finder.querySelector<HTMLElement>('.found')!, row = found.querySelector('ul')!, status = found.querySelector<HTMLElement>('[role=status]')!, sort = found.querySelector<HTMLSelectElement>('#f-sort')!, moreF = finder.querySelector<HTMLButtonElement>('.more-f')!;
+function mark(list: Place[]) {
+  row.querySelectorAll<HTMLButtonElement>('.add').forEach((b) => { const on = !sample && list.some((c) => c.id === b.dataset.id); b.setAttribute('aria-pressed', String(on)); b.disabled = !on && !sample && list.length > 3; b.querySelector('span')!.textContent = on ? 'Added' : b.disabled ? '4 places chosen' : 'Add'; });
+}
+function search() {
+  const chosen = Object.fromEntries(new FormData(picks)) as Chosen, used = FILTERS.filter((f) => chosen[f.key]);
+  FILTERS.forEach((f) => { const n = counts(places, chosen, f), s = picks.querySelector<HTMLSelectElement>(`[name=${f.key}]`)!; [...s.options].slice(1).forEach((o, i) => { o.textContent = `${o.dataset.label} (${n[i]})`; o.disabled = !n[i] && !o.selected; }); });
+  const extra = used.filter((f) => FILTERS.indexOf(f) > 2).length; moreF.textContent = finder.classList.contains('all') ? 'Fewer filters' : extra ? `More filters (${extra})` : 'More filters';
+  found.hidden = !used.length; if (!used.length) { row.replaceChildren(); return; }
+  const list = matches(places, chosen).sort(SORTS.find(([k]) => k === sort.value)![2]);
+  status.textContent = `${list.length} ${list.length === 1 ? 'place matches' : 'places match'}`;
+  row.innerHTML = list.map((c) => `<li class="card">${photoHtml(c)}<h3><a href="/places/${c.id}/">${esc(name(c))}</a></h3><b>${hotel(c) ?? 'No hotel rate'}</b><small>${landHtml(c.country)}<br>Warmest month ${html(rowOf('hot'), c)}, coldest ${html(rowOf('cold'), c)}</small><button type="button" class="add" data-id="${c.id}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/><path d="m5 12.500 4.500 4.500L19 7.500"/></svg><span></span><i class="sr"> ${esc(name(c))}</i></button></li>`).join('');
+  row.scrollLeft = 0; mark(places.filter((c) => sel.some((s) => s.value === c.id)));
+}
+picks.addEventListener('submit', (e) => e.preventDefault());
+picks.addEventListener('change', search); sort.addEventListener('change', search);
+moreF.addEventListener('click', () => { moreF.setAttribute('aria-expanded', String(finder.classList.toggle('all'))); search(); });
+found.querySelector('.clear')!.addEventListener('click', () => { picks.reset(); search(); picks.querySelector('select')!.focus(); });
+row.addEventListener('click', (e) => {
+  const b = (e.target as Element).closest<HTMLButtonElement>('.add'); if (!b) return;
+  const id = b.dataset.id!, on = b.getAttribute('aria-pressed') === 'true';
+  if (on) sel.find((s) => s.value === id)!.value = '';
+  else { if (sample) sel.forEach((s) => (s.value = '')); sel.find((s) => !s.value)!.value = id; }
+  sample = false; render(true);
+  const n = sel.filter((s) => s.value).length; status.textContent = `${name(places.find((c) => c.id === id)!)} ${on ? 'removed' : 'added'}. ${n} of 4 places.`;
+});
+function render(save: boolean) {
+  const list = [...new Set(sel.map((s) => s.value).filter(Boolean))].map((id) => places.find((c) => c.id === id)!) as Place[];
+  slots.forEach((s, i) => { const c = places.find((x) => x.id === sel[i].value); s.classList.toggle('empty', !c); s.querySelector('.face')!.innerHTML = c ? photoHtml(c, true) : plus; [...sel[i].options].forEach((o) => (o.disabled = !!o.value && o.value !== sel[i].value && list.some((x) => x.id === o.value))); });
+  box.hidden = !list.length;
+  box.querySelector('.scroll')!.innerHTML = list.length ? tableHtml(list) : '';
+  box.querySelector('.notes')!.innerHTML = notes(list).map((n) => `<li>${esc(n)}</li>`).join('');
+  box.querySelector('.names')!.innerHTML = list.length > 1 ? namesHtml(list) : '';
+  const share = document.querySelector<HTMLElement>('#send .share')!; share.parentElement!.hidden = list.length < 2;
+  aim(share, `https://sidebytrip.com/compare/?places=${list.map((c) => c.id).join(',')}`, list.map(name).join(' vs '));
+  const p = list.length === 2 && [list, [...list].reverse()].find(([a, b]) => written.includes(`${a.id}-vs-${b.id}`));
+  full.hidden = !p && list.length !== 1;
+  if (list.length === 1) full.textContent = 'Choose a second place to see them side by side.';
+  if (p) { const a = document.createElement('a'); a.href = `/compare/${p[0].id}-vs-${p[1].id}/`; a.textContent = `Read the full ${name(p[0])} vs ${name(p[1])} comparison`; full.replaceChildren(a); }
+  mark(list); document.dispatchEvent(new Event('picked'));
+  if (save) history.replaceState(null, '', list.length ? `?places=${list.map((c) => c.id).join(',')}` : location.pathname);
+}
+sel.forEach((s) => s.addEventListener('change', () => { sample = false; render(true); }));
+slots.forEach((s, i) => s.querySelector('.x')!.addEventListener('click', () => { sel[i].value = ''; sample = false; render(true); (document.getElementById(`s${i}-b`) ?? sel[i]).focus(); }));
+document.getElementById('tool')!.addEventListener('submit', (e) => e.preventDefault());
+document.addEventListener('change', (e) => { const t = e.target as HTMLInputElement; if (t.matches('.only')) t.closest('.cmpbox')!.classList.toggle('diff', t.checked); });
+render(false); search(); follow(box); document.documentElement.classList.remove('wait');
+document.querySelectorAll<HTMLButtonElement>('.more').forEach((b) => b.addEventListener('click', () => { const g = b.previousElementSibling!, next = [...g.children].find((x) => !x.getClientRects().length) as HTMLElement | undefined; g.classList.remove('few'); b.remove(); next?.focus({ preventScroll: true }); }));
+</script>
+</Base>

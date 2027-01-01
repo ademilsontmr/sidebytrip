@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { places, pairs } from '../lib/data.ts';
+---
+<Base title="About SideByTrip: Independent Travel Comparisons" description="SideByTrip is an independent site that puts travel destinations side by side with public data. We sell nothing and recommend nothing." page={{ '@type': 'AboutPage' }} crumbs={[['About', '/about/']]}>
+  <div class="wrap prose">
+  <h1 style="margin-top:1rem">About SideByTrip</h1>
+  <p class="lead">A plain way to see how two places differ, on the same scale.</p>
+  <p>SideByTrip covers {places.length} cities and islands and {pairs.length} written comparisons. Every table lists the same facts in the same order: what a night and a day of meals may cost, the weather of each month, the airport, the size of the place and the World Heritage sites around it.</p>
+  <p>The numbers come from public sources, such as weather services, the US government, UNESCO and the United Nations. We did not measure anything ourselves. Each page lists its sources, and when we find no source for a number, the page says so and leaves it out.</p>
+  <p>We mark the highest number in a row because it is easy to miss, not because it is good. More rain, more people or a higher allowance can suit one person and put off another, so we do not tell you where to go.</p>
+  <p>We are not a travel agency, and we sell no trips. See <a href="/methodology/">where the data comes from</a>.</p>
+  <p>Found a mistake? <a href="/contact/">Write to us</a>.</p>
+  </div>
+</Base>

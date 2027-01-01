@@ -1,0 +1,6 @@
+---
+import ArticlePage from '../../components/ArticlePage.astro';
+import { list } from '../../lib/articles.ts';
+export const getStaticPaths = async () => (await list('news')).map((a) => ({ params: { id: a.id }, props: { a } }));
+---
+<ArticlePage a={Astro.props.a} />

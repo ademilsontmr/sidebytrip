@@ -1,0 +1,54 @@
+---
+import { landHtml } from '../../lib/flags.ts';
+import Base from '../../layouts/Base.astro';
+import Share from '../../components/Share.astro';
+import Photo from '../../components/Photo.astro';
+import Reads from '../../components/Reads.astro';
+import PairCard from '../../components/PairCard.astro';
+import Table from '../../components/Table.astro';
+import Climate from '../../components/Climate.astro';
+import Units from '../../components/Units.astro';
+import Swap from '../../components/Swap.astro';
+import { byId, pairs, slug, title, unbroken } from '../../lib/data.ts';
+import { placeRef } from '../../lib/schema.ts';
+import { faq } from '../../lib/faq.ts';
+import { fill, highest, hotel, html, more, name, notes, rowOf, versus, type Place } from '../../lib/specs.ts';
+export const getStaticPaths = () => pairs.map((p) => ({ params: { pair: slug(p) }, props: { p } }));
+const { p } = Astro.props;
+const a = byId(p.a), b = byId(p.b), two = [a, b], t = title(p);
+const rest = pairs.filter((x) => x !== p), shares = (x: typeof p) => byId(x.a).country === a.country || byId(x.b).country === b.country;
+const others = [...rest.filter(shares), ...rest.filter((x) => !shares(x) && byId(x.a).region === a.region), ...rest.filter((x) => !shares(x) && byId(x.a).region !== a.region)].slice(0, 6);
+const bars = ['hotelLow', 'hotelHigh', 'meals', 'rain', 'wet', 'people', 'pax', 'airkm', 'sites'].map(rowOf).filter((r) => two.every((c) => r.get(c) != null) && two.some((c) => (r.get(c) as number) > 0) && !(r.key === 'hotelLow' && two.every((c) => c.cost!.seasons.length === 1))).map((r) => { const v = two.map((c) => r.get(c) as number), w = highest(r, two); return { label: r.key === 'hotelHigh' && two.every((c) => c.cost!.seasons.length === 1) ? 'Hotel allowance a night' : r.label, items: two.map((c, i) => ({ n: name(c), t: html(r, c)!, w: w.includes(i), pct: (v[i] / Math.max(...v)) * 100 })) }; });
+const sets = [more(a, b).slice(0, 5), more(b, a).slice(0, 5)], summary = versus(a, b), asks = faq(a, b);
+const head = [`${t}: Costs, Weather, Airports and Sights`, `${t}: Costs, Weather and Sights`, `${t}: Costs and Weather`, t].find((x) => x.length <= 60)!;
+const faqSchema = { '@type': 'FAQPage', '@id': `https://sidebytrip.com/compare/${slug(p)}/#faq`, mainEntity: asks.map(([q, x]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: x } })) };
+/** One line for each kind of source, with a link for each place, and one link when both use the same. */
+const src = (f: (c: Place) => { src: string | null; url: string | null } | null | undefined) => two.map((c) => ({ c, s: f(c) })).filter((x) => x.s?.url).filter((x, i, l) => l.findIndex((y) => y.s!.url === x.s!.url) === i).map((x) => ({ url: x.s!.url!, name: x.s!.src! }));
+const sources: [string, { url: string; name: string }[]][] = ([['Weather', src((c) => c.climate)], ['Hotel and meal allowances', src((c) => c.cost)], ['Airports', src((c) => c.airport)], ['People', src((c) => c.people)], ['World Heritage', [{ url: 'https://data.unesco.org/explore/dataset/whc001/', name: 'UNESCO World Heritage List' }]]] as [string, { url: string; name: string }[]][]).filter(([, l]) => l.length);
+---
+<Base title={head} description={summary} image={a.photo} share={slug(p)} schema={[faqSchema]} page={{ about: two.map(placeRef) }} crumbs={[['Compare', '/compare/'], [t, `/compare/${slug(p)}/`]]}>
+  <div class="wrap">
+  <h1 style="margin-top:1rem" set:html={unbroken(t)} /><p class="lead">{summary}</p>
+  <Share title={t} />
+  <div class="board"><div class="versus">{two.map((c) => <div class="card"><Photo place={c} eager /><h2><a href={`/places/${c.id}/`}>{name(c)}</a></h2><small set:html={landHtml(c.country)} /><p class="price">{hotel(c) ?? 'No hotel rate'}</p><small>{c.cost ? 'US government hotel allowance a night' : 'The US government lists none for it'}</small><Swap place={c} keep={[c === a ? b : a]} first={a.id} label={`Change ${name(c)} for another place`} /></div>)}<span class="vs" aria-hidden="true">VS</span></div><div class="third"><span aria-hidden="true">+</span><Swap keep={two} label="Add a third place to this comparison" /></div></div>
+  <nav class="chips" aria-label="On this page"><a class="chip" href="#differences">Differences</a><a class="chip" href="#months">Weather</a><a class="chip" href="#numbers">Key numbers</a><a class="chip" href="#facts">All facts</a><a class="chip" href="#faq">Questions</a></nav>
+  <section class="block" id="differences"><div class="sec-h"><h2>What sets them apart</h2><Units /></div><div class="picks plus">{two.map((c, i) => <div class="card"><h3>Higher in {name(c)}</h3>{sets[i].length ? <ul>{sets[i].map((m) => <li><span set:html={`${m.r.short ?? m.r.label}: ${m.a}, against ${m.b}`} /></li>)}</ul> : <p>No number with a gap large enough to list.</p>}</div>)}</div></section>
+  <div class="tales">{p.text.map(([h, x]) => <section class="block"><h2>{h}</h2>{x.split('\n\n').map((y) => <p set:html={fill(y, byId)} />)}</section>)}</div>
+  <section class="block" id="months"><h2>Weather by month</h2><Climate places={two} /></section>
+  <section class="block" id="numbers"><h2>Key numbers</h2><div class="bars">{bars.map((r) => <div><h3>{r.label}</h3>{r.items.map((i) => <div class={`bar${i.w ? ' w' : ''}`}><span>{i.n}</span><span><i style={`width:${i.pct}%`}></i></span><b set:html={i.t} /></div>)}</div>)}</div></section>
+  {two.some((c) => c.heritage.length) && <section class="block" id="heritage"><h2>World Heritage sites</h2><div class="picks">{two.map((c) => <div class="card"><h3>{name(c)}</h3>{c.heritage.length ? <ul class="sites">{c.heritage.map((x) => <li><a href={`https://whc.unesco.org/en/list/${x.id}/`} rel="noopener">{x.name}</a> <small>listed in {x.year}</small></li>)}</ul> : <p>None within 25 km (15 miles) of the center.</p>}</div>)}</div></section>}
+  <section class="block" id="facts"><h2>All facts</h2><Table places={two} /><ul class="notes">{notes(two).map((n) => <li>{n}</li>)}</ul><p style="margin-top:1.25rem"><a class="btn blue" href={`/compare/?places=${a.id},${b.id}`} rel="nofollow">Add another place</a></p></section>
+  <section class="block" id="faq"><h2>{t}: common questions</h2><div class="faq">{asks.map(([q, x], i) => <details open={i === 0}><summary>{q}</summary><p>{x}</p></details>)}</div></section>
+  <section class="block"><h2>More comparisons</h2><div class="grid rail">{others.map((x) => <PairCard p={x} />)}</div></section>
+  <section class="block"><h2>Sources</h2><ul class="src">{sources.map(([k, l]) => <li>{k}: {l.map((s, i) => <>{i > 0 && ', '}<a href={s.url} rel="noopener">{s.name}</a></>)}</li>)}</ul><p class="credit">Dates, methods and the rest of the sources are in <a href="/methodology/">Where the data comes from</a>.</p></section>
+  </div>
+  <Reads places={two} />
+<script>
+// Marks the part of the page being read.
+const links = [...document.querySelectorAll<HTMLAnchorElement>('.chips a')], parts = links.map((a) => document.querySelector<HTMLElement>(a.hash)!);
+const mark = () => { const at = parts.findLastIndex((x) => x.getBoundingClientRect().top < 180); links.forEach((a, i) => { if (i === at) { if (!a.hasAttribute('aria-current')) { a.setAttribute('aria-current', 'true'); const n = a.parentElement!; n.scrollTo({ left: a.offsetLeft - 16 }); } } else a.removeAttribute('aria-current'); }); };
+addEventListener('scroll', mark, { passive: true }); mark();
+// The address stays clean: a shortcut moves the page and leaves no # behind.
+links.forEach((a, i) => a.addEventListener('click', (e) => { e.preventDefault(); parts[i].scrollIntoView(); }));
+</script>
+</Base>

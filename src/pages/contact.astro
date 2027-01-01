@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import SiteNav from '../components/SiteNav.astro';
+import Share from '../components/Share.astro';
+const mail = 'smartxdigitalx@gmail.com';
+const cards = [
+  ['Correction', 'Report a mistake', 'A wrong number or drawing, or a broken page.'],
+  ['Suggestion', 'Suggest something', 'A place, a comparison or a feature you miss here.'],
+  ['Rights', 'Rights and trademarks', 'You own something shown here and want it changed.'],
+  ['Privacy', 'Privacy request', 'See, correct or delete what you sent us.'],
+];
+---
+<Base title="Contact SideByTrip: Corrections and Questions" description="Contact SideByTrip to report an error, suggest a place or ask about the site. We are independent and cannot book trips or give visa advice." page={{ '@type': 'ContactPage' }} crumbs={[['Contact', '/contact/']]}>
+  <div class="wrap">
+  <h1 style="margin-top:1rem">Contact us</h1>
+  <p class="lead">We read everything. Corrections go to the front of the line.</p>
+  <Share title="Contact SideByTrip" />
+  <div class="aside-grid"><div class="prose">
+  <div class="mail"><span>Write to us at</span><a href={`mailto:${mail}?subject=SideByTrip`}>{mail}</a><button class="btn blue" id="cp" type="button" data-e={mail}>Copy address</button></div>
+  <h2>What is it about?</h2>
+  <p>Each card opens an email with the subject filled in, which helps us sort the inbox.</p>
+  <ul class="topics">{cards.map(([s, h, p]) => <li><a class="card" href={`mailto:${mail}?subject=${encodeURIComponent(`SideByTrip: ${s}`)}`}><b>{h}</b><span>{p}</span></a></li>)}</ul>
+  <h2>Reporting a mistake</h2>
+  <p>Three things make it much faster to fix:</p>
+  <ol><li>The address of the page</li><li>What is wrong, and what it should say</li><li>A link to a source, if you have one</li></ol>
+  <p>Each place page links to the sources it uses. If the number there differs from ours, tell us which one.</p>
+  <h2>Rights holders</h2>
+  <p>If you own a right and believe something here should be changed, such as a picture, tell us which item, on which page, and what right you hold. We answer these before anything else except errors.</p>
+  <h2>What we cannot do</h2>
+  <p>We are not a travel agency, an airline or a government office. We cannot book or cancel a trip, and we cannot answer questions about visas or safety. For those, use the airline, the hotel or the embassy.</p>
+  <p>Please do not send passwords, payment details or documents. We never need them. What happens to your message is explained in the <a href="/privacy/">privacy policy</a>.</p>
+  </div>
+  <SiteNav /></div>
+  </div>
+<script>
+const b = document.querySelector<HTMLButtonElement>('#cp')!;
+b.addEventListener('click', async () => { try { await navigator.clipboard.writeText(b.dataset.e!); b.textContent = 'Address copied'; } catch { b.textContent = 'Could not copy'; } setTimeout(() => (b.textContent = 'Copy address'), 2500); });
+</script>
+</Base>

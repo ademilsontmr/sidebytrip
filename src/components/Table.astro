@@ -1,0 +1,12 @@
+---
+import Units from './Units.astro';
+import { namesHtml, tableHtml, type Place } from '../lib/specs.ts';
+const { places } = Astro.props as { places: Place[] };
+const many = places.length > 1;
+---
+<div class="cmpbox"><div class="tools"><Units />{many && <label><input type="checkbox" role="switch" class="only"> Hide similarities</label>}{many && <span class="legend">Highest number</span>}</div>{many && <div class="names" aria-hidden="true" set:html={namesHtml(places)} />}<div class="scroll" tabindex="0" role="region" aria-label="Table of facts" set:html={tableHtml(places, many)} /></div>
+<script>
+import { follow } from '../lib/table.ts';
+document.querySelectorAll<HTMLElement>('.cmpbox').forEach((b) => b.querySelector('.names') && follow(b));
+document.addEventListener('change', (e) => { const t = e.target as HTMLInputElement; if (t.matches('.only')) t.closest('.cmpbox')!.classList.toggle('diff', t.checked); });
+</script>

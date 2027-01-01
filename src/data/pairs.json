@@ -1,0 +1,356 @@
+[
+ {
+  "a": "paris",
+  "b": "london",
+  "text": [
+   [
+    "Two rainy reputations, one rain gauge",
+    "London is the city known for rain, yet the totals are almost the same: {london.rain} a year against {paris.rain} in Paris. What differs is the summer. Paris peaks at {paris.hot} in {paris.hotMonth}, and London at {london.hot}. Winters match within a degree."
+   ],
+   [
+    "A train under the sea between them",
+    "The two centers are linked by a direct train through the Channel Tunnel, so many trips include both. Passports are checked at the station before boarding, because the United Kingdom is outside the European Union and the Schengen area. The clock moves an hour on the way, and euros give way to pounds."
+   ]
+  ]
+ },
+ {
+  "a": "new-york",
+  "b": "chicago",
+  "text": [
+   [
+    "Winter is the widest gap",
+    "Both are hot in {new-york.hotMonth}. In January they part ways: lows average {new-york.cold} in Central Park and {chicago.cold} at Midway. Chicago sits far from any ocean, and Lake Michigan cools only the blocks near the shore. New York also gets more rain and snow in a year, {new-york.rain} against {chicago.rain}."
+   ],
+   [
+    "When the hotel ceiling moves",
+    "The US government splits the year into seasons in both cities. In New York the allowance falls to {new-york.hotelLow} in January and February, then climbs to {new-york.hotelHigh} in the fall. Chicago runs from {chicago.hotelLow} in the cold months to {chicago.hotelHigh} between April and June. Meals have the same allowance in both, {chicago.meals} a day."
+   ]
+  ]
+ },
+ {
+  "a": "tokyo",
+  "b": "kyoto",
+  "text": [
+   [
+    "The capital of now and the capital of before",
+    "Kyoto was the seat of the emperor for about a thousand years, until the court moved to Tokyo in the 19th century. One World Heritage listing there gathers temples, shrines and a castle from that time. Tokyo's own entry is a modern building, the National Museum of Western Art by Le Corbusier."
+   ],
+   [
+    "Kyoto is hotter in August",
+    "Kyoto lies in a basin with mountains on three sides, and August highs reach {kyoto.hot}, against {tokyo.hot} in Tokyo. Rain falls at different times too. Kyoto is wettest in {kyoto.wetMonth}, and Tokyo in {tokyo.wetMonth}, when typhoons pass."
+   ],
+   [
+    "One has an airport and the other borrows it",
+    "Haneda is {tokyo.airkm} from the center of Tokyo. Kyoto has none, and travelers land at Kansai, {kyoto.airkm} away, or come from Tokyo on the bullet train."
+   ]
+  ]
+ },
+ {
+  "a": "rome",
+  "b": "florence",
+  "text": [
+   [
+    "Size changes the visit",
+    "Rome's urban area holds {rome.people} people, and Florence's {florence.people}. The historic center of Florence is small enough to cross on foot, with the cathedral, the Uffizi and the Ponte Vecchio a few streets apart. Rome spreads its ruins, basilicas and squares over a much wider area, and the Vatican is a separate state inside it."
+   ],
+   [
+    "Hot valley, sea breeze",
+    "Florence sits in the valley of the Arno, and its average high reaches {florence.hot}. The Rome record here comes from Fiumicino, by the sea, so the center of Rome can be hotter than its {rome.hot}. Both are driest in {rome.dryMonth} and wettest in {rome.wetMonth}."
+   ]
+  ]
+ },
+ {
+  "a": "bangkok",
+  "b": "kuala-lumpur",
+  "text": [
+   [
+    "Rain that comes in a season, and rain that stays",
+    "Bangkok has a dry season. {bangkok.dryMonth} brings {bangkok.driest} of rain, and {bangkok.wetMonth} {bangkok.wettest}. Kuala Lumpur is closer to the equator and has no dry month at all: its least rainy one, {kuala-lumpur.dryMonth}, still gets {kuala-lumpur.driest}. Over a year it receives {kuala-lumpur.rain}, against {bangkok.rain}."
+   ],
+   [
+    "Heat and cost",
+    "Highs reach {bangkok.hot} in Bangkok and {kuala-lumpur.hot} in Kuala Lumpur, and they barely change from month to month. The US government allows {bangkok.hotel} for a hotel night in Bangkok and {kuala-lumpur.hotel} in Kuala Lumpur. Main airports are far out in both, {bangkok.airkm} and {kuala-lumpur.airkm} from the center, and both have a rail link."
+   ]
+  ]
+ },
+ {
+  "a": "dubai",
+  "b": "abu-dhabi",
+  "text": [
+   [
+    "Two cities on one coast",
+    "They are about {dubai+abu-dhabi.km} apart on the same highway, in the same country, with the same money, language and plugs. Dubai is the larger, with {dubai.people} people in its urban area against {abu-dhabi.people}. Abu Dhabi is the capital and is built largely on an island."
+   ],
+   [
+    "The summer question",
+    "Highs average {dubai.hot} in Dubai and {abu-dhabi.hot} in Abu Dhabi in {dubai.hotMonth}, with warm nights and humid air from the Gulf. In January they average {dubai.coolHigh} in Dubai and {abu-dhabi.coolHigh} in Abu Dhabi. Rain is close to nothing for most of the year."
+   ]
+  ]
+ },
+ {
+  "a": "barcelona",
+  "b": "madrid",
+  "text": [
+   [
+    "Coast against plateau",
+    "Barcelona is at sea level, and the sea keeps its summers at {barcelona.hot} and its winter lows at {barcelona.cold}. Madrid stands on a high plateau in the middle of the country. It reaches {madrid.hot} in {madrid.hotMonth} and falls to {madrid.cold} in {madrid.coldMonth}."
+   ],
+   [
+    "What UNESCO lists in each",
+    "Barcelona's entries are buildings: seven works by Antoni Gaudí, and the concert hall and hospital by Domènech i Montaner. Madrid's is a landscape, the Paseo del Prado with its museums and Retiro park. A high-speed train joins the two cities."
+   ]
+  ]
+ },
+ {
+  "a": "bali",
+  "b": "phuket",
+  "text": [
+   [
+    "Opposite rainy seasons",
+    "Bali is south of the equator and Phuket north of it, and their wet months barely overlap. {bali.wetMonth} is the wettest month on Bali, with {bali.wettest}, and it is a fairly dry one on Phuket. From June to September the pattern flips: Bali is at its driest while Phuket gets about half of its rain for the year."
+   ],
+   [
+    "Two islands of different kinds",
+    "Bali is much larger, with volcanoes and terraced rice fields that UNESCO lists for the temples that share out their water. Phuket is joined to the mainland by a bridge and is the base for boat trips in the Andaman Sea. The US government allows {bali.hotel} a night on Bali and {phuket.hotel} on Phuket."
+   ]
+  ]
+ },
+ {
+  "a": "istanbul",
+  "b": "athens",
+  "text": [
+   [
+    "A wet winter and a dry one",
+    "Istanbul gets twice the rain, {istanbul.rain} a year against {athens.rain} in Athens, and most of it falls between October and March. Athens goes nearly without rain in {athens.dryMonth}. It is also hotter at its peak, {athens.hot} against {istanbul.hot}, because winds from the Black Sea cool the Bosphorus."
+   ],
+   [
+    "Layers of old cities",
+    "Both have a historic center on the World Heritage List. In Athens it is the Acropolis, built in the 5th century BC. Istanbul's covers the peninsula where Hagia Sophia, a church that became a mosque, faces the Blue Mosque. Istanbul is also the larger of the two by far, with {istanbul.people} people."
+   ]
+  ]
+ },
+ {
+  "a": "hong-kong",
+  "b": "singapore",
+  "text": [
+   [
+    "One has seasons, the other does not",
+    "Hong Kong has a mild, dry winter, with lows near {hong-kong.cold} in {hong-kong.coldMonth}, and a very wet summer: {hong-kong.wettest} in {hong-kong.wetMonth} alone. Singapore sits almost on the equator. Its highs stay between {singapore.coolHigh} and {singapore.hot} all year, and every month has rain."
+   ],
+   [
+    "What they share",
+    "English is an official language in both, cars drive on the left, and both use the British plug. The clocks show the same time. Each is small, dense and centered on a harbor. Hong Kong adds steep green hills with walking trails, and Singapore a botanic garden that is on the World Heritage List."
+   ]
+  ]
+ },
+ {
+  "a": "cancun",
+  "b": "punta-cana",
+  "text": [
+   [
+    "Two warm coasts, a different rain calendar",
+    "Cancún faces the Caribbean and Punta Cana the point where it meets the Atlantic, and both are warm all year. Cancún's rain piles up in one month, {cancun.wetMonth}, with {cancun.wettest}. Punta Cana spreads it more evenly and never goes above {punta-cana.wettest} in a month. The Atlantic hurricane season runs from June to November and covers both."
+   ],
+   [
+    "Beyond the beach",
+    "Cancún is a planned resort city with a town of {cancun.people} people beside the hotel strip, and Maya ruins within a day trip. Punta Cana is a string of resorts with its own airport, {punta-cana.airkm} from the center of the area. Neither has a World Heritage site within 25 km."
+   ]
+  ]
+ },
+ {
+  "a": "seoul",
+  "b": "osaka",
+  "text": [
+   [
+    "Cold and dry, or cool and damp",
+    "Winter separates them. Seoul's lows average {seoul.cold} in January, under winds from Siberia, and Osaka's {osaka.cold}. In summer Osaka is the hotter one, at {osaka.hot} in {osaka.hotMonth}. Seoul then gets its rain in a rush: {seoul.wettest} in {seoul.wetMonth}, close to a third of the year's total."
+   ],
+   [
+    "Palaces and burial mounds",
+    "Seoul has four World Heritage listings within reach, among them a royal shrine, a palace and the tombs of the Joseon kings. Near Osaka the list has giant keyhole-shaped burial mounds and the old wooden temples of Horyu-ji. The clocks of the two cities match all year."
+   ]
+  ]
+ },
+ {
+  "a": "los-angeles",
+  "b": "las-vegas",
+  "text": [
+   [
+    "Ocean air and desert air",
+    "The Pacific keeps the airport side of Los Angeles at {los-angeles.hot} in {los-angeles.hotMonth}. Inland valleys run much hotter. Las Vegas is in the Mojave Desert and averages {las-vegas.hot} in {las-vegas.hotMonth}. Its winter nights are also colder, {las-vegas.cold} against {los-angeles.cold}."
+   ],
+   [
+    "Distance, on the map and inside the city",
+    "The drive between them crosses the desert, and the straight line is {los-angeles+las-vegas.km}. Once there, the scale changes. In Las Vegas the airport is {las-vegas.airkm} from the middle of the Strip, where most hotels stand side by side. Los Angeles is spread over dozens of cities and neighborhoods, and most visitors use a car."
+   ]
+  ]
+ },
+ {
+  "a": "amsterdam",
+  "b": "berlin",
+  "text": [
+   [
+    "Canals and a capital rebuilt",
+    "Amsterdam's center is a ring of 17th-century canals that UNESCO lists as one piece. Berlin was split by a wall from 1961 to 1989 and has no single old center. Its listings are a museum island, housing estates of the 1920s and buildings of the Bauhaus school."
+   ],
+   [
+    "Cost and climate",
+    "The US government allows {amsterdam.hotel} for a hotel night in Amsterdam and {berlin.hotel} in Berlin, one of the widest gaps among the European pairs here. The sea makes Amsterdam milder in winter and wetter, with {amsterdam.rain} a year. Berlin is further inland, with lows of {berlin.cold} in {berlin.coldMonth} and {berlin.rain} of rain."
+   ]
+  ]
+ },
+ {
+  "a": "lisbon",
+  "b": "porto",
+  "text": [
+   [
+    "How much greener the north is",
+    "Porto gets {porto.rain} of rain a year, and Lisbon {lisbon.rain}. Atlantic fronts reach the north first. {porto.dryMonth} is nearly dry in both, but {porto.wetMonth} brings {porto.wettest} to Porto. Summers are cooler there as well, with a peak of {porto.hot} against {lisbon.hot}."
+   ],
+   [
+    "Two rivers, two hills",
+    "Lisbon faces the wide mouth of the Tagus, and Belém, with its monastery and tower, is the part UNESCO lists. Porto climbs a steep bank of the Douro, and its listing includes the old center and the iron Luiz I bridge. Port wine ages in the cellars across the river. Trains run between the two cities many times a day."
+   ]
+  ]
+ },
+ {
+  "a": "miami",
+  "b": "orlando",
+  "text": [
+   [
+    "Beach city, park city",
+    "Miami is on the Atlantic, with Miami Beach across the bay. Orlando is inland, about an hour from the nearest ocean beach, and is known for its theme parks. The straight line between the two centers is {miami+orlando.km}."
+   ],
+   [
+    "Rates that peak in winter",
+    "Miami's hotel allowance peaks in February and March at {miami.hotelHigh} and falls to {miami.hotelLow} from June to November. Orlando's moves less, from {orlando.hotelLow} to {orlando.hotelHigh}, and is highest from January to March. Both are hot and stormy in summer. In January, nights in Orlando average {orlando.cold}, and in Miami {miami.cold}."
+   ]
+  ]
+ },
+ {
+  "a": "venice",
+  "b": "milan",
+  "text": [
+   [
+    "A city of water and a city of work",
+    "Venice has no cars. People walk or take a boat, and the whole lagoon is on the World Heritage List. Milan is Italy's center of business and fashion, with {milan.people} people in its urban area. Its own listing is the convent that holds Leonardo's Last Supper, which is visited by timed ticket."
+   ],
+   [
+    "Close in weather, not in rates",
+    "Both are in the plain of the Po river, with cold, foggy winters and humid summers that peak at {venice.hot} and {milan.hot}. The US government allows {milan.hotel} a night in Milan and {venice.hotel} in Venice. For meals the order turns around: {venice.meals} a day in Venice and {milan.meals} in Milan."
+   ]
+  ]
+ },
+ {
+  "a": "prague",
+  "b": "budapest",
+  "text": [
+   [
+    "Two rivers, two capitals",
+    "Both grew on the banks of a large river, with a castle on one side and the busy center on the other. In Prague it is the Vltava, crossed by the medieval Charles Bridge. In Budapest it is the Danube, and the two banks, Buda and Pest, were separate cities until the 19th century."
+   ],
+   [
+    "Warmer to the south",
+    "Budapest peaks at {budapest.hot} and Prague at {prague.hot}. Rain is nearly the same over a year, {prague.rain} and {budapest.rain}. Neither uses the euro: Prague pays in koruna and Budapest in forint. Budapest also has thermal baths fed by hot springs, some of them from the Ottoman period."
+   ]
+  ]
+ },
+ {
+  "a": "hanoi",
+  "b": "ho-chi-minh-city",
+  "text": [
+   [
+    "The same country, two climates",
+    "Hanoi has a real winter, with lows of {hanoi.cold} in {hanoi.coldMonth} and gray, damp weeks. Ho Chi Minh City has highs from {ho-chi-minh-city.coolHigh} to {ho-chi-minh-city.hot} in every month and has only a dry and a wet season. Hanoi's rain peaks in {hanoi.wetMonth} and the south's in {ho-chi-minh-city.wetMonth}."
+   ],
+   [
+    "Old capital, large port",
+    "Hanoi is the capital, known for its lakes, its Old Quarter and the citadel that is on the World Heritage List. Ho Chi Minh City, still often called Saigon, is the larger one, with {ho-chi-minh-city.people} people against {hanoi.people}. Its main airport is also much closer, {ho-chi-minh-city.airkm} from the center against {hanoi.airkm}."
+   ]
+  ]
+ },
+ {
+  "a": "sydney",
+  "b": "melbourne",
+  "text": [
+   [
+    "Warm and wet, or cool and changeable",
+    "Sydney is the wetter one, with {sydney.rain} a year against {melbourne.rain}. Melbourne's fame for bad weather comes from quick changes and not from the amount: cold fronts can turn a hot day cold in an hour. Winter lows there average {melbourne.cold}, and Sydney's {sydney.cold}."
+   ],
+   [
+    "Harbor and grid",
+    "Sydney is built around a harbor, with the Opera House at its edge and ocean beaches within the city. Melbourne has a grid of streets and lanes, with one of the largest tram networks in the world. Each has a World Heritage building: the Opera House in Sydney and the Royal Exhibition Building in Melbourne."
+   ]
+  ]
+ },
+ {
+  "a": "santorini",
+  "b": "mykonos",
+  "text": [
+   [
+    "A crater rim and a low island",
+    "Santorini is what is left of a volcano. Its white towns stand on the edge of a cliff above a flooded crater, and many of its beaches have dark sand. Mykonos is low and dry, with pale sandy beaches, windmills and a harbor town of narrow lanes."
+   ],
+   [
+    "Wind, heat and history",
+    "Summer is a little warmer on Santorini, {santorini.hot} against {mykonos.hot} in {santorini.hotMonth}. Both lie in the path of the meltemi, a strong north wind of July and August. Mykonos is the usual starting point for Delos, the uninhabited island of temples that is on the World Heritage List. Ferries join the two islands in season."
+   ]
+  ]
+ },
+ {
+  "a": "oahu",
+  "b": "maui",
+  "text": [
+   [
+    "One has a city",
+    "Honolulu and Waikiki are on Oahu, and {oahu.people} people live on the island, against {maui.people} on Maui. Oahu has buses, museums and Pearl Harbor. Maui is more rural, and a rental car is the usual way to see the Haleakala crater and the road to Hana."
+   ],
+   [
+    "Where the cost goes up",
+    "The US government allows {maui.hotel} a night on Maui and {oahu.hotel} on Oahu. For meals the two are close, {maui.meals} and {oahu.meals} a day. The weather at their airports is nearly equal, both on the dry side. On any Hawaiian island, the slopes that face the northeast trade winds get far more rain."
+   ]
+  ]
+ },
+ {
+  "a": "marrakech",
+  "b": "cairo",
+  "text": [
+   [
+    "Dry heat in both",
+    "Marrakech reaches {marrakech.hot} in {marrakech.hotMonth} and Cairo {cairo.hot}. Nights tell them apart: Marrakech cools down more, and its winter lows average {marrakech.cold}, with snow in view on the Atlas mountains. Cairo gets {cairo.rain} of rain in a whole year."
+   ],
+   [
+    "An old town and an enormous city",
+    "Marrakech is a city of {marrakech.people} people with a walled medina, listed by UNESCO, where most visitors stay. Cairo's urban area holds {cairo.people}. It has two listings: the Islamic quarter of Historic Cairo and the pyramid fields from Giza to Dahshur. The US State Department puts Morocco and Egypt at the same advisory level."
+   ]
+  ]
+ },
+ {
+  "a": "dublin",
+  "b": "edinburgh",
+  "text": [
+   [
+    "Nearly the same weather",
+    "Highs in the warmest month average {dublin.hot} in Dublin and {edinburgh.hot} in Edinburgh, and rain totals are close. Edinburgh is further north, which shows in the light: its longest day lasts {edinburgh.longest}, and its shortest {edinburgh.shortest}."
+   ],
+   [
+    "August in Edinburgh",
+    "The US hotel allowance for Edinburgh nearly doubles in July and August, to {edinburgh.hotelHigh}, when the city's festivals fill its rooms. The rest of the year it is {edinburgh.hotelLow}. Dublin has one rate all year, {dublin.hotel}. Dublin uses the euro and Edinburgh the pound, with the same plug and cars on the left in both."
+   ]
+  ]
+ },
+ {
+  "a": "rio-de-janeiro",
+  "b": "buenos-aires",
+  "text": [
+   [
+    "Tropical and temperate",
+    "Rio is warm in every month, with highs of {rio-de-janeiro.hot} in {rio-de-janeiro.hotMonth} and lows that average {rio-de-janeiro.cold} in {rio-de-janeiro.coldMonth}. Buenos Aires has four seasons. January there is as hot as in Rio, and July nights fall to {buenos-aires.cold}. Seasons are the reverse of the US in both."
+   ],
+   [
+    "Mountains by the sea, a city on the plain",
+    "UNESCO lists Rio's landscape itself, from the peaks of Tijuca to Sugarloaf and the bay. Buenos Aires is flat and wide, on the Río de la Plata, with avenues, cafés and tango halls. Brazil speaks Portuguese and Argentina Spanish. The two cities have the same clock."
+   ]
+  ]
+ }
+]

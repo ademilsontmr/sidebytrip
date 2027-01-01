@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import Share from '../components/Share.astro';
+import SiteNav from '../components/SiteNav.astro';
+---
+<Base title="Privacy Policy" description="What SideByTrip collects and what it does not: no accounts, no tracking cookies today, your rights, and what changes if ads are added." crumbs={[['Privacy', '/privacy/']]}>
+  <div class="wrap">
+  <h1 style="margin-top:1rem">Privacy policy</h1>
+  <p class="lead">Effective January 1, 2027. You can use this whole site without telling us who you are.</p>
+  <Share title="Privacy policy" />
+  <div class="aside-grid"><div class="prose">
+  <dl class="tiles four"><div><dt>Accounts</dt><dd>None</dd></div><div><dt>Analytics</dt><dd>Cookie-free only</dd></div><div><dt>Ad cookies</dt><dd>None today</dd></div><div><dt>Data sold</dt><dd>Never</dd></div></dl>
+  <h2>What we collect</h2>
+  <p><b>Browsing:</b> we do not ask for a name, an account or a payment, and we run no advertising cookies today. Our host, Cloudflare, adds a small script that measures page views and loading speed for us. It sets no cookies and is not used to follow you across sites. Your browser keeps two small notes on your device: which places the home page showed last, so that you see other ones next time, and whether you chose metric or US units.</p>
+  <p><b>Email:</b> if you write to us, we receive your address and your message. We use them to reply and to fix what you reported, and keep them no longer than that needs. Our mailbox is provided by Gmail, so Google handles the message under <a href="https://policies.google.com/privacy" rel="noopener">its own policy</a>.</p>
+  <h2>Place drawings</h2>
+  <p>The pictures of the places are our own drawings and load from this site, so no other company receives your address when you see one.</p>
+  <h2>The places you compare</h2>
+  <p>The places you choose are written in the page address, so you can share or bookmark a comparison. Anyone with the link can see them, and nothing else about you.</p>
+  <h2>Share buttons</h2>
+  <p>The share buttons are plain links. WhatsApp, Telegram, Facebook and X receive nothing from this site unless you press one.</p>
+  <h2>Hosting</h2>
+  <p>The site is delivered by Cloudflare. Like any host, it processes technical details such as IP address, browser type and the page requested, in order to deliver pages and stop attacks. It may set a cookie that is strictly needed for security. See <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare's privacy policy</a>.</p>
+  <h2>If we add advertising</h2>
+  <p>We may show ads in the future, for example through Google AdSense. In that case:</p>
+  <ul><li>Third-party vendors, including Google, would use cookies to serve ads based on your visits to this and other sites.</li><li>You could turn off personalized ads in <a href="https://adssettings.google.com/" rel="noopener">Google's Ads Settings</a> or at <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a>.</li><li>We would update this page first, and ask for consent where the law requires it.</li></ul>
+  <p>The <a href="/advertising-disclosure/">advertising disclosure</a> says how ads would be labeled.</p>
+  <h2>Your rights</h2>
+  <p>Depending on where you live, laws such as California's CCPA, the GDPR in Europe or Brazil's LGPD let you ask what personal data is held about you, receive a copy, and have it corrected or deleted. You can also complain to your data protection authority.</p>
+  <p>In practice we only hold emails you sent us. <a href="mailto:smartxdigitalx@gmail.com?subject=SideByTrip%3A%20Privacy">Send a privacy request</a> from the address you used and we will deal with it within the time your law sets. We do not sell personal data or share it for advertising.</p>
+  <h2>Children</h2>
+  <p>This site is not aimed at children under 13 and we do not knowingly collect their data. If a child has written to us, <a href="/contact/">tell us</a> and we will delete the message.</p>
+  <h2>Changes</h2>
+  <p>If this policy changes, the date at the top changes with it. Sites we link to have their own policies.</p>
+  </div>
+  <SiteNav /></div>
+  </div>
+</Base>

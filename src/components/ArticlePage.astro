@@ -1,0 +1,31 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import ArticleCard from './ArticleCard.astro';
+import PlaceCard from './PlaceCard.astro';
+import Photo from './Photo.astro';
+import Share from './Share.astro';
+import { byId } from '../lib/data.ts';
+import { placeRef, ORG } from '../lib/schema.ts';
+import { day, face, KINDS, list, moment, path, shown, type Article } from '../lib/articles.ts';
+const { a } = Astro.props as { a: Article };
+const d = a.data, k = KINDS[a.collection], url = `https://sidebytrip.com${path(a)}`, share = `${a.collection}-${a.id}`;
+const { Content } = await render(a);
+const about = d.places.map(byId), c = face(a);
+const more = (await list(a.collection)).filter((x) => x.id !== a.id).slice(0, 3);
+const schema = { '@type': k.schema, '@id': `${url}#article`, headline: d.title, description: d.description, datePublished: moment(d.date), dateModified: moment(d.updated ?? d.date), inLanguage: 'en-US', image: [`https://sidebytrip.com/share/${share}.png`], author: { '@type': 'Organization', name: 'SideByTrip', url: 'https://sidebytrip.com/about/' }, publisher: { '@id': ORG['@id'] }, mainEntityOfPage: { '@id': `${url}#webpage` }, citation: shown(d.sources).map((s) => s.url), ...(a.collection === 'news' && { about: about.map(placeRef) }) };
+---
+<Base title={d.title} description={d.description} share={share} article={{ published: moment(d.date), modified: moment(d.updated ?? d.date) }} image={c.photo} schema={[schema]} page={{ mainEntity: { '@id': schema['@id'] } }} crumbs={[[k.name, `/${a.collection}/`], [d.title, path(a)]]}>
+  <div class="wrap"><article class="article">
+  <h1>{d.title}</h1>
+  <p class="by">By <a href="/about/">SideByTrip</a> · Published <time datetime={d.date}>{day(d.date)}</time>{d.updated && <> · Updated <time datetime={d.updated}>{day(d.updated)}</time></>}</p>
+  <Share title={d.title} />
+  <figure><Photo place={c} eager />{d.caption && <figcaption>{d.caption}</figcaption>}</figure>
+  <div class="short"><h2>In short</h2><ul>{d.short.map((s) => <li>{s}</li>)}</ul></div>
+  <Content />
+  <h2>Sources</h2><ul class="src">{shown(d.sources).map((s) => <li><a href={s.url} rel="noopener">{s.name}</a></li>)}</ul>
+  </article>
+  <section class="block"><h2>{about.length > 1 ? 'Places mentioned' : 'Place mentioned'}</h2><div class="places">{about.map((x) => <PlaceCard c={x} />)}</div></section>
+  <aside class="more-reads block" aria-label={`More ${k.name.toLowerCase()}`}><div class="sec-h"><h2>More {k.name.toLowerCase()}</h2><a href={`/${a.collection}/`}>All {k.name.toLowerCase()}</a></div><div class="grid rail phone-3">{more.map((x) => <ArticleCard a={x} />)}</div></aside>
+  </div>
+</Base>

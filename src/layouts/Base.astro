@@ -1,0 +1,72 @@
+---
+import head from '@fontsource-variable/montserrat/files/montserrat-latin-wght-normal.woff2?url';
+import text from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
+import '../styles/site.css';
+import Logo from '../components/Logo.astro';
+import Icon from '../components/Icon.astro';
+import { pairs, slug, title as pairTitle, TYPES } from '../lib/data.ts';
+import { ORG, SITE } from '../lib/schema.ts';
+import { list } from '../lib/articles.ts';
+import dates from '../data/lastmod.json';
+interface Props { title: string; description: string; crumbs?: [string, string][]; noindex?: boolean; schema?: object[]; page?: Record<string, unknown>; image?: string | null; share?: string; article?: { published: string; modified: string }; }
+const { title, description, crumbs = [], noindex = false, schema = [], page = {}, image, share = 'default', article } = Astro.props;
+const counts = (await Promise.all([list('news'), list('guides')])).map((l) => l.length);
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const full = title.length > 46 ? title : `${title} | SideByTrip`;
+const card = new URL(`/share/${share}.png`, Astro.site).href;
+const modified = (dates as Record<string, { date: string }>)[Astro.url.pathname]?.date;
+const crumbId = `${canonical}#breadcrumb`;
+const graph = [
+  ORG, SITE,
+  { '@type': 'WebPage', '@id': `${canonical}#webpage`, url: canonical, name: title, description, inLanguage: 'en-US', ...(modified && { dateModified: modified }), isPartOf: { '@id': SITE['@id'] }, publisher: { '@id': ORG['@id'] }, ...(image && { primaryImageOfPage: { '@type': 'ImageObject', url: new URL(image, 'https://sidebytrip.com').href } }), ...(crumbs.length && { breadcrumb: { '@id': crumbId } }), ...page },
+  ...(crumbs.length ? [{ '@type': 'BreadcrumbList', '@id': crumbId, itemListElement: [['Home', '/'] as [string, string], ...crumbs].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: new URL(u, Astro.site).href })) }] : []),
+  ...schema,
+];
+const here = Astro.url.pathname;
+// News and Guides appear in the menus once they have an article.
+const reads = ([['news', 'News'], ['guides', 'Guides']] as const).filter((_, i) => counts[i]).map(([k, n]) => ({ url: `/${k}/`, icon: k === 'news' ? 'news' : 'book', name: n }));
+const cur = (u: string) => (here === u || (['/compare/', '/news/', '/guides/'].includes(u) && here.startsWith(u)) ? 'page' : undefined);
+// The comparisons in the footer.
+const popular = pairs.slice(0, 6).map((p) => [slug(p), pairTitle(p)]);
+---
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{full}</title><meta name="description" content={description}>
+{noindex ? <meta name="robots" content="noindex"> : <Fragment><meta name="robots" content="max-image-preview:large"><link rel="canonical" href={canonical}></Fragment>}
+<meta property="og:type" content={article ? 'article' : 'website'}>{article && <><meta property="article:published_time" content={article.published}><meta property="article:modified_time" content={article.modified}></>}<meta property="og:site_name" content="SideByTrip"><meta property="og:title" content={title}><meta property="og:description" content={description}><meta property="og:url" content={canonical}><meta property="og:locale" content="en_US"><meta property="og:image" content={card}><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content={title}>
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href={head} as="font" type="font/woff2" crossorigin><link rel="preload" href={text} as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#0b2d5b">
+{!noindex && <script is:inline type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')} />}
+<script is:inline type="speculationrules" set:html={JSON.stringify({ prefetch: [{ where: { and: [{ href_matches: '/*' }, { not: { href_matches: '/*\\?*' } }] }, eagerness: 'moderate' }] })} />
+<script is:inline>try { if (localStorage.getItem('units') === 'us') document.documentElement.classList.add('usa'); } catch {}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="/" aria-label="SideByTrip home"><Logo /><span>SideBy<b>Trip</b></span></a>
+<nav class="main-nav" aria-label="Main"><a href="/compare/" aria-current={cur('/compare/')}>Compare</a>{TYPES.map((t) => <a href={t.path} aria-current={cur(t.path)}>{t.short}</a>)}<a href="/vacations/" aria-current={cur('/vacations/')}>Vacations</a><a href="/places/" aria-current={cur('/places/')}>All places</a>{reads.map((r) => <a href={r.url} aria-current={cur(r.url)}>{r.name}</a>)}</nav>
+<details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="/compare/"><Icon name="compare" />Compare places</a>{TYPES.map((t) => <a href={t.path}><Icon name={t.icon} />{t.name}</a>)}<a href="/vacations/"><Icon name="vacations" />Vacations by month</a><a href="/places/"><Icon name="list" />All places</a>{reads.map((r) => <a href={r.url}><Icon name={r.icon} />{r.name}</a>)}</nav></details>
+</div></header>
+<main id="main">
+{crumbs.length > 0 && <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a>{crumbs.map(([n, u], i) => <> / {i < crumbs.length - 1 ? <a href={u}>{n}</a> : <span aria-current="page">{n}</span>}</>)}</nav></div>}
+<slot />
+</main>
+<footer><div class="wrap">
+<div class="fcols"><div><a class="brand" href="/"><Logo /><span>SideBy<b>Trip</b></span></a><p style="margin-top:.6rem;max-width:22rem">Costs, weather, airports and sights of travel destinations, side by side.</p></div>
+<div><h2>Compare</h2><ul><li><a href="/compare/">Compare any places</a></li>{TYPES.map((t) => <li><a href={t.path}>{t.name}</a></li>)}</ul></div>
+<div><h2>Popular</h2><ul>{popular.map(([s, label]) => <li><a href={`/compare/${s}/`}>{label}</a></li>)}</ul></div>
+<div><h2>SideByTrip</h2><ul><li><a href="/vacations/">Vacations by month</a></li><li><a href="/places/">All places</a></li>{reads.map((r) => <li><a href={r.url}>{r.name}</a></li>)}<li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/methodology/">Where the data comes from</a></li></ul></div></div>
+<div class="fine"><p>Costs are US government travel rates, weather comes from national weather services and the WMO, and World Heritage sites from UNESCO. <a href="/methodology/">How we use them</a>.</p><p>SideByTrip is independent and is not affiliated with any government, tourist office, airline or hotel. Prices, rules and safety advice change, so check the official source before you book.</p></div>
+<nav class="legal" aria-label="Legal"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/advertising-disclosure/">Ad disclosure</a><a href="#main">Back to top</a></nav>
+</div></footer>
+<nav class="tabs" aria-label="Quick links"><a href="/compare/" aria-current={cur('/compare/')}><Icon name="compare" />Compare</a>{TYPES.slice(0, 3).map((t) => <a href={t.path} aria-current={cur(t.path)}><Icon name={t.icon} />{t.short}</a>)}<a href="/places/" aria-current={cur('/places/')}><Icon name="list" />Places</a></nav>
+<script>
+// The phone menu closes on a tap outside it or on Escape.
+const menu = document.querySelector<HTMLDetailsElement>('.menu')!;
+document.addEventListener('click', (e) => { if (menu.open && !menu.contains(e.target as Node)) menu.open = false; });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary')!.focus(); } });
+</script>
+</body></html>

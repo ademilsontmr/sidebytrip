@@ -1,0 +1,14 @@
+---
+// The page of a type, /fruits/. Also /news/ and /guides/, once they have an article.
+import TypePage from '../components/TypePage.astro';
+import ArticleList from '../components/ArticleList.astro';
+import { list, type Kind } from '../lib/articles.ts';
+import { TYPES } from '../lib/data.ts';
+export const getStaticPaths = async () => {
+  const kinds = [];
+  for (const k of ['news', 'guides'] as Kind[]) if ((await list(k)).length) kinds.push({ params: { type: k }, props: { k } });
+  return [...kinds, ...TYPES.map((t) => ({ params: { type: t.path.slice(1, -1) }, props: { t } }))];
+};
+const { t, k } = Astro.props as any;
+---
+{k ? <ArticleList kind={k} /> : <TypePage t={t} />}

@@ -1,0 +1,34 @@
+---
+import Base from '../layouts/Base.astro';
+import Share from '../components/Share.astro';
+import Units from '../components/Units.astro';
+import { places } from '../lib/data.ts';
+import { landHtml } from '../lib/flags.ts';
+import { groups, type Month } from '../lib/months.ts';
+import { dual, MONTHS, name, photoHtml, show } from '../lib/specs.ts';
+const two = (kind: 'temp' | 'rain', v: number) => dual(show({ kind }, v, false), show({ kind }, v));
+const months = MONTHS.map((label, m) => {
+  const g = groups(places, m), all = [...g.mild, ...g.hot, ...g.cool].filter((x) => x.rain != null).sort((a, b) => a.rain! - b.rain!), cheap = [...g.mild, ...g.hot, ...g.cool].filter((x) => x.usd != null).sort((a, b) => a.usd! - b.usd!);
+  return { label, id: label.toLowerCase(), g, dry: all[0], wet: all.at(-1)!, low: cheap[0], high: cheap.at(-1)!, warm: [...g.mild, ...g.hot, ...g.cool].sort((a, b) => b.hi! - a.hi!)[0], cold: [...g.mild, ...g.hot, ...g.cool].sort((a, b) => a.hi! - b.hi!)[0] };
+});
+const GROUPS = [['mild', 'Highs of 68 to 86 °F', 'Highs of 20 to 30 °C'], ['hot', 'Highs above 86 °F', 'Highs above 30 °C'], ['cool', 'Highs under 68 °F', 'Highs under 20 °C'], ['none', 'No high on record for this month', 'No high on record for this month']] as const;
+---
+<Base title="Vacations by Month: Weather and Hotel Rates" description={`Pick the month of your vacation and see average highs, lows, rain and the US hotel allowance in ${places.length} cities and islands, with public sources.`} image="/place/vacations.svg" share="vacations" page={{ '@type': 'CollectionPage' }} crumbs={[['Vacations', '/vacations/']]}>
+  <div class="wrap"><h1 style="margin-top:1rem">Vacations by month</h1><p class="lead">Pick the month of your trip and see what it is usually like in {places.length} cities and islands.</p><Share title="Vacations by month" />
+  <div class="when" role="group" aria-label="Month">{months.map((x, i) => <button type="button" class="chip" data-month={x.id} aria-pressed={i === 0 ? 'true' : 'false'}>{x.label}</button>)}</div>
+  {months.map((x, i) => <section class="month" id={x.id} hidden={i > 0}>
+    <div class="sec-h"><h2>{x.label}</h2><Units /></div>
+    <dl class="tiles four">{[['Warmest', x.warm, two('temp', x.warm.hi!)], ['Coolest', x.cold, two('temp', x.cold.hi!)], ['Least rain', x.dry, two('rain', x.dry.rain!)], ['Most rain', x.wet, two('rain', x.wet.rain!)]].map(([l, p, v]) => <div><dt>{l as string}: {name((p as Month).c)}</dt><dd set:html={v as string} /></div>)}</dl>
+    {GROUPS.map(([k, us, mt]) => x.g[k].length > 0 && <div class="block"><h3><Fragment set:html={dual(us, mt)} /> <small>{x.g[k].length} {x.g[k].length === 1 ? 'place' : 'places'}</small></h3><ul class="trips">{x.g[k].map(({ c, hi, lo, rain, usd }) => <li><a href={`/places/${c.id}/`}><Fragment set:html={photoHtml(c)} /><span><b>{name(c)}</b><small set:html={landHtml(c.country)} /></span></a><dl><div><dt>High</dt><dd set:html={hi == null ? 'No record' : two('temp', hi)} /></div><div><dt>Low</dt><dd set:html={two('temp', lo)} /></div><div><dt>Rain</dt><dd set:html={rain == null ? 'No record' : two('rain', rain)} /></div><div><dt>Hotel</dt><dd>{usd == null ? 'No rate' : `$${usd}`}</dd></div></dl></li>)}</ul></div>)}
+  </section>)}
+  <p class="credit">Highs, lows and rain are averages over many years, so your dates can differ. Hotel is the most the US government pays its own travelers for a night in the middle of the month. It is not a price. Places go from the warmest to the coolest, and the order says nothing else. <a href="/methodology/">Where the data comes from</a></p>
+  </div>
+<script>
+// It opens on the month we are in. An address such as /vacations/?month=july opens on that one.
+const b = [...document.querySelectorAll<HTMLButtonElement>('[data-month]')], ids = b.map((x) => x.dataset.month!);
+const open = (id: string) => { b.forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.month === id))); document.querySelectorAll<HTMLElement>('.month').forEach((s) => { s.hidden = s.id !== id; }); const on = b[ids.indexOf(id)], row = on.parentElement!; row.scrollLeft = on.offsetLeft - row.offsetLeft - (row.clientWidth - on.offsetWidth) / 2; };
+const asked = new URLSearchParams(location.search).get('month') ?? '';
+open(ids.includes(asked) ? asked : ids[new Date().getMonth()]);
+b.forEach((x) => x.addEventListener('click', () => { open(x.dataset.month!); history.replaceState(null, '', `/vacations/?month=${x.dataset.month}`); }));
+</script>
+</Base>

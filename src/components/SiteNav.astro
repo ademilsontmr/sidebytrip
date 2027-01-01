@@ -1,0 +1,4 @@
+---
+const links = [['/about/', 'About us'], ['/methodology/', 'Where the data comes from'], ['/contact/', 'Contact'], ['/privacy/', 'Privacy'], ['/terms/', 'Terms of use'], ['/disclaimer/', 'Disclaimer'], ['/advertising-disclosure/', 'Advertising disclosure']];
+---
+<aside><nav class="card" aria-label="About this site"><h2>About this site</h2><ul>{links.map(([u, n]) => <li><a href={u} aria-current={Astro.url.pathname === u ? 'page' : undefined}>{n}</a></li>)}</ul></nav></aside>

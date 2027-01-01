@@ -1,0 +1,6 @@
+---
+import ArticleList from '../../../components/ArticleList.astro';
+import { morePages } from '../../../lib/articles.ts';
+export const getStaticPaths = () => morePages('news');
+---
+<ArticleList kind="news" n={Astro.props.n} />

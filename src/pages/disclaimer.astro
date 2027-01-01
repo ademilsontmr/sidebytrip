@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import Share from '../components/Share.astro';
+import SiteNav from '../components/SiteNav.astro';
+---
+<Base title="Disclaimer: Information, Not Travel Advice" description="SideByTrip shows public data about travel destinations. It is not travel, safety or visa advice and is not affiliated with any government." crumbs={[['Disclaimer', '/disclaimer/']]}>
+  <div class="wrap">
+  <h1 style="margin-top:1rem">Disclaimer</h1>
+  <p class="lead">We show what public sources say about a place. We do not say where you should go.</p>
+  <Share title="Disclaimer" />
+  <div class="aside-grid"><div class="prose">
+  <dl class="tiles four"><div><dt>Travel agency</dt><dd>No</dd></div><div><dt>Visa advice</dt><dd>No</dd></div><div><dt>Government site</dt><dd>No</dd></div><div><dt>Sells trips</dt><dd>No</dd></div></dl>
+  <h2>Safety and entry rules</h2>
+  <p>We repeat the advisory level of the US State Department with the day we read it. It can change at any time, and levels can differ inside a country. For safety, health, passports and visas, use <a href="https://travel.state.gov/" rel="noopener">travel.state.gov</a> and the embassy of the country you plan to visit.</p>
+  <h2>Costs are not prices</h2>
+  <p>Hotel and meal amounts are the ceilings the US government sets for its own travelers. A real room or meal can cost less or more, and nobody is offering you that rate.</p>
+  <h2>Weather is an average</h2>
+  <p>Climate averages say what is usual for a month, not what will happen on your dates. Before you leave, check a forecast and, where they apply, storm warnings.</p>
+  <h2>No connection to our sources</h2>
+  <p>SideByTrip is independent. The US government, the WMO, UNESCO, the United Nations and the other sources publish the data we use. They do not run, review or endorse this site.</p>
+  <h2>Accuracy</h2>
+  <p>Figures are rounded and can go out of date. Our <a href="/methodology/">methodology</a> explains where each one comes from. If you see a mistake, <a href="/contact/">tell us</a>.</p>
+  <h2>Drawings</h2>
+  <p>The drawings illustrate each place. They are simplified and not to scale.</p>
+  </div>
+  <SiteNav /></div>
+  </div>
+</Base>

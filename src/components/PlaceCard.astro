@@ -1,0 +1,43 @@
+---
+import { landHtml } from '../lib/flags.ts';
+import Photo from './Photo.astro';
+import { hotel, html, name, rowOf, val, type Place } from '../lib/specs.ts';
+const { c } = Astro.props as { c: Place };
+const facts = [['Warmest', 'hot'], ['Coldest', 'cold'], ['Rain', 'rain']].map(([l, k]) => [l, rowOf(k)] as const);
+---
+<div class="card placecard" data-id={c.id} data-name={name(c)} data-hotel={val(c, 'hotelLow') ?? 1e9} data-hot={val(c, 'hot')} data-cold={val(c, 'cold')} data-rain={val(c, 'rain') ?? 1e9} data-sites={c.heritage.length}><Photo place={c} /><h3><a href={`/places/${c.id}/`}>{name(c)}</a></h3><small set:html={landHtml(c.country)} /><span class="price">{hotel(c) ?? 'No hotel rate'}</span><small>{c.cost ? 'hotel allowance a night' : 'of its own in the US list'}</small>
+<dl class="facts">{facts.map(([l, r]) => <div><dt>{l}</dt><dd set:html={html(r, c) ?? 'No record'} /></div>)}</dl>
+<button type="button" class="add" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/><path d="m5 12.500 4.500 4.500L19 7.500"/></svg>Compare<span class="sr"> {name(c)}</span></button></div>
+<script>
+// Places picked on any list wait in a tray at the bottom of the screen, up to four, until the visitor compares them.
+interface Pick { id: string; name: string; src: string; style: string; }
+const KEY = 'picked', MAX = 4;
+const read = (): Pick[] => { try { const l = JSON.parse(sessionStorage.getItem(KEY) ?? '[]'); return Array.isArray(l) ? l.slice(0, MAX) : []; } catch { return []; } };
+let picked = read();
+const tray = document.createElement('section'); tray.className = 'tray'; tray.setAttribute('aria-label', 'Places to compare'); tray.hidden = true;
+const row = document.createElement('div'), list = document.createElement('ul'), go = document.createElement('a'), clear = document.createElement('button'), say = document.createElement('p');
+row.className = 'wrap'; go.className = 'btn'; clear.type = 'button'; clear.className = 'clear'; clear.textContent = 'Clear'; say.setAttribute('role', 'status'); say.className = 'sr';
+row.append(list, clear, go); tray.append(row); document.body.append(tray, say);
+const cards = [...document.querySelectorAll<HTMLElement>('.placecard')];
+function draw() {
+  tray.hidden = !picked.length; document.body.classList.toggle('has-tray', !!picked.length);
+  list.replaceChildren(...picked.map((p) => {
+    const li = document.createElement('li'), x = document.createElement('button'), n = document.createElement('span'), ph = document.createElement('span');
+    ph.className = 'ph'; if (p.src) { const i = new Image(); i.referrerPolicy = 'no-referrer'; i.alt = ''; i.style.cssText = p.style; i.src = p.src; ph.append(i); }
+    n.textContent = p.name; x.type = 'button'; x.setAttribute('aria-label', `Remove ${p.name}`); x.textContent = '×'; x.onclick = () => set(picked.filter((y) => y.id !== p.id), `${p.name} removed`);
+    li.append(ph, n, x); return li;
+  }));
+  go.innerHTML = picked.length > 1 ? `Compare ${picked.length}<span>&nbsp;places</span>` : 'Pick one more';
+  if (picked.length > 1) { go.href = `/compare/?places=${picked.map((p) => p.id).join(',')}`; go.removeAttribute('aria-disabled'); } else { go.removeAttribute('href'); go.setAttribute('aria-disabled', 'true'); }
+  cards.forEach((c) => { const b = c.querySelector<HTMLButtonElement>('.add')!, on = picked.some((p) => p.id === c.dataset.id); b.setAttribute('aria-pressed', String(on)); b.disabled = !on && picked.length >= MAX; });
+}
+function set(next: Pick[], words: string) { picked = next; try { sessionStorage.setItem(KEY, JSON.stringify(picked)); } catch {} draw(); say.textContent = `${words}. ${picked.length} of ${MAX} chosen.`; }
+cards.forEach((c) => c.querySelector('.add')!.addEventListener('click', () => {
+  const { id = '', name = '' } = c.dataset, img = c.querySelector<HTMLImageElement>('.ph img');
+  if (picked.some((p) => p.id === id)) set(picked.filter((p) => p.id !== id), `${name} removed`);
+  else if (picked.length < MAX) set([...picked, { id, name, src: img?.currentSrc || img?.src || '', style: img?.style.cssText ?? '' }], `${name} added`);
+}));
+clear.onclick = () => set([], 'List cleared');
+addEventListener('pageshow', (e) => { if (e.persisted) { picked = read(); draw(); } });
+draw();
+</script>

@@ -1,0 +1,55 @@
+---
+import { landHtml } from '../../lib/flags.ts';
+import Base from '../../layouts/Base.astro';
+import Share from '../../components/Share.astro';
+import PickPlace from '../../components/PickPlace.astro';
+import Photo from '../../components/Photo.astro';
+import Reads from '../../components/Reads.astro';
+import PairCard from '../../components/PairCard.astro';
+import Table from '../../components/Table.astro';
+import Climate from '../../components/Climate.astro';
+import Units from '../../components/Units.astro';
+import { about as texts, places, byId, GROUPS, pairs, slug, typeOf, unbroken } from '../../lib/data.ts';
+import { sizes } from '../../lib/sizes.ts';
+import { apart, fill, full, hotel, html, name, notes, rowOf, show, text, type Place } from '../../lib/specs.ts';
+import sights from '../../data/sights.json';
+import { ART } from '../../lib/tints.ts';
+import { placeSchema } from '../../lib/schema.ts';
+export const getStaticPaths = () => places.map((c) => ({ params: { id: c.id }, props: { c } }));
+const { c } = Astro.props as { c: Place };
+const see = (sights as Record<string, { name: string; text: string; url: string; publisher: string }[]>)[c.id];
+const t = typeOf(c), close = (x: Place, y: Place) => apart(x, c) - apart(y, c);
+const mine = pairs.filter((p) => p.a === c.id || p.b === c.id);
+const others = places.filter((x) => x !== c && !mine.some((p) => p.a === x.id || p.b === x.id)).sort((x, y) => +(y.region === c.region) - +(x.region === c.region) || close(x, y)).slice(0, 6);
+const near = [...mine.map((p) => byId(p.a === c.id ? p.b : p.a)), ...others];
+const page = (r: Place) => { const p = pairs.find((x) => [x.a, x.b].includes(c.id) && [x.a, x.b].includes(r.id)); return p && `/compare/${slug(p)}/`; };
+const [hot, cold, rain] = ['hot', 'cold', 'rain'].map(rowOf), month = (r: typeof hot) => r.after!(c);
+const line = `${name(c)} is warmest in ${month(hot)}, with average highs of ${text(hot, c)}, and coolest in ${month(cold)}, with lows of ${text(cold, c)}.${c.climate.rain ? ` An average year brings ${text(rain, c)} of rain.` : ''}${c.cost ? ` The US government allows its travelers up to ${hotel(c)} for a hotel night there.` : ''}`;
+const about = `${name(c)}: average highs of ${text(hot, c)} in ${month(hot)}, lows of ${text(cold, c)} in ${month(cold)}${c.cost ? `, a US hotel allowance of ${hotel(c)}` : ''}. Weather by month, airport, sights and sources.`;
+const title = [`${name(c)}: Weather by Month, Costs and Airport Facts`, `${name(c)}: Weather by Month, Costs and Airport`, `${name(c)}: Weather, Costs and Airport`].find((x) => x.length <= 60)!;
+const tiles = [['Hotel allowance', hotel(c) ?? 'No rate'], ['Meals a day', c.cost ? `$${c.cost.meals}${c.cost.mealsHigh > c.cost.meals ? ` to $${c.cost.mealsHigh}` : ''}` : 'No rate'], ['Warmest month', html(hot, c)!], ['Coldest month', html(cold, c)!]];
+const day = (d: string) => new Date(`2026-${d.replace('/', '-')}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', timeZone: 'UTC' });
+const since = (d: string) => new Date(`${d}-15T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+// Its place among all the places of the site.
+const ranks = ['hotelLow', 'meals', 'hot', 'cold', 'rain', 'wet', 'people', 'sites', 'ny'].map(rowOf).flatMap((r) => { const v = r.get(c) as number | null, l = places.filter((x) => r.get(x) != null).sort((x, y) => (r.get(y) as number) - (r.get(x) as number)); if (v == null) return []; return [{ r, at: l.findIndex((x) => show(r, r.get(x)!) === show(r, v)) + 1, of: l.length, first: l[0], last: l.at(-1)!, lasts: l.filter((x) => show(r, r.get(x)!) === show(r, r.get(l.at(-1)!)!)).length }]; });
+---
+<Base title={title} description={about} image={c.photo} share={c.id} schema={[placeSchema(c, line)]} page={{ mainEntity: { '@id': `https://sidebytrip.com/places/${c.id}/#place` } }} crumbs={[[t.name, t.path], [name(c), `/places/${c.id}/`]]}>
+  <div class="wrap">
+  <div class="place-top"><figure><Photo place={c} eager /><figcaption>Our drawing of {ART[c.id]}.</figcaption></figure>
+  <div><h1 set:html={unbroken(name(c))} /><p class="from" set:html={landHtml(c.country)} /><p class="lead">{line}</p><Share title={full(c)} /><dl class="tiles">{tiles.map(([l, v]) => <div><dt>{l}</dt><dd set:html={v} /></div>)}</dl><form class="against" action="/compare/" method="get"><input type="hidden" name="a" value={c.id}><label for="rival">Compare {name(c)} with</label><select id="rival" name="b" data-pick={`Compare ${name(c)} with`} data-keep={c.id}><optgroup label="Closest places">{near.map((r) => <option value={r.id} data-page={page(r)}>{name(r)}</option>)}</optgroup>{GROUPS.map((g) => { const l = places.filter((x) => x.region === g && x !== c && !near.includes(x)); return l.length > 0 && <optgroup label={g}>{l.map((r) => <option value={r.id}>{name(r)}</option>)}</optgroup>; })}</select><button class="btn">Compare</button></form><PickPlace /></div></div>
+  <div class="tales">{texts[c.id].map(([h, x]) => <section class="block"><h2>{h}</h2>{x.split('\n\n').map((y) => <p set:html={fill(y, byId)} />)}</section>)}</div>
+  <section class="block" id="months"><div class="sec-h"><h2>{name(c)} weather by month</h2><Units /></div><Climate places={[c]} /><p class="credit">Averages for {c.climate.period.replace('-', ' to ')}, station: {c.climate.station}.{c.climate.days && c.climate.wet && ` A wet day has ${c.climate.wet} mm of rain or more.`}</p></section>
+  {c.cost && <section class="block" id="costs"><h2>Hotel and meal allowances in {name(c)}</h2>{c.cost.seasons.length > 1 ? <div class="scroll rules" tabindex="0" role="region" aria-label="Hotel allowance by season"><table><thead><tr><th scope="col">Dates</th><th scope="col">Hotel, a night</th></tr></thead><tbody>{c.cost.seasons.map(([x, y, v]) => <tr><th scope="row">{day(x)} to {day(y)}</th><td>${v}</td></tr>)}</tbody></table></div> : <p>One hotel rate covers the whole year: up to ${c.cost.seasons[0][2]} a night.</p>}<p style="margin-top:1rem">Meals: up to ${c.cost.meals} a day{c.cost.mealsHigh > c.cost.meals && `, and $${c.cost.mealsHigh} in the high season`}. These are the ceilings the US government sets for its own travelers, in effect since {since(c.cost.since)}. They show how costly a city is for a work trip, and a real hotel can cost less or more.</p></section>}
+  {c.heritage.length > 0 && <section class="block" id="heritage"><h2>World Heritage sites near {name(c)}</h2><ul class="sites">{c.heritage.map((x) => <li><a href={`https://whc.unesco.org/en/list/${x.id}/`} rel="noopener">{x.name}</a> <small>listed in {x.year}</small></li>)}</ul><p class="credit">Sites with at least one part within 25 km (15 miles) of the center.</p></section>}
+  <section class="block" id="facts"><h2>{name(c)} facts</h2><Table places={[c]} /><ul class="notes">{notes([c]).map((n) => <li>{n}</li>)}{c.advisory && <li>The advisory is from <a href={c.advisory.url} rel="noopener">the US State Department</a>, for the whole country, read on January 1, 2027. That page also has the entry rules, which we do not list.</li>}</ul></section>
+  {see?.length > 0 && <section class="block" id="sights"><h2>What to see in {name(c)}</h2><div class="sights">{see.map((x) => <div class="card"><h3>{x.name}</h3><p set:html={sizes(x.text)} /><small>Source: <a href={x.url} rel="noopener">{x.publisher}</a></small></div>)}</div><p class="credit">Each card has the page its facts come from. Opening hours and tickets change, and a sight can close for repairs, so check that page before you go.</p></section>}
+  <section class="block"><h2>Among the {places.length} places</h2><div class="scroll rules" tabindex="0" role="region" aria-label="Position among all places"><table style="min-width:40rem"><thead><tr><th scope="col">Number</th><th scope="col">{name(c)}</th><th scope="col">Position</th><th scope="col">Highest</th><th scope="col">Lowest</th></tr></thead><tbody>{ranks.map((p) => <tr><th scope="row">{p.r.short ?? p.r.label}</th><td set:html={html(p.r, c)!} /><td>{p.at} of {p.of}</td>{[[p.first, 1], [p.last, p.lasts]].map(([x, n]) => <td>{(n as number) > 1 ? `${n} places` : x === c ? name(c) : <a href={`/places/${(x as Place).id}/`}>{name(x as Place)}</a>}, <Fragment set:html={html(p.r, x as Place)!} /></td>)}</tr>)}</tbody></table></div><p class="credit">Position 1 has the highest number. It is not a grade.</p></section>
+  {mine.length > 0 && <section class="block"><h2>{name(c)} side by side</h2><div class="grid rail">{mine.map((p) => <PairCard p={p} />)}{others.slice(0, 2).map((r) => <PairCard two={[c, r]} />)}</div></section>}
+  <section class="block"><h2>Sources</h2><ul class="src"><li>Weather: <a href={c.climate.url} rel="noopener">{c.climate.src}</a>, {c.climate.period.replace('-', ' to ')}</li>{c.cost && <li>Hotel and meal allowances: <a href={c.cost.url} rel="noopener">{c.cost.src}</a>, since {since(c.cost.since)}</li>}{c.airport.url && <li>Airport passengers: <a href={c.airport.url} rel="noopener">{c.airport.src}</a>, {c.airport.period}</li>}{c.people && <li>People: <a href={c.people.url} rel="noopener">{c.people.src}</a>, {c.people.year}</li>}<li>World Heritage: <a href="https://data.unesco.org/explore/dataset/whc001/" rel="noopener">UNESCO World Heritage List</a></li></ul><p class="credit">How distances, daylight and clocks are worked out is in <a href="/methodology/">Where the data comes from</a>.</p></section>
+  </div>
+  <Reads places={[c]} />
+<script>
+// Pairs with a written comparison open that page. The rest open the tool with both places chosen.
+document.querySelector('.against')?.addEventListener('submit', (e) => { const p = (e.target as HTMLFormElement).querySelector('select')!.selectedOptions[0].dataset.page; if (p) { e.preventDefault(); location.href = p; } });
+</script>
+</Base>
