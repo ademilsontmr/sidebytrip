@@ -12,19 +12,19 @@
   "date": "2027-01-01"
  },
  "/compare/amsterdam-vs-berlin/": {
-  "hash": "85fc32c95e0c",
+  "hash": "0797c07bbae1",
   "date": "2027-01-01"
  },
  "/compare/bali-vs-phuket/": {
-  "hash": "8b8cb6f34197",
+  "hash": "e9b086ac42ec",
   "date": "2027-01-01"
  },
  "/compare/bangkok-vs-kuala-lumpur/": {
-  "hash": "de72c318423c",
+  "hash": "f9920e7dcb57",
   "date": "2027-01-01"
  },
  "/compare/barcelona-vs-madrid/": {
-  "hash": "cfd745dbf4a7",
+  "hash": "9eb5c773a830",
   "date": "2027-01-01"
  },
  "/compare/cancun-vs-punta-cana/": {
@@ -36,15 +36,15 @@
   "date": "2027-01-01"
  },
  "/compare/dublin-vs-edinburgh/": {
-  "hash": "a4eec802ac4f",
+  "hash": "61578fb4c80f",
   "date": "2027-01-01"
  },
  "/compare/hanoi-vs-ho-chi-minh-city/": {
-  "hash": "b088794c4f67",
+  "hash": "a0b150c440f6",
   "date": "2027-01-01"
  },
  "/compare/hong-kong-vs-singapore/": {
-  "hash": "7fdf47b149cf",
+  "hash": "1e6891fd71c2",
   "date": "2027-01-01"
  },
  "/compare/": {
@@ -52,19 +52,19 @@
   "date": "2027-01-01"
  },
  "/compare/istanbul-vs-athens/": {
-  "hash": "d20ef2e893c5",
+  "hash": "5bcbd85c995e",
   "date": "2027-01-01"
  },
  "/compare/lisbon-vs-porto/": {
-  "hash": "949dbf3a8354",
+  "hash": "f00b8735229f",
   "date": "2027-01-01"
  },
  "/compare/los-angeles-vs-las-vegas/": {
-  "hash": "9a6b591f6eac",
+  "hash": "b7baa5c63616",
   "date": "2027-01-01"
  },
  "/compare/marrakech-vs-cairo/": {
-  "hash": "ed76a182629c",
+  "hash": "8ad72ee0fd85",
   "date": "2027-01-01"
  },
  "/compare/miami-vs-orlando/": {
@@ -72,7 +72,7 @@
   "date": "2027-01-01"
  },
  "/compare/new-york-vs-chicago/": {
-  "hash": "b9551d94c404",
+  "hash": "dda4842bde8c",
   "date": "2027-01-01"
  },
  "/compare/oahu-vs-maui/": {
@@ -80,43 +80,43 @@
   "date": "2027-01-01"
  },
  "/compare/paris-vs-london/": {
-  "hash": "f588cfd7a9d6",
+  "hash": "446af9ee8e88",
   "date": "2027-01-01"
  },
  "/compare/paris-vs-rome/": {
-  "hash": "48fb255b2e1d",
+  "hash": "7f15e2ef6185",
   "date": "2027-01-01"
  },
  "/compare/prague-vs-budapest/": {
-  "hash": "be28ba22c755",
+  "hash": "53ffbb5ae932",
   "date": "2027-01-01"
  },
  "/compare/rio-de-janeiro-vs-buenos-aires/": {
-  "hash": "49adc93088fe",
+  "hash": "025de0b1803d",
   "date": "2027-01-01"
  },
  "/compare/rome-vs-florence/": {
-  "hash": "b2577bbb0e52",
+  "hash": "60263add4f9f",
   "date": "2027-01-01"
  },
  "/compare/santorini-vs-mykonos/": {
-  "hash": "b2ec12a2139a",
+  "hash": "4c39ba824d7f",
   "date": "2027-01-01"
  },
  "/compare/seoul-vs-osaka/": {
-  "hash": "c685df129086",
+  "hash": "518e77ae16fb",
   "date": "2027-01-01"
  },
  "/compare/sydney-vs-melbourne/": {
-  "hash": "6dc3956c3f1f",
+  "hash": "ef93ec100c8d",
   "date": "2027-01-01"
  },
  "/compare/tokyo-vs-kyoto/": {
-  "hash": "dd242cfa0644",
+  "hash": "825e84658cd5",
   "date": "2027-01-01"
  },
  "/compare/venice-vs-milan/": {
-  "hash": "406944f9c166",
+  "hash": "b2ff7d0ab251",
   "date": "2027-01-01"
  },
  "/contact/": {
@@ -184,15 +184,15 @@
   "date": "2027-01-01"
  },
  "/places/amsterdam/": {
-  "hash": "b4cd28b5534a",
+  "hash": "72a6e5eacd9b",
   "date": "2027-01-01"
  },
  "/places/athens/": {
-  "hash": "560ebf0df0bd",
+  "hash": "3de06bc8d038",
   "date": "2027-01-01"
  },
  "/places/bali/": {
-  "hash": "abefaa1b586c",
+  "hash": "c81bc6c8fe75",
   "date": "2027-01-01"
  },
  "/places/bangkok/": {
@@ -200,23 +200,23 @@
   "date": "2027-01-01"
  },
  "/places/barcelona/": {
-  "hash": "a3ad53212377",
+  "hash": "d3164b4940e7",
   "date": "2027-01-01"
  },
  "/places/berlin/": {
-  "hash": "37b59d8288b7",
+  "hash": "efdf1ba2b866",
   "date": "2027-01-01"
  },
  "/places/budapest/": {
-  "hash": "e2adaf017bc0",
+  "hash": "127353c8f56c",
   "date": "2027-01-01"
  },
  "/places/buenos-aires/": {
-  "hash": "c8d698039c47",
+  "hash": "cc98fc4f1aa8",
   "date": "2027-01-01"
  },
  "/places/cairo/": {
-  "hash": "3005d7fe7033",
+  "hash": "c096bed5a57c",
   "date": "2027-01-01"
  },
  "/places/cancun/": {
@@ -224,7 +224,7 @@
   "date": "2027-01-01"
  },
  "/places/chicago/": {
-  "hash": "cd2deabeb066",
+  "hash": "7c7c4290e1a2",
   "date": "2027-01-01"
  },
  "/places/dubai/": {
@@ -236,15 +236,15 @@
   "date": "2027-01-01"
  },
  "/places/edinburgh/": {
-  "hash": "3e2bad013585",
+  "hash": "880945b6cf38",
   "date": "2027-01-01"
  },
  "/places/florence/": {
-  "hash": "1789ad1cbc9b",
+  "hash": "36756b82d677",
   "date": "2027-01-01"
  },
  "/places/hanoi/": {
-  "hash": "5a42748734c8",
+  "hash": "9dff22e2999d",
   "date": "2027-01-01"
  },
  "/places/ho-chi-minh-city/": {
@@ -260,15 +260,15 @@
   "date": "2027-01-01"
  },
  "/places/istanbul/": {
-  "hash": "bad9c7679608",
+  "hash": "8bd9a87f073b",
   "date": "2027-01-01"
  },
  "/places/kuala-lumpur/": {
-  "hash": "f35854cb2fe2",
+  "hash": "1676b0906188",
   "date": "2027-01-01"
  },
  "/places/kyoto/": {
-  "hash": "51f8d7ed155a",
+  "hash": "b31b75f5da4c",
   "date": "2027-01-01"
  },
  "/places/las-vegas/": {
@@ -276,23 +276,23 @@
   "date": "2027-01-01"
  },
  "/places/lisbon/": {
-  "hash": "cdaf06dae0ae",
+  "hash": "b99a181017da",
   "date": "2027-01-01"
  },
  "/places/london/": {
-  "hash": "bece013ffc39",
+  "hash": "08dcd2fddfd3",
   "date": "2027-01-01"
  },
  "/places/los-angeles/": {
-  "hash": "a5d1e2fcdff7",
+  "hash": "c94e2aba51ff",
   "date": "2027-01-01"
  },
  "/places/madrid/": {
-  "hash": "ffb55a8b8d5e",
+  "hash": "2d107dc2806f",
   "date": "2027-01-01"
  },
  "/places/marrakech/": {
-  "hash": "848200835b44",
+  "hash": "82a46d5afbd8",
   "date": "2027-01-01"
  },
  "/places/maui/": {
@@ -300,7 +300,7 @@
   "date": "2027-01-01"
  },
  "/places/melbourne/": {
-  "hash": "90f815c31712",
+  "hash": "745ab8b8e3ef",
   "date": "2027-01-01"
  },
  "/places/miami/": {
@@ -308,15 +308,15 @@
   "date": "2027-01-01"
  },
  "/places/milan/": {
-  "hash": "e50ce44c9eb2",
+  "hash": "2550aded6f76",
   "date": "2027-01-01"
  },
  "/places/mykonos/": {
-  "hash": "28f147d343b4",
+  "hash": "9fd01ec95f20",
   "date": "2027-01-01"
  },
  "/places/new-york/": {
-  "hash": "6acd4ff78dec",
+  "hash": "8f34824e3088",
   "date": "2027-01-01"
  },
  "/places/oahu/": {
@@ -328,11 +328,11 @@
   "date": "2027-01-01"
  },
  "/places/osaka/": {
-  "hash": "b9e5a6b6881a",
+  "hash": "c725a2aca789",
   "date": "2027-01-01"
  },
  "/places/paris/": {
-  "hash": "f48eee4e645c",
+  "hash": "059d0d0afb6b",
   "date": "2027-01-01"
  },
  "/places/phuket/": {
@@ -340,11 +340,11 @@
   "date": "2027-01-01"
  },
  "/places/porto/": {
-  "hash": "ca89b963f360",
+  "hash": "74c6eb2b63fd",
   "date": "2027-01-01"
  },
  "/places/prague/": {
-  "hash": "135eda7e22da",
+  "hash": "540e86f3bc80",
   "date": "2027-01-01"
  },
  "/places/punta-cana/": {
@@ -352,11 +352,11 @@
   "date": "2027-01-01"
  },
  "/places/rio-de-janeiro/": {
-  "hash": "3e85b09b8b13",
+  "hash": "f3b2c35f9897",
   "date": "2027-01-01"
  },
  "/places/rome/": {
-  "hash": "71238a716480",
+  "hash": "15acee82e8d7",
   "date": "2027-01-01"
  },
  "/places/santorini/": {
@@ -364,23 +364,23 @@
   "date": "2027-01-01"
  },
  "/places/seoul/": {
-  "hash": "7de4c180282e",
+  "hash": "e1766db217fd",
   "date": "2027-01-01"
  },
  "/places/singapore/": {
-  "hash": "e6fa176c2bd0",
+  "hash": "b1f3f55941a1",
   "date": "2027-01-01"
  },
  "/places/sydney/": {
-  "hash": "15e25cc7323f",
+  "hash": "41a8d014bdc5",
   "date": "2027-01-01"
  },
  "/places/tokyo/": {
-  "hash": "820e8c858e13",
+  "hash": "b651316ece5b",
   "date": "2027-01-01"
  },
  "/places/venice/": {
-  "hash": "f99307e25a84",
+  "hash": "a02af3f4bb53",
   "date": "2027-01-01"
  },
  "/privacy/": {
