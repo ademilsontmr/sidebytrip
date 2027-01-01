@@ -75,5 +75,34 @@
    "https://www.tsa.gov/precheck/faq",
    "https://www.cbp.gov/border-security/ports-entry/operations/preclearance"
   ]
+ },
+ {
+  "t": "2027-01-01T15:13:47.409Z",
+  "date": "2027-01-01",
+  "kind": "fix",
+  "path": "/places/paris/",
+  "title": "Paris",
+  "new": false,
+  "changed": true,
+  "facts": 15,
+  "what": [
+   "Arco do Triunfo: avisei que o elevador está em obras de modernização e a subida é pela escada",
+   "Museu d'Orsay: corrigi a frase que dizia que as mais de 1.000 pinturas impressionistas ficam todas no último andar",
+   "Pirâmide do Louvre: é a entrada principal do museu, não a única",
+   "Clima: tirei juízos sem fonte (verão sem ser extremo, inverno cinzento, neve rara)"
+  ],
+  "open": [
+   "Torre Eiffel: vários sites dizem que o topo fecha para manutenção de 4 de janeiro a 5 de fevereiro de 2027, mas o site oficial (https://www.toureiffel.paris/en/news/visit/everything-know-about-closing-top-january) recusa o robô e não achei outra fonte aceita. Não publiquei; vale conferir à mão."
+  ],
+  "sources": [
+   "https://www.paris-arc-de-triomphe.fr/en/visit/practical-information",
+   "https://www.visitparisregion.com/en/arc-de-triomphe",
+   "https://www.louvre.fr/en/visit",
+   "https://www.louvre.fr/en/explore/the-palace/a-pyramid-for-a-symbol",
+   "https://www.visitparisregion.com/en/musee-d-orsay",
+   "https://www.paris.fr/pages/temperatures-extremes-tempetes-tous-les-records-meteo-a-paris-20612",
+   "https://www.paris.fr/pages/10-choses-que-vous-ignoriez-ou-pas-sur-paris-7480",
+   "https://www.visitparisregion.com/en/inspiration/themed-guides/a-journey-through-history-via-five-unesco-world-heritage-sites"
+  ]
  }
 ]
