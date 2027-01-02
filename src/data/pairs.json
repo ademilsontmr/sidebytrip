@@ -388,5 +388,23 @@
     "They are {san-francisco+los-angeles.km} apart in a straight line. Amtrak's Coast Starlight links Los Angeles with the San Francisco Bay Area once a day and goes on to Seattle. Its trains stop across the bay, in Oakland and Emeryville, rather than in San Francisco itself."
    ]
   ]
+ },
+ {
+  "a": "london",
+  "b": "edinburgh",
+  "text": [
+   [
+    "North and south of one island",
+    "Edinburgh sits farther north. July highs average {edinburgh.hot} there against {london.hot} in London, and its winter day shrinks to {edinburgh.shortest}. It also gets more rain, {edinburgh.rain} a year to London's {london.rain}. The UK's weather office says the east and south tend to be drier and warmer than places further west and north."
+   ],
+   [
+    "A river city and a city on old volcanoes",
+    "London's sights line up along the Thames, from Westminster to the Tower and Greenwich. In Edinburgh, the rock sets the shape. The castle stands on the plug of an ancient volcano, and the Royal Mile slopes down behind it to the east. Arthur's Seat is an old volcano too."
+   ],
+   [
+    "Getting between them, and August",
+    "They're {london+edinburgh.km} apart in a straight line. Lumo says its direct trains take around 4 hours and 20 to 30 minutes, and the Caledonian Sleeper runs overnight. In August, Edinburgh fills up: the Fringe festival runs from August 6 to 30 in 2027. The US hotel allowance there hits {edinburgh.hotelHigh} in July and August, against {london.hotel} in London all year."
+   ]
+  ]
  }
 ]

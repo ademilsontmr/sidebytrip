@@ -104,5 +104,24 @@
    "https://www.paris.fr/pages/10-choses-que-vous-ignoriez-ou-pas-sur-paris-7480",
    "https://www.visitparisregion.com/en/inspiration/themed-guides/a-journey-through-history-via-five-unesco-world-heritage-sites"
   ]
+ },
+ {
+  "t": "2027-01-02T11:13:38.401Z",
+  "date": "2027-01-02",
+  "kind": "pair",
+  "path": "/compare/london-vs-edinburgh/",
+  "title": "London vs Edinburgh",
+  "new": true,
+  "changed": true,
+  "facts": 17,
+  "what": [],
+  "sources": [
+   "https://www.metoffice.gov.uk/research/climate/maps-and-data/regional-climates",
+   "https://edinburghgeolsoc.org/geological-site/castle-rock/",
+   "https://www.bgs.ac.uk/discovering-geology/maps-and-resources/office-geology/geology-of-arthurs-seat/",
+   "https://www.lumo.co.uk/where-we-go/edinburgh",
+   "https://www.sleeper.scot/",
+   "https://www.edfringe.com/"
+  ]
  }
 ]

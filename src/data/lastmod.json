@@ -1,7 +1,7 @@
 {
  "/about/": {
-  "hash": "29d9accd4001",
-  "date": "2027-01-01"
+  "hash": "c39fca1d977a",
+  "date": "2027-01-02"
  },
  "/advertising-disclosure/": {
   "hash": "4612be49d7bb",
@@ -48,8 +48,8 @@
   "date": "2027-01-01"
  },
  "/compare/": {
-  "hash": "0e4cdd5f4180",
-  "date": "2027-01-01"
+  "hash": "aa17dd715f96",
+  "date": "2027-01-02"
  },
  "/compare/istanbul-vs-athens/": {
   "hash": "9aaa0c2f8ba4",
@@ -58,6 +58,10 @@
  "/compare/lisbon-vs-porto/": {
   "hash": "88f5c51ddb9a",
   "date": "2027-01-01"
+ },
+ "/compare/london-vs-edinburgh/": {
+  "hash": "d784bc529876",
+  "date": "2027-01-02"
  },
  "/compare/los-angeles-vs-las-vegas/": {
   "hash": "30f165830b19",
@@ -132,8 +136,8 @@
   "date": "2027-01-01"
  },
  "/europe/": {
-  "hash": "416f5c7cfff1",
-  "date": "2027-01-01"
+  "hash": "83433fd0d315",
+  "date": "2027-01-02"
  },
  "/guides/global-entry-or-tsa-precheck/": {
   "hash": "702ac94f283e",
