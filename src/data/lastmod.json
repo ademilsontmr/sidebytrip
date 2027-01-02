@@ -164,7 +164,7 @@
   "date": "2027-01-01"
  },
  "/": {
-  "hash": "c9d7d3299742",
+  "hash": "4562a910bf35",
   "date": "2027-01-02"
  },
  "/latin-america/": {
@@ -184,12 +184,16 @@
   "date": "2027-01-01"
  },
  "/news/": {
-  "hash": "c7bf12c05e9c",
-  "date": "2027-01-01"
+  "hash": "a8c3bbf6ec95",
+  "date": "2027-01-02"
  },
  "/news/national-park-pass-commercial-tours-2027/": {
   "hash": "5497a65a90f3",
   "date": "2027-01-01"
+ },
+ "/news/uk-eta-from-ireland-january-2027/": {
+  "hash": "3e44943e27c4",
+  "date": "2027-01-02"
  },
  "/news/venice-access-fee-2027-dates/": {
   "hash": "eb82a93b6d49",

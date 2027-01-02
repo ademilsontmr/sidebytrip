@@ -147,5 +147,23 @@
    "https://www.wien.info/en/see-do/prater/giant-ferris-wheel-346994",
    "https://www.cd.cz/en/typy-jizdenek/vlakem-do-evropy/-27821/"
   ]
+ },
+ {
+  "t": "2027-01-02T13:13:26.602Z",
+  "date": "2027-01-02",
+  "kind": "news",
+  "path": "/news/uk-eta-from-ireland-january-2027/",
+  "title": "UK From Ireland: No ETA, No Automatic Entry From Jan. 5",
+  "new": true,
+  "changed": true,
+  "facts": 25,
+  "what": [],
+  "sources": [
+   "https://www.gov.uk/government/publications/common-travel-area/common-travel-area-accessible",
+   "https://www.gov.uk/guidance/travelling-between-the-uk-and-ireland-isle-of-man-guernsey-or-jersey",
+   "https://www.gov.uk/eta/apply",
+   "https://www.gov.uk/eta/what-you-can-and-cannot-do",
+   "https://www.gov.uk/guidance/electronic-travel-authorisation-eta-residents-of-ireland"
+  ]
  }
 ]
