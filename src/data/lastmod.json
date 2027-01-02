@@ -1,6 +1,6 @@
 {
  "/about/": {
-  "hash": "c39fca1d977a",
+  "hash": "ada2f0536a88",
   "date": "2027-01-02"
  },
  "/advertising-disclosure/": {
@@ -48,7 +48,7 @@
   "date": "2027-01-01"
  },
  "/compare/": {
-  "hash": "aa17dd715f96",
+  "hash": "a1f3de62aff7",
   "date": "2027-01-02"
  },
  "/compare/istanbul-vs-athens/": {
@@ -127,6 +127,10 @@
   "hash": "457114abee09",
   "date": "2027-01-01"
  },
+ "/compare/vienna-vs-prague/": {
+  "hash": "53c39765058b",
+  "date": "2027-01-02"
+ },
  "/contact/": {
   "hash": "3b132db54b42",
   "date": "2027-01-01"
@@ -136,7 +140,7 @@
   "date": "2027-01-01"
  },
  "/europe/": {
-  "hash": "83433fd0d315",
+  "hash": "a90a59447f70",
   "date": "2027-01-02"
  },
  "/guides/global-entry-or-tsa-precheck/": {
@@ -160,8 +164,8 @@
   "date": "2027-01-01"
  },
  "/": {
-  "hash": "63861d08d5bc",
-  "date": "2027-01-01"
+  "hash": "c9d7d3299742",
+  "date": "2027-01-02"
  },
  "/latin-america/": {
   "hash": "f52039a8f6a6",
@@ -272,8 +276,8 @@
   "date": "2027-01-01"
  },
  "/places/": {
-  "hash": "fee7dbbfcecb",
-  "date": "2027-01-01"
+  "hash": "4bdaa0fdd221",
+  "date": "2027-01-02"
  },
  "/places/istanbul/": {
   "hash": "0d54a362f0cf",
@@ -403,6 +407,10 @@
   "hash": "c0f541e3d3ba",
   "date": "2027-01-01"
  },
+ "/places/vienna/": {
+  "hash": "968397f226c9",
+  "date": "2027-01-02"
+ },
  "/privacy/": {
   "hash": "27fc89c31a44",
   "date": "2027-01-01"
@@ -416,7 +424,7 @@
   "date": "2027-01-01"
  },
  "/vacations/": {
-  "hash": "826ea8ef3d12",
-  "date": "2027-01-01"
+  "hash": "fa69261ff974",
+  "date": "2027-01-02"
  }
 }

@@ -7,6 +7,7 @@ export const TINTS: Record<string, string> = {
   miami: mint, orlando: blue, venice: sun, milan: lilac, prague: green, budapest: sand, hanoi: red, 'ho-chi-minh-city': sky, sydney: sand, melbourne: blue,
   santorini: sun, mykonos: red, oahu: red, maui: lilac, marrakech: sky, cairo: lilac, dublin: sun, edinburgh: green, 'rio-de-janeiro': sun, 'buenos-aires': green, vacations: sky,
   'san-francisco': sun,
+  'vienna': sky,
 };
 /** What each drawing shows. */
 export const ART: Record<string, string> = {
@@ -16,4 +17,5 @@ export const ART: Record<string, string> = {
   miami: 'an Art Deco hotel and palms', orlando: 'a roller coaster and a big wheel', venice: 'a gondola on a canal', milan: 'the cathedral', prague: 'the towers of Charles Bridge', budapest: 'the Parliament', hanoi: 'the gate of the Temple of Literature', 'ho-chi-minh-city': 'the cathedral and a scooter', sydney: 'the Opera House', melbourne: 'a tram and the station dome',
   santorini: 'white houses with blue domes', mykonos: 'windmills', oahu: 'Diamond Head and a surfboard', maui: 'a whale in front of the volcano', marrakech: 'the Koutoubia minaret', cairo: 'the pyramids', dublin: 'a stone bridge and a row of doors', edinburgh: 'the castle on its rock', 'rio-de-janeiro': 'Christ the Redeemer and Sugarloaf', 'buenos-aires': 'the Obelisk', vacations: 'a suitcase, a sun hat and a plane',
   'san-francisco': "the Golden Gate Bridge",
+  'vienna': "the cathedral with its tiled roof",
 };

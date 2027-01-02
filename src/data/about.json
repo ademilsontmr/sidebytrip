@@ -508,5 +508,15 @@
    "Water on three sides",
    "The city fills the tip of a peninsula, with the Pacific to the west and the bay to the north and east. Steep hills cut across its street grid. The Golden Gate Bridge leaves from the northern shore, and the airport is {san-francisco.airkm} south of the center."
   ]
+ ],
+ "vienna": [
+  [
+   "Warm summers, cold winters",
+   "July afternoons average {vienna.hot}, and January nights {vienna.cold}. Late spring and summer are the wettest stretch, with {vienna.wettest} in {vienna.wetMonth}. The land changes across town. To the west rise the Vienna Woods, the hilly end of the Alps, while the city reaches down into a flat basin."
+  ],
+  [
+   "A ring around the old center",
+   "St. Stephen's Cathedral marks the very center. Where the city walls once stood, you'll find the Ringstrasse, a boulevard with the State Opera and big museums. Farther out are Schönbrunn Palace and the Prater, with its giant wheel. The main airport is {vienna.airkm} from the center in a straight line."
+  ]
  ]
 }

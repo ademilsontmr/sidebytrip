@@ -406,5 +406,23 @@
     "They're {london+edinburgh.km} apart in a straight line. Lumo says its direct trains take around 4 hours and 20 to 30 minutes, and the Caledonian Sleeper runs overnight. In August, Edinburgh fills up: the Fringe festival runs from August 6 to 30 in 2027. The US hotel allowance there hits {edinburgh.hotelHigh} in July and August, against {london.hotel} in London all year."
    ]
   ]
+ },
+ {
+  "a": "vienna",
+  "b": "prague",
+  "text": [
+   [
+    "Alike on the thermometer",
+    "July highs average {vienna.hot} in Vienna and {prague.hot} in Prague, and January lows {vienna.cold} and {prague.cold}. The clearer gap is water. Vienna gets {vienna.rain} of rain and snow a year against {prague.rain}, and its driest month brings {vienna.driest} to Prague's {prague.driest}."
+   ],
+   [
+    "Two currencies, two allowances",
+    "Austria uses the euro and Czechia the koruna, so you'll handle both if you visit the pair. The US hotel allowance is higher for Vienna, {vienna.hotel} a night against {prague.hotel}. Meals get {vienna.meals} a day there and {prague.meals} in Prague. These are limits for government travelers, not hotel prices."
+   ],
+   [
+    "About four hours by train",
+    "They're {vienna+prague.km} apart in a straight line. Czech Railways says railjet trains run between Prague, Brno and Vienna at two-hour intervals, and it lists 3 hours 57 minutes from Prague to Vienna. There's a direct overnight train too."
+   ]
+  ]
  }
 ]

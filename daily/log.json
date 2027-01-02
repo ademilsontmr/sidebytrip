@@ -123,5 +123,29 @@
    "https://www.sleeper.scot/",
    "https://www.edfringe.com/"
   ]
+ },
+ {
+  "t": "2027-01-02T12:34:54.402Z",
+  "date": "2027-01-02",
+  "kind": "place",
+  "path": "/places/vienna/",
+  "title": "Vienna",
+  "new": true,
+  "changed": true,
+  "facts": 41,
+  "what": [
+   "Lugar novo, comparado com Prague"
+  ],
+  "sources": [
+   "https://www.wien.info/en/see-do/around-vienna",
+   "https://www.wien.info/en/see-do/sights-from-a-to-z/st-stephens-cathedral-359690",
+   "https://www.wiener-staatsoper.at/en/history/",
+   "https://www.wien.info/en/art-culture/architecture/ringstrasse-356762",
+   "https://www.wien.info/en/art-culture/imperial-sights/schoenbrunn-palace-357558",
+   "https://www.hofburg-wien.at/en/about-the-location/a-brief-history",
+   "https://www.wien.info/en/art-culture/museums-exhibitions/top-museums/belvedere-341062",
+   "https://www.wien.info/en/see-do/prater/giant-ferris-wheel-346994",
+   "https://www.cd.cz/en/typy-jizdenek/vlakem-do-evropy/-27821/"
+  ]
  }
 ]

@@ -1936,5 +1936,43 @@
    "url": "https://www.nps.gov/goga/planyourvisit/landsend.htm",
    "publisher": "National Park Service"
   }
+ ],
+ "vienna": [
+  {
+   "name": "St. Stephen's Cathedral",
+   "url": "https://www.wien.info/en/see-do/sights-from-a-to-z/st-stephens-cathedral-359690",
+   "publisher": "Vienna Tourist Board",
+   "text": "A Gothic cathedral in the center of the city. Colorful roof tiles form a double-headed eagle, and 343 steps lead to the tower room of the south tower, which is 136 meters high."
+  },
+  {
+   "name": "Schönbrunn Palace",
+   "url": "https://www.wien.info/en/art-culture/imperial-sights/schoenbrunn-palace-357558",
+   "publisher": "Vienna Tourist Board",
+   "text": "The former summer residence of the Habsburgs, redesigned under Maria Theresa after 1743. It has 1,441 rooms, of which 45 can be visited, and large gardens."
+  },
+  {
+   "name": "Hofburg",
+   "url": "https://www.hofburg-wien.at/en/about-the-location/a-brief-history",
+   "publisher": "Schönbrunn Group",
+   "text": "The residence of Austria's rulers for over 600 years, begun as a fortified castle in the 13th century. The complex has 2,600 rooms and now houses the Federal President's offices."
+  },
+  {
+   "name": "Belvedere",
+   "url": "https://www.wien.info/en/art-culture/museums-exhibitions/top-museums/belvedere-341062",
+   "publisher": "Vienna Tourist Board",
+   "text": "Two Baroque palaces built as a summer residence for Prince Eugene of Savoy. They're now a museum, and the Upper Belvedere shows Gustav Klimt's painting The Kiss."
+  },
+  {
+   "name": "Vienna State Opera",
+   "url": "https://www.wiener-staatsoper.at/en/history/",
+   "publisher": "Vienna State Opera",
+   "text": "The opera house on the Ringstrasse opened on May 25, 1869, with Mozart's Don Giovanni, sung in German. It was planned to open in 1864 and was delayed several times."
+  },
+  {
+   "name": "Giant Ferris Wheel",
+   "url": "https://www.wien.info/en/see-do/prater/giant-ferris-wheel-346994",
+   "publisher": "Vienna Tourist Board",
+   "text": "Built in the Prater in 1897 to mark Emperor Franz Joseph's 50th year on the throne. It's almost 65 meters tall and turns at 2.7 km/h, with views over the city."
+  }
  ]
 }
