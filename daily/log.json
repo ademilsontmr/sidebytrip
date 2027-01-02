@@ -183,5 +183,26 @@
    "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy_en",
    "https://travel.gc.ca/travelling/schengen-area"
   ]
+ },
+ {
+  "t": "2027-01-02T15:13:35.096Z",
+  "date": "2027-01-02",
+  "kind": "fix",
+  "path": "/compare/paris-vs-london/",
+  "title": "Paris vs London",
+  "new": false,
+  "changed": true,
+  "facts": 5,
+  "what": [
+   "Corrigi o motivo do controle de passaporte: é porque o Reino Unido não faz parte do espaço Schengen (a página citava também a União Europeia)",
+   "Acrescentei que oficiais franceses controlam em Londres e britânicos em Paris, antes do embarque",
+   "Tirei a afirmação sem fonte de que muitas viagens incluem as duas cidades"
+  ],
+  "sources": [
+   "https://stpancras.com/eurostar",
+   "https://www.getlinkgroup.com/en/our-group/",
+   "https://homeofficemedia.blog.gov.uk/2023/04/06/the-uks-juxtaposed-border-controls/",
+   "https://www.gov.uk/foreign-travel-advice/france/entry-requirements"
+  ]
  }
 ]
