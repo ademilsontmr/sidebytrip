@@ -165,5 +165,23 @@
    "https://www.gov.uk/eta/what-you-can-and-cannot-do",
    "https://www.gov.uk/guidance/electronic-travel-authorisation-eta-residents-of-ireland"
   ]
+ },
+ {
+  "t": "2027-01-02T14:14:55.359Z",
+  "date": "2027-01-02",
+  "kind": "guide",
+  "path": "/guides/schengen-90-180-rule-how-to-count-days/",
+  "title": "Schengen 90/180 Rule: How to Count Your Days in Europe",
+  "new": true,
+  "changed": true,
+  "facts": 19,
+  "what": [],
+  "sources": [
+   "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/short-stay-calculator_en",
+   "https://dofi.ibz.be/en/themes/border-control/entry-schengen-territory/electronic-calculator",
+   "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+   "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy_en",
+   "https://travel.gc.ca/travelling/schengen-area"
+  ]
  }
 ]

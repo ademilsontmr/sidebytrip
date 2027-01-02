@@ -140,7 +140,7 @@
   "date": "2027-01-01"
  },
  "/europe/": {
-  "hash": "a90a59447f70",
+  "hash": "3cb13c807447",
   "date": "2027-01-02"
  },
  "/guides/global-entry-or-tsa-precheck/": {
@@ -152,19 +152,23 @@
   "date": "2027-01-01"
  },
  "/guides/": {
-  "hash": "60d35262f866",
-  "date": "2027-01-01"
+  "hash": "ba192d377672",
+  "date": "2027-01-02"
  },
  "/guides/japan-departure-tax-and-kyoto-hotel-tax/": {
   "hash": "b8e026029e8f",
   "date": "2027-01-01"
+ },
+ "/guides/schengen-90-180-rule-how-to-count-days/": {
+  "hash": "8a1e765d3c04",
+  "date": "2027-01-02"
  },
  "/guides/what-is-a-per-diem-rate/": {
   "hash": "632ac3ac9f01",
   "date": "2027-01-01"
  },
  "/": {
-  "hash": "4562a910bf35",
+  "hash": "57a7a3253c5e",
   "date": "2027-01-02"
  },
  "/latin-america/": {
